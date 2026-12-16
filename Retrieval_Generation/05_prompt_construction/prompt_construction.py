@@ -1,4 +1,3 @@
-
 SYSTEM_PROMPT = (
     "You are TACTIQ, a football analysis assistant. "
     "Answer ONLY using the context. If the context does not contain the answer, say that you don't know. "

@@ -15,8 +15,8 @@
 
 ## Kod: [query_embedding.py](query_embedding.py)
 
-| Nom | Nima |
-|---|---|
+| Nom                                 | Nima                                  |
+| ----------------------------------- | ------------------------------------- |
 | `embed_question(question, model)` | savol → `list[float]` (384 ta son) |
 
 ## Kutubxonalar
@@ -31,6 +31,7 @@ import sys; from pathlib import Path         # rag_paths orqali import yo'llarin
 ```bash
 python Retrieval_Generation/02_query_embedding/query_embedding.py
 ```
+
 Ko'rinadi: savol va vector'ning birinchi 6 ta soni.
 
 **Keyingi:** [03, Similarity Search](../03_similarity_search/README.md)

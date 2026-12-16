@@ -18,10 +18,10 @@ user:   Context:
 
 ## Kod: [prompt_construction.py](prompt_construction.py)
 
-| Nom | Nima |
-|---|---|
-| `SYSTEM_PROMPT` | LLM qoidalari |
-| `build_context(chunks)` | chunk'lar → `[1] (manba, sahifa)\nmatn` |
+| Nom                                  | Nima                                                 |
+| ------------------------------------ | ---------------------------------------------------- |
+| `SYSTEM_PROMPT`                    | LLM qoidalari                                        |
+| `build_context(chunks)`            | chunk'lar → `[1] (manba, sahifa)\nmatn`           |
 | `build_messages(question, chunks)` | `[{"role": "system", ...}, {"role": "user", ...}]` |
 
 ## Kutubxonalar
@@ -34,6 +34,7 @@ Yo'q: faqat Python string'lari (f-string, `"\n\n".join`).
 ```bash
 python Retrieval_Generation/05_prompt_construction/prompt_construction.py
 ```
+
 Ko'rinadi: LLM'ga **aynan** nima yuboriladi.
 
 **Keyingi:** [06, LLM Generation](../06_llm_generation/README.md)

@@ -16,10 +16,10 @@ min_score = 0.3 -> past score'lar tashlanadi
 
 ## Kod: [top_k_retrieval.py](top_k_retrieval.py)
 
-| Nom | Nima |
-|---|---|
-| `RetrievedChunk` | `text`, `source`, `page`, `score`: keyingi bosqichlar shu bilan ishlaydi |
-| `select_top_k(points, k=3, min_score=0.3)` | Qdrant point'lari → `list[RetrievedChunk]` |
+| Nom                                          | Nima                                                                             |
+| -------------------------------------------- | -------------------------------------------------------------------------------- |
+| `RetrievedChunk`                           | `text`, `source`, `page`, `score`: keyingi bosqichlar shu bilan ishlaydi |
+| `select_top_k(points, k=3, min_score=0.3)` | Qdrant point'lari → `list[RetrievedChunk]`                                    |
 
 ## Kutubxonalar
 
@@ -33,6 +33,7 @@ from typing import Optional         # page: Optional[int]: TXT/MD da sahifa yo'q
 ```bash
 python Retrieval_Generation/04_top_k_retrieval/top_k_retrieval.py
 ```
+
 Ko'rinadi: har bir namunaviy savol uchun nechta chunk tanlandi. "World Cup" savolida: 0 ta.
 
 **Keyingi:** [05, Prompt Construction](../05_prompt_construction/README.md)
