@@ -42,3 +42,6 @@ qdrant_local/*
 
 # TACTIQ UI: backend runtime state (indexing history)
 UI/backend/runtime/
+
+# RAGAS judge keshi (qayta hisoblamaslik uchun)
+Evaluation/**/.ragas_cache/

@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-16T16:04:59",
+  "gate_time": "2026-12-16T16:04:59",
+  "metrics": {
+    "hit_rate@5": 1.0,
+    "recall@5": 0.955,
+    "mrr": 0.909,
+    "ndcg@5": 0.889,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.874,
+    "answer_correctness": 0.836,
+    "refusal_accuracy": 1.0
+  }
+}

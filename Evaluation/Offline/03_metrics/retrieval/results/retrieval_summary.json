@@ -1,0 +1,9 @@
+{
+  "k": 5,
+  "questions": 22,
+  "hit_rate@5": 1.0,
+  "precision@5": 0.318,
+  "recall@5": 0.955,
+  "mrr": 0.909,
+  "ndcg@5": 0.889
+}

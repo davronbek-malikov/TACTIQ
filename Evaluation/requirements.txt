@@ -1,0 +1,8 @@
+# Evaluation kutubxonalari (loyihaning asosiy requirements.txt'iga qo'shimcha). Versiyalar pin qilingan:
+# RAGAS API'si versiyalar orasida ko'p o'zgaradi.
+ragas==0.4.4
+pyyaml==6.0.1              # threshold tekshiruvi uchun thresholds.yaml
+
+# Yuqoridagilar bularni o'zgartirib, RAG'ni buzmasligi uchun pin qilingan:
+huggingface_hub==2.4.0     # transformers 5.x uchun kerak
+pyarrow==24.0.0            # datasets >=24 talab qiladi; 25+ NumPy 2 ni talab qiladi (loyihada NumPy 1.26)

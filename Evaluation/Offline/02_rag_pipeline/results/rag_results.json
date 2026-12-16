@@ -1,0 +1,1649 @@
+[
+  {
+    "id": "q01",
+    "question": "What formations do teams typically use in a low block?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.6529,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "c75f5f79-523e-558b-99a1-7b95cb872603",
+        "score": 0.5517,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce",
+        "score": 0.5422,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "cba0bf02-cbd8-5951-9739-2f6059394c79",
+        "score": 0.518,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.4935,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "20217dca-e845-58c6-bf92-728735386968",
+        "score": 0.4931,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "b0a14850-9c49-5e87-a115-12522d38bbaf",
+        "score": 0.472,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "01d88625-7dcc-5da4-ba2a-25c3e7d31f8b",
+        "score": 0.4648,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+        "score": 0.4546,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "c68e2fb8-af16-5cd3-89c7-6c8ddf589032",
+        "score": 0.4472,
+        "source_path": "low_block.txt"
+      }
+    ],
+    "answer": "Common low-block shapes are 4-4-2, 4-5-1, and 5-4-1 [1].",
+    "contexts": [
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline.\nIt describes general tactical concepts only. It contains no real match data,\nno statistics and no observations about real teams or players.\n\nLOW BLOCK\n\nWhat a low block is\nA low block is a defensive organisation in which a team defends close to its own goal,\nusually with its last line near the edge of its own penalty area. The team gives up\nterritory in exchange for compact spaces: the opponent has the ball, but little room\nbetween and behind the defensive lines.\n\nTypical shape\nCommon low-block shapes are 4-4-2, 4-5-1 and 5-4-1. The distances between the lines\nare kept short so that a pass into the space between the lines can be pressed at once.\nWide players often help their full-backs, creating two-versus-one situations near the\ntouchline.\n\nStrengths\n- Little space behind the defence, so runs in behind are less dangerous.\n- The central area in front of goal is crowded.\n- After winning the ball, there may be large spaces for a counter-attack.\n\nWeaknesses\n- The opponent can keep possession for long periods.\n- Crosses, second balls and shots from outside the box become important risks.\n- Counter-attacks start far from the",
+      "a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural\nthird centre-back, a full-back who stays narrow, or a midfielder who drops between\nthe centre-backs.\n- **Back four with a double pivot.** Two central midfielders offer short options in\nfront of the back line, which gives security against counter-attacks after a loss.\n\nThe choice of structure often depends on how many players the opponent commits to the\nfirst pressing line. A common principle is to have one more player in the first line of\nbuild-up than the opponent has in its first pressing line.\n\n## Key principles\n\n**Width and depth.** Players spread across the pitch to stretch the opponent. Wide\nplayers hold the touchline and a forward pins the opponent's back line, creating space\nbetween the lines for midfielders.\n\n**Third-man combinations.** When a direct pass to a player is blocked, the ball can be\nplayed to a second player who then finds the third, free player. This is one of the most\nreliable ways to break a compact press.\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play",
+      ".\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play forward quickly. Coaches often teach receiving on the back foot for this\nreason.\n\n**Patience and tempo changes.** Circulating the ball can move the opponent's block and\ncreate a gap. The moment a passing lane opens, the tempo should increase so that the\nopponent cannot recover its shape.\n\n## Risks\n\nBuild-up from the back carries risk. A loss of possession close to the own goal can\nlead directly to a scoring chance for the opponent. Teams therefore usually define\nclear alternatives:\n\n- a longer pass to a target forward when short options are covered;\n- a switch of play to the weak side;\n- rest-defence positions, so that players behind the ball are ready to defend if the\nball is lost.\n\n## What data can and cannot show\n\nEvent data records passes, receptions and their locations, so it can show where a team\nprogressed the ball and which players were frequently involved. It cannot by itself show\nthe positions of all players when a pass was made. Questions about spacing, body\norientation or the exact shape of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related",
+      "> **EDUCATIONAL SAMPLE MATERIAL.** Written for testing the TACTIQ indexing pipeline.\n> It describes general tactical concepts only. It contains no real match data,\n> no statistics and no observations about real teams or players.\n\n# Build-up Play\n\n## What build-up play is\n\nBuild-up play is the phase in which a team in possession moves the ball from its own\ndefensive third towards the middle third with the aim of creating a favourable situation\nfor progression. It usually begins with the goalkeeper or the centre-backs after a goal\nkick, a back pass or a regain of possession deep in the team's own half.\n\nThe main objective is not simply to keep the ball. A good build-up creates an advantage:\na free player between the opponent's lines, a numerical superiority in one zone, or a\npositional advantage that lets a player receive facing forward.\n\n## Common structures\n\nTeams organise the first line of build-up in different shapes. Typical examples are:\n\n- **Back two with a single pivot.** The two centre-backs split wide and one central\nmidfielder drops in front of them, forming a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural",
+      "of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related to the opponent's pressing strategy (see high pressing),\nto rest defence, and to defensive transitions after a loss of possession in the first\nor second third of the pitch."
+    ],
+    "latency_ms": 2658.8
+  },
+  {
+    "id": "q02",
+    "question": "In build-up play, which structure features two centre-backs split wide with one central midfielder in front?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "c75f5f79-523e-558b-99a1-7b95cb872603",
+        "score": 0.6999,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "cba0bf02-cbd8-5951-9739-2f6059394c79",
+        "score": 0.5973,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce",
+        "score": 0.5396,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "83e96980-9791-597b-9456-adbc204801ff",
+        "score": 0.4688,
+        "source_path": "skillcorner/a_league_2024_2025/players/frans_deli_macarthur_fc.md"
+      },
+      {
+        "chunk_id": "9ee71722-8749-53c2-b0a6-e3a4c9c4159e",
+        "score": 0.4687,
+        "source_path": "statsbomb/uefa_euro_2024/players/luke_shaw_england.md"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.4655,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.4635,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "5f05c11a-c7ed-5944-9e49-3d0ed35bd285",
+        "score": 0.4571,
+        "source_path": "statsbomb/uefa_euro_2024/players/david_strelec_slovakia.md"
+      },
+      {
+        "chunk_id": "57c76d0b-ef68-5216-9434-86245323dbef",
+        "score": 0.456,
+        "source_path": "skillcorner/a_league_2024_2025/players/antonio_mikael_rodrigues_brito_central_coast_mariners_football_club.md"
+      },
+      {
+        "chunk_id": "a83438da-ae72-5a7f-953d-f1e516ab5009",
+        "score": 0.4548,
+        "source_path": "statsbomb/uefa_euro_2024/players/kléper_laveran_lima_ferreira_portugal.md"
+      }
+    ],
+    "answer": "In build-up play, the structure that features two centre-backs splitting wide with one central midfielder dropping in front of them (forming a triangle) is the **Back two with a single pivot** [2].",
+    "contexts": [
+      "a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural\nthird centre-back, a full-back who stays narrow, or a midfielder who drops between\nthe centre-backs.\n- **Back four with a double pivot.** Two central midfielders offer short options in\nfront of the back line, which gives security against counter-attacks after a loss.\n\nThe choice of structure often depends on how many players the opponent commits to the\nfirst pressing line. A common principle is to have one more player in the first line of\nbuild-up than the opponent has in its first pressing line.\n\n## Key principles\n\n**Width and depth.** Players spread across the pitch to stretch the opponent. Wide\nplayers hold the touchline and a forward pins the opponent's back line, creating space\nbetween the lines for midfielders.\n\n**Third-man combinations.** When a direct pass to a player is blocked, the ball can be\nplayed to a second player who then finds the third, free player. This is one of the most\nreliable ways to break a compact press.\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play",
+      "> **EDUCATIONAL SAMPLE MATERIAL.** Written for testing the TACTIQ indexing pipeline.\n> It describes general tactical concepts only. It contains no real match data,\n> no statistics and no observations about real teams or players.\n\n# Build-up Play\n\n## What build-up play is\n\nBuild-up play is the phase in which a team in possession moves the ball from its own\ndefensive third towards the middle third with the aim of creating a favourable situation\nfor progression. It usually begins with the goalkeeper or the centre-backs after a goal\nkick, a back pass or a regain of possession deep in the team's own half.\n\nThe main objective is not simply to keep the ball. A good build-up creates an advantage:\na free player between the opponent's lines, a numerical superiority in one zone, or a\npositional advantage that lets a player receive facing forward.\n\n## Common structures\n\nTeams organise the first line of build-up in different shapes. Typical examples are:\n\n- **Back two with a single pivot.** The two centre-backs split wide and one central\nmidfielder drops in front of them, forming a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural",
+      ".\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play forward quickly. Coaches often teach receiving on the back foot for this\nreason.\n\n**Patience and tempo changes.** Circulating the ball can move the opponent's block and\ncreate a gap. The moment a passing lane opens, the tempo should increase so that the\nopponent cannot recover its shape.\n\n## Risks\n\nBuild-up from the back carries risk. A loss of possession close to the own goal can\nlead directly to a scoring chance for the opponent. Teams therefore usually define\nclear alternatives:\n\n- a longer pass to a target forward when short options are covered;\n- a switch of play to the weak side;\n- rest-defence positions, so that players behind the ball are ready to defend if the\nball is lost.\n\n## What data can and cannot show\n\nEvent data records passes, receptions and their locations, so it can show where a team\nprogressed the ball and which players were frequently involved. It cannot by itself show\nthe positions of all players when a pass was made. Questions about spacing, body\norientation or the exact shape of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related",
+      "# Player profile: Frans Deli (Macarthur FC) — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. Season averages per match, only performances above 60 minutes.\n\nFrans Deli (Midfield, Macarthur FC, born 2005-07-08) in A-League 2024/2025: 4 matches in the physical data.\nPhysical output of Frans Deli per match: total distance 9370 m (119 m per minute), high-speed running 370 m, sprint distance 34 m in 2.8 sprints, 2.5 high accelerations, 8.2 high decelerations. Top speed (PSV-99) 25.2 km/h.\nOff-ball runs of Frans Deli per 30 minutes of team possession: 22.0 runs — runs in behind 0.6, runs ahead of the ball 2.2, coming short 8.8, cross receiver 0.0, overlaps 0.6, underlaps 1.6, support 4.4. Dangerous runs 2.2, runs into the penalty area 2.2, runs that received the ball 3",
+      "# Player profile: Luke Shaw (England) at UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nLuke Shaw played for England at UEFA Euro 2024, mostly as Left Center Back: 3 matches (1 starts), about 188 minutes.\nAttack: 0 goals (0 penalty shots taken), 0 assists, 0 shots, xG 0.00, xA 0.05, 1 key passes, 1 completed dribbles.\nPassing: 88 passes, completion 89%, 11 progressive passes (5.3 per 90).\nDefending and pressing: 17 pressures (8.1 per 90), 2 counterpresses, 1 ball recoveries, 2 interceptions, 1 tackles won."
+    ],
+    "latency_ms": 3965.2
+  },
+  {
+    "id": "q03",
+    "question": "In build-up play, what risk does losing possession close to the own goal create?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "cba0bf02-cbd8-5951-9739-2f6059394c79",
+        "score": 0.5944,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce",
+        "score": 0.5819,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.5751,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "983df6bf-e20b-50b5-b972-09ad63ff4beb",
+        "score": 0.5489,
+        "source_path": "skillcorner/a_league_2024_2025/players/panagiotis_kikianis_adelaide_united_football_club.md"
+      },
+      {
+        "chunk_id": "b0a14850-9c49-5e87-a115-12522d38bbaf",
+        "score": 0.546,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.5361,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "01d88625-7dcc-5da4-ba2a-25c3e7d31f8b",
+        "score": 0.5359,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "648e7799-c776-5a05-902a-81f86c2d97ca",
+        "score": 0.5227,
+        "source_path": "skillcorner/a_league_2024_2025/players/brendan_hamill_melbourne_victory_football_club.md"
+      },
+      {
+        "chunk_id": "628004e0-d4aa-5cdd-8312-1ff6beaeac2b",
+        "score": 0.5161,
+        "source_path": "skillcorner/a_league_2024_2025/players/bradley_tapp_central_coast_mariners_football_club.md"
+      },
+      {
+        "chunk_id": "e9959a97-ef20-5642-90f8-d7e037eb6b7e",
+        "score": 0.5145,
+        "source_path": "skillcorner/a_league_2024_2025/players/james_donachie_western_united.md"
+      }
+    ],
+    "answer": "In build-up play, losing possession close to the own goal can lead directly to a scoring chance for the opponent [2].",
+    "contexts": [
+      "> **EDUCATIONAL SAMPLE MATERIAL.** Written for testing the TACTIQ indexing pipeline.\n> It describes general tactical concepts only. It contains no real match data,\n> no statistics and no observations about real teams or players.\n\n# Build-up Play\n\n## What build-up play is\n\nBuild-up play is the phase in which a team in possession moves the ball from its own\ndefensive third towards the middle third with the aim of creating a favourable situation\nfor progression. It usually begins with the goalkeeper or the centre-backs after a goal\nkick, a back pass or a regain of possession deep in the team's own half.\n\nThe main objective is not simply to keep the ball. A good build-up creates an advantage:\na free player between the opponent's lines, a numerical superiority in one zone, or a\npositional advantage that lets a player receive facing forward.\n\n## Common structures\n\nTeams organise the first line of build-up in different shapes. Typical examples are:\n\n- **Back two with a single pivot.** The two centre-backs split wide and one central\nmidfielder drops in front of them, forming a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural",
+      ".\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play forward quickly. Coaches often teach receiving on the back foot for this\nreason.\n\n**Patience and tempo changes.** Circulating the ball can move the opponent's block and\ncreate a gap. The moment a passing lane opens, the tempo should increase so that the\nopponent cannot recover its shape.\n\n## Risks\n\nBuild-up from the back carries risk. A loss of possession close to the own goal can\nlead directly to a scoring chance for the opponent. Teams therefore usually define\nclear alternatives:\n\n- a longer pass to a target forward when short options are covered;\n- a switch of play to the weak side;\n- rest-defence positions, so that players behind the ball are ready to defend if the\nball is lost.\n\n## What data can and cannot show\n\nEvent data records passes, receptions and their locations, so it can show where a team\nprogressed the ball and which players were frequently involved. It cannot by itself show\nthe positions of all players when a pass was made. Questions about spacing, body\norientation or the exact shape of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related",
+      "| Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes | High physical demand over a full match\nOpponent's build-up disrupted | A press that is beaten can lead to an overload",
+      ".3, overlaps 0.0, underlaps 0.0, support 0.1. Dangerous runs 0.3, runs into the penalty area 0.3, runs that received the ball 2.2.\nPassing of Panagiotis Kikianis per 30 minutes of team possession: 71.4 passes attempted, completion 89%, line-breaking passes completed 14.4, passes to a teammate's run completed 5.3, dangerous passes completed 0.6.",
+      "team attacks. Their\npositions decide how well the team can react to a loss. A typical goal is to keep enough\nplayers to control the opponent's forwards and to block the central passing lanes.\n\n## Tactical fouls and discipline\n\nIn some situations a player may stop a counter-attack with a foul. This is part of the\ngame but carries a disciplinary risk, and it is not a substitute for good rest-defence\norganisation.\n\n## Analysis note\n\nEvent data can show where possession was lost and what happened in the following\nactions. To judge whether players were in good rest-defence positions at the moment of the\nloss, an analyst normally needs tracking data or video."
+    ],
+    "latency_ms": 3173.0
+  },
+  {
+    "id": "q04",
+    "question": "Where does a high-pressing team try to win the ball back?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+        "score": 0.5889,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.5385,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "01d88625-7dcc-5da4-ba2a-25c3e7d31f8b",
+        "score": 0.5377,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "c75f5f79-523e-558b-99a1-7b95cb872603",
+        "score": 0.4962,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce",
+        "score": 0.4839,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "e55ec5c4-aacb-5042-b6ab-42b5310e1f99",
+        "score": 0.4713,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-07-06_england_vs_switzerland.md"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.4685,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "74fe61e7-e059-5c45-a7d3-93a1bd88d507",
+        "score": 0.4665,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "cba0bf02-cbd8-5951-9739-2f6059394c79",
+        "score": 0.4623,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "1c328b64-faa3-5c10-8c28-d7c4d23ea814",
+        "score": 0.4544,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-12-20_bayer_leverkusen_vs_bochum.md"
+      }
+    ],
+    "answer": "A high-pressing team tries to win the ball back in the opponent's half, often close to the opponent's goal [1].",
+    "contexts": [
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline. It describes general tactical concepts only. It contains no real match data, no statistics and no observations about real teams or players.\nHigh Pressing\nHigh pressing is a defensive approach in which a team tries to win the ball back in the opponent's half, often close to the opponent's goal. Instead of retreating, the forwards and midfielders put pressure on the defenders and the goalkeeper while they build up.\nPressing triggers\nTeams usually press on agreed signals called pressing triggers, for example a slow or inaccurate pass, a pass to a full-back near the touchline, a player receiving with their back to goal, or a heavy first touch.\nRequirements\nHigh pressing requires the whole team to move up together. If the forwards press but the defensive line stays deep, large spaces open between the lines. A high defensive line, good timing and physical endurance are therefore important.\nSummary of advantages and risks:\nAnalysis note\nEvent data can show where a team won the ball and how often the opponent played long. The coordination of the pressing players and their exact distances normally require tracking data or video.\nAdvantage | Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes",
+      "| Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes | High physical demand over a full match\nOpponent's build-up disrupted | A press that is beaten can lead to an overload",
+      "Requirements and risks\nCounterpressing works best when players are close to each other when the ball is lost, so several\nof them can press together. If the distances are large, one player pressing alone is easily\nbypassed.\nIf counterpressing fails, the opponent may find space to counter-attack. Teams therefore combine\nit with rest defence: a few players stay behind the ball to protect against counter-attacks.\nAnalysis note: event data can show possession regains shortly after losses. The distances\nbetween players at the moment of the loss normally require tracking data or video.",
+      "a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural\nthird centre-back, a full-back who stays narrow, or a midfielder who drops between\nthe centre-backs.\n- **Back four with a double pivot.** Two central midfielders offer short options in\nfront of the back line, which gives security against counter-attacks after a loss.\n\nThe choice of structure often depends on how many players the opponent commits to the\nfirst pressing line. A common principle is to have one more player in the first line of\nbuild-up than the opponent has in its first pressing line.\n\n## Key principles\n\n**Width and depth.** Players spread across the pitch to stretch the opponent. Wide\nplayers hold the touchline and a forward pins the opponent's back line, creating space\nbetween the lines for midfielders.\n\n**Third-man combinations.** When a direct pass to a player is blocked, the ball can be\nplayed to a second player who then finds the third, free player. This is one of the most\nreliable ways to break a compact press.\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play",
+      ".\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play forward quickly. Coaches often teach receiving on the back foot for this\nreason.\n\n**Patience and tempo changes.** Circulating the ball can move the opponent's block and\ncreate a gap. The moment a passing lane opens, the tempo should increase so that the\nopponent cannot recover its shape.\n\n## Risks\n\nBuild-up from the back carries risk. A loss of possession close to the own goal can\nlead directly to a scoring chance for the opponent. Teams therefore usually define\nclear alternatives:\n\n- a longer pass to a target forward when short options are covered;\n- a switch of play to the weak side;\n- rest-defence positions, so that players behind the ball are ready to defend if the\nball is lost.\n\n## What data can and cannot show\n\nEvent data records passes, receptions and their locations, so it can show where a team\nprogressed the ball and which players were frequently involved. It cannot by itself show\nthe positions of all players when a pass was made. Questions about spacing, body\norientation or the exact shape of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related"
+    ],
+    "latency_ms": 1217.9
+  },
+  {
+    "id": "q05",
+    "question": "What alternative term is used for counterpressing?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "74fe61e7-e059-5c45-a7d3-93a1bd88d507",
+        "score": 0.5464,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "01d88625-7dcc-5da4-ba2a-25c3e7d31f8b",
+        "score": 0.3644,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "0b592d9c-3494-5db4-92b9-caf211c9cc3c",
+        "score": 0.1653,
+        "source_path": "statsbomb/african_cup_of_nations_2023/leaderboards.md"
+      },
+      {
+        "chunk_id": "20217dca-e845-58c6-bf92-728735386968",
+        "score": 0.1586,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.1571,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "c68e2fb8-af16-5cd3-89c7-6c8ddf589032",
+        "score": 0.1528,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "b0a14850-9c49-5e87-a115-12522d38bbaf",
+        "score": 0.1425,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.1338,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.1322,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "24ff190a-f064-516f-9418-f7f4a08c064f",
+        "score": 0.1298,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-21_south_africa_vs_namibia.md"
+      }
+    ],
+    "answer": "The alternative term used for counterpressing is **gegenpressing** [1].",
+    "contexts": [
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline. It\ndescribes general tactical concepts only. It contains no real match data, no statistics and no\nobservations about real teams or players.\nCOUNTERPRESSING\nCounterpressing (also called gegenpressing) means pressing the ball immediately after losing it.\nThe players closest to the ball try to win it back within a few seconds, before the opponent can\nlook up and start a counter-attack.\nWhy it can work: at the moment a team wins the ball it is often still in a defensive shape, and its\nplayers may not yet be positioned to attack. Pressing at once can catch the opponent in this\nunstable moment.",
+      "Requirements and risks\nCounterpressing works best when players are close to each other when the ball is lost, so several\nof them can press together. If the distances are large, one player pressing alone is easily\nbypassed.\nIf counterpressing fails, the opponent may find space to counter-attack. Teams therefore combine\nit with rest defence: a few players stay behind the ball to protect against counter-attacks.\nAnalysis note: event data can show possession regains shortly after losses. The distances\nbetween players at the moment of the loss normally require tracking data or video."
+    ],
+    "latency_ms": 2664.2
+  },
+  {
+    "id": "q06",
+    "question": "What is the downside of using a tactical foul to stop a counter-attack?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "01d88625-7dcc-5da4-ba2a-25c3e7d31f8b",
+        "score": 0.4985,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "b0a14850-9c49-5e87-a115-12522d38bbaf",
+        "score": 0.4896,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.4882,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "74fe61e7-e059-5c45-a7d3-93a1bd88d507",
+        "score": 0.4742,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "20217dca-e845-58c6-bf92-728735386968",
+        "score": 0.4723,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "c68e2fb8-af16-5cd3-89c7-6c8ddf589032",
+        "score": 0.4716,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+        "score": 0.4005,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "a1215c72-6f02-5e12-a2cc-1a8e409bacd0",
+        "score": 0.3862,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-16_mali_vs_south_africa.md"
+      },
+      {
+        "chunk_id": "9be2597c-3689-521a-aea6-e6d358c5597c",
+        "score": 0.3824,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-26_tunisia_vs_australia.md"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.3728,
+        "source_path": "high_pressing.docx"
+      }
+    ],
+    "answer": "The downside of using a tactical foul to stop a counter-attack is that it carries a disciplinary risk [2].",
+    "contexts": [
+      "Requirements and risks\nCounterpressing works best when players are close to each other when the ball is lost, so several\nof them can press together. If the distances are large, one player pressing alone is easily\nbypassed.\nIf counterpressing fails, the opponent may find space to counter-attack. Teams therefore combine\nit with rest defence: a few players stay behind the ball to protect against counter-attacks.\nAnalysis note: event data can show possession regains shortly after losses. The distances\nbetween players at the moment of the loss normally require tracking data or video.",
+      "team attacks. Their\npositions decide how well the team can react to a loss. A typical goal is to keep enough\nplayers to control the opponent's forwards and to block the central passing lanes.\n\n## Tactical fouls and discipline\n\nIn some situations a player may stop a counter-attack with a foul. This is part of the\ngame but carries a disciplinary risk, and it is not a substitute for good rest-defence\norganisation.\n\n## Analysis note\n\nEvent data can show where possession was lost and what happened in the following\nactions. To judge whether players were in good rest-defence positions at the moment of the\nloss, an analyst normally needs tracking data or video.",
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline.\nIt describes general tactical concepts only. It contains no real match data,\nno statistics and no observations about real teams or players.\n\nLOW BLOCK\n\nWhat a low block is\nA low block is a defensive organisation in which a team defends close to its own goal,\nusually with its last line near the edge of its own penalty area. The team gives up\nterritory in exchange for compact spaces: the opponent has the ball, but little room\nbetween and behind the defensive lines.\n\nTypical shape\nCommon low-block shapes are 4-4-2, 4-5-1 and 5-4-1. The distances between the lines\nare kept short so that a pass into the space between the lines can be pressed at once.\nWide players often help their full-backs, creating two-versus-one situations near the\ntouchline.\n\nStrengths\n- Little space behind the defence, so runs in behind are less dangerous.\n- The central area in front of goal is crowded.\n- After winning the ball, there may be large spaces for a counter-attack.\n\nWeaknesses\n- The opponent can keep possession for long periods.\n- Crosses, second balls and shots from outside the box become important risks.\n- Counter-attacks start far from the",
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline. It\ndescribes general tactical concepts only. It contains no real match data, no statistics and no\nobservations about real teams or players.\nCOUNTERPRESSING\nCounterpressing (also called gegenpressing) means pressing the ball immediately after losing it.\nThe players closest to the ball try to win it back within a few seconds, before the opponent can\nlook up and start a counter-attack.\nWhy it can work: at the moment a team wins the ball it is often still in a defensive shape, and its\nplayers may not yet be positioned to attack. Pressing at once can catch the opponent in this\nunstable moment.",
+      "> **EDUCATIONAL SAMPLE MATERIAL.** Written for testing the TACTIQ indexing pipeline.\n> It describes general tactical concepts only. It contains no real match data,\n> no statistics and no observations about real teams or players.\n\n# Defensive Transitions\n\n## Definition\n\nA defensive transition is the short period immediately after a team loses possession.\nDuring this moment the team is often out of its defensive shape, because players were\npositioned to attack: full-backs may be high, midfielders may be ahead of the ball and\nthe distances between players may be large.\n\n## Two main reactions\n\n1. **Immediate pressure on the ball (counterpressing).** Nearby players try to win the\nball back within a few seconds, before the opponent can organise a counter-attack.\n2. **Recovery and delay.** Players run back towards their own goal, protect the central\narea and delay the opponent until enough teammates are behind the ball.\n\nMany teams combine both: the players closest to the ball press, while the players further\naway recover and cover the most dangerous spaces.\n\n## Rest defence\n\nRest defence describes the players who stay behind the ball while the team attacks. Their\npositions decide how well the team can react to a loss. A typical goal is to keep enough\nplayers to"
+    ],
+    "latency_ms": 902.1
+  },
+  {
+    "id": "q07",
+    "question": "What are the two main reactions in a defensive transition, and which one is also called counterpressing?",
+    "type": "multi_hop",
+    "retrieved": [
+      {
+        "chunk_id": "20217dca-e845-58c6-bf92-728735386968",
+        "score": 0.5112,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "74fe61e7-e059-5c45-a7d3-93a1bd88d507",
+        "score": 0.4782,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "01d88625-7dcc-5da4-ba2a-25c3e7d31f8b",
+        "score": 0.4044,
+        "source_path": "counterpressing.pdf"
+      },
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.36,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.3596,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "b0a14850-9c49-5e87-a115-12522d38bbaf",
+        "score": 0.352,
+        "source_path": "defensive_transitions.md"
+      },
+      {
+        "chunk_id": "c68e2fb8-af16-5cd3-89c7-6c8ddf589032",
+        "score": 0.3344,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "cba0bf02-cbd8-5951-9739-2f6059394c79",
+        "score": 0.3342,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+        "score": 0.3103,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.3079,
+        "source_path": "high_pressing.docx"
+      }
+    ],
+    "answer": "The two main reactions in a defensive transition are:\n1. Immediate pressure on the ball (counterpressing) [1].\n2. Recovery and delay [1].\n\nThe reaction that is also called counterpressing is **immediate pressure on the ball** (or counterpressing) [1], [2].",
+    "contexts": [
+      "> **EDUCATIONAL SAMPLE MATERIAL.** Written for testing the TACTIQ indexing pipeline.\n> It describes general tactical concepts only. It contains no real match data,\n> no statistics and no observations about real teams or players.\n\n# Defensive Transitions\n\n## Definition\n\nA defensive transition is the short period immediately after a team loses possession.\nDuring this moment the team is often out of its defensive shape, because players were\npositioned to attack: full-backs may be high, midfielders may be ahead of the ball and\nthe distances between players may be large.\n\n## Two main reactions\n\n1. **Immediate pressure on the ball (counterpressing).** Nearby players try to win the\nball back within a few seconds, before the opponent can organise a counter-attack.\n2. **Recovery and delay.** Players run back towards their own goal, protect the central\narea and delay the opponent until enough teammates are behind the ball.\n\nMany teams combine both: the players closest to the ball press, while the players further\naway recover and cover the most dangerous spaces.\n\n## Rest defence\n\nRest defence describes the players who stay behind the ball while the team attacks. Their\npositions decide how well the team can react to a loss. A typical goal is to keep enough\nplayers to",
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline. It\ndescribes general tactical concepts only. It contains no real match data, no statistics and no\nobservations about real teams or players.\nCOUNTERPRESSING\nCounterpressing (also called gegenpressing) means pressing the ball immediately after losing it.\nThe players closest to the ball try to win it back within a few seconds, before the opponent can\nlook up and start a counter-attack.\nWhy it can work: at the moment a team wins the ball it is often still in a defensive shape, and its\nplayers may not yet be positioned to attack. Pressing at once can catch the opponent in this\nunstable moment.",
+      "Requirements and risks\nCounterpressing works best when players are close to each other when the ball is lost, so several\nof them can press together. If the distances are large, one player pressing alone is easily\nbypassed.\nIf counterpressing fails, the opponent may find space to counter-attack. Teams therefore combine\nit with rest defence: a few players stay behind the ball to protect against counter-attacks.\nAnalysis note: event data can show possession regains shortly after losses. The distances\nbetween players at the moment of the loss normally require tracking data or video.",
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline.\nIt describes general tactical concepts only. It contains no real match data,\nno statistics and no observations about real teams or players.\n\nLOW BLOCK\n\nWhat a low block is\nA low block is a defensive organisation in which a team defends close to its own goal,\nusually with its last line near the edge of its own penalty area. The team gives up\nterritory in exchange for compact spaces: the opponent has the ball, but little room\nbetween and behind the defensive lines.\n\nTypical shape\nCommon low-block shapes are 4-4-2, 4-5-1 and 5-4-1. The distances between the lines\nare kept short so that a pass into the space between the lines can be pressed at once.\nWide players often help their full-backs, creating two-versus-one situations near the\ntouchline.\n\nStrengths\n- Little space behind the defence, so runs in behind are less dangerous.\n- The central area in front of goal is crowded.\n- After winning the ball, there may be large spaces for a counter-attack.\n\nWeaknesses\n- The opponent can keep possession for long periods.\n- Crosses, second balls and shots from outside the box become important risks.\n- Counter-attacks start far from the",
+      "of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related to the opponent's pressing strategy (see high pressing),\nto rest defence, and to defensive transitions after a loss of possession in the first\nor second third of the pitch."
+    ],
+    "latency_ms": 2975.5
+  },
+  {
+    "id": "q08",
+    "question": "When the opponent uses high pressing, how should a team choose its build-up structure?",
+    "type": "multi_hop",
+    "retrieved": [
+      {
+        "chunk_id": "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+        "score": 0.6729,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.5858,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "c75f5f79-523e-558b-99a1-7b95cb872603",
+        "score": 0.5287,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "cba0bf02-cbd8-5951-9739-2f6059394c79",
+        "score": 0.4987,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.4865,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.4785,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce",
+        "score": 0.456,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "e55ec5c4-aacb-5042-b6ab-42b5310e1f99",
+        "score": 0.4392,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-07-06_england_vs_switzerland.md"
+      },
+      {
+        "chunk_id": "ed20ef57-16eb-51e8-be0a-a936056ec46b",
+        "score": 0.423,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2024-01-13_augsburg_vs_bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "dfb9b714-9e37-5e89-a79a-f222284069a0",
+        "score": 0.4218,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-06-14_germany_vs_scotland.md"
+      }
+    ],
+    "answer": "A common principle when choosing a build-up structure is to have one more player in the first line of build-up than the opponent commits to its first pressing line [3].",
+    "contexts": [
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline. It describes general tactical concepts only. It contains no real match data, no statistics and no observations about real teams or players.\nHigh Pressing\nHigh pressing is a defensive approach in which a team tries to win the ball back in the opponent's half, often close to the opponent's goal. Instead of retreating, the forwards and midfielders put pressure on the defenders and the goalkeeper while they build up.\nPressing triggers\nTeams usually press on agreed signals called pressing triggers, for example a slow or inaccurate pass, a pass to a full-back near the touchline, a player receiving with their back to goal, or a heavy first touch.\nRequirements\nHigh pressing requires the whole team to move up together. If the forwards press but the defensive line stays deep, large spaces open between the lines. A high defensive line, good timing and physical endurance are therefore important.\nSummary of advantages and risks:\nAnalysis note\nEvent data can show where a team won the ball and how often the opponent played long. The coordination of the pressing players and their exact distances normally require tracking data or video.\nAdvantage | Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes",
+      "of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related to the opponent's pressing strategy (see high pressing),\nto rest defence, and to defensive transitions after a loss of possession in the first\nor second third of the pitch.",
+      "a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural\nthird centre-back, a full-back who stays narrow, or a midfielder who drops between\nthe centre-backs.\n- **Back four with a double pivot.** Two central midfielders offer short options in\nfront of the back line, which gives security against counter-attacks after a loss.\n\nThe choice of structure often depends on how many players the opponent commits to the\nfirst pressing line. A common principle is to have one more player in the first line of\nbuild-up than the opponent has in its first pressing line.\n\n## Key principles\n\n**Width and depth.** Players spread across the pitch to stretch the opponent. Wide\nplayers hold the touchline and a forward pins the opponent's back line, creating space\nbetween the lines for midfielders.\n\n**Third-man combinations.** When a direct pass to a player is blocked, the ball can be\nplayed to a second player who then finds the third, free player. This is one of the most\nreliable ways to break a compact press.\n\n**Body orientation.** A player who receives with an open body shape can see more of the\npitch and play",
+      "> **EDUCATIONAL SAMPLE MATERIAL.** Written for testing the TACTIQ indexing pipeline.\n> It describes general tactical concepts only. It contains no real match data,\n> no statistics and no observations about real teams or players.\n\n# Build-up Play\n\n## What build-up play is\n\nBuild-up play is the phase in which a team in possession moves the ball from its own\ndefensive third towards the middle third with the aim of creating a favourable situation\nfor progression. It usually begins with the goalkeeper or the centre-backs after a goal\nkick, a back pass or a regain of possession deep in the team's own half.\n\nThe main objective is not simply to keep the ball. A good build-up creates an advantage:\na free player between the opponent's lines, a numerical superiority in one zone, or a\npositional advantage that lets a player receive facing forward.\n\n## Common structures\n\nTeams organise the first line of build-up in different shapes. Typical examples are:\n\n- **Back two with a single pivot.** The two centre-backs split wide and one central\nmidfielder drops in front of them, forming a triangle.\n- **Back three.** A third player joins the centre-backs. This can be a natural",
+      "| Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes | High physical demand over a full match\nOpponent's build-up disrupted | A press that is beaten can lead to an overload"
+    ],
+    "latency_ms": 995.6
+  },
+  {
+    "id": "q09",
+    "question": "How does a low block differ from high pressing in where the team defends?",
+    "type": "comparison",
+    "retrieved": [
+      {
+        "chunk_id": "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+        "score": 0.6637,
+        "source_path": "low_block.txt"
+      },
+      {
+        "chunk_id": "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+        "score": 0.6444,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "e55ec5c4-aacb-5042-b6ab-42b5310e1f99",
+        "score": 0.5099,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-07-06_england_vs_switzerland.md"
+      },
+      {
+        "chunk_id": "89371f23-c7bb-5ba0-8f64-4e7fc81bccd5",
+        "score": 0.504,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "5524dd0e-bd89-55a6-862f-5a83ec43f1ab",
+        "score": 0.4981,
+        "source_path": "high_pressing.docx"
+      },
+      {
+        "chunk_id": "c75f5f79-523e-558b-99a1-7b95cb872603",
+        "score": 0.4893,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "fbb69e0e-1b31-5488-9371-ba6676dc6832",
+        "score": 0.4857,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-05_japan_vs_croatia.md"
+      },
+      {
+        "chunk_id": "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce",
+        "score": 0.4775,
+        "source_path": "build_up_play.md"
+      },
+      {
+        "chunk_id": "3ffeb08b-2e47-5bd8-870a-39e1839bc84c",
+        "score": 0.4767,
+        "source_path": "wyscout/uefa_euro_2016/matches/2016-06-30_poland_vs_portugal.md"
+      },
+      {
+        "chunk_id": "3915fcde-2152-5de1-b9f0-481a618a0666",
+        "score": 0.4761,
+        "source_path": "wyscout/uefa_euro_2016/matches/2016-07-07_germany_vs_france.md"
+      }
+    ],
+    "answer": "A low block is a defensive organisation where a team defends close to its own goal, usually with its last line near the edge of its own penalty area and giving up territory [1]. In contrast, high pressing is a defensive approach where a team tries to win the ball back in the opponent's half, often close to the opponent's goal, instead of retreating [2].",
+    "contexts": [
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline.\nIt describes general tactical concepts only. It contains no real match data,\nno statistics and no observations about real teams or players.\n\nLOW BLOCK\n\nWhat a low block is\nA low block is a defensive organisation in which a team defends close to its own goal,\nusually with its last line near the edge of its own penalty area. The team gives up\nterritory in exchange for compact spaces: the opponent has the ball, but little room\nbetween and behind the defensive lines.\n\nTypical shape\nCommon low-block shapes are 4-4-2, 4-5-1 and 5-4-1. The distances between the lines\nare kept short so that a pass into the space between the lines can be pressed at once.\nWide players often help their full-backs, creating two-versus-one situations near the\ntouchline.\n\nStrengths\n- Little space behind the defence, so runs in behind are less dangerous.\n- The central area in front of goal is crowded.\n- After winning the ball, there may be large spaces for a counter-attack.\n\nWeaknesses\n- The opponent can keep possession for long periods.\n- Crosses, second balls and shots from outside the box become important risks.\n- Counter-attacks start far from the",
+      "EDUCATIONAL SAMPLE MATERIAL. Written for testing the TACTIQ indexing pipeline. It describes general tactical concepts only. It contains no real match data, no statistics and no observations about real teams or players.\nHigh Pressing\nHigh pressing is a defensive approach in which a team tries to win the ball back in the opponent's half, often close to the opponent's goal. Instead of retreating, the forwards and midfielders put pressure on the defenders and the goalkeeper while they build up.\nPressing triggers\nTeams usually press on agreed signals called pressing triggers, for example a slow or inaccurate pass, a pass to a full-back near the touchline, a player receiving with their back to goal, or a heavy first touch.\nRequirements\nHigh pressing requires the whole team to move up together. If the forwards press but the defensive line stays deep, large spaces open between the lines. A high defensive line, good timing and physical endurance are therefore important.\nSummary of advantages and risks:\nAnalysis note\nEvent data can show where a team won the ball and how often the opponent played long. The coordination of the pressing players and their exact distances normally require tracking data or video.\nAdvantage | Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes",
+      "= more intense pressing), 16 ball regains in the opponent's 40% of the pitch. Dribbles 11/18 completed, fouls committed 9.\n\nSwitzerland against England (UEFA Euro 2024, Quarter-finals, 2024-07-06): xG 1.20 from 12 shots (3 on target, 1 big chances with xG >= 0.3). Possession about 48%. Passes 673, completion 89%, 82 passes under pressure, 91 progressive passes, 13 completed passes into the box, 15 crosses, 0 through balls, 6 key passes. Pressing: 190 pressures (54 in the attacking third), 39 counterpresses, PPDA 21.2 (lower = more intense pressing), 10 ball regains in the opponent's 40% of the pitch. Dribbles 4/6 completed, fouls committed 15.\n\n## Key players\nIn England vs Switzerland (UEFA Euro 2024, Quarter-finals, 2024-07-06), highest xG: Breel-Donald Embolo (Switzerland, 0.90), Kobbie Mainoo (England, 0.15), Jude Bellingham (England, 0.13).\nIn England vs Switzerland (UEFA Euro 202",
+      "of the build-up structure normally require tracking data\nor video review.\n\n## Related concepts\n\nBuild-up play is closely related to the opponent's pressing strategy (see high pressing),\nto rest defence, and to defensive transitions after a loss of possession in the first\nor second third of the pitch.",
+      "| Risk\nBall won close to the opponent's goal | Space behind a high defensive line\nOpponent forced into long, hurried passes | High physical demand over a full match\nOpponent's build-up disrupted | A press that is beaten can lead to an overload"
+    ],
+    "latency_ms": 947.4
+  },
+  {
+    "id": "q10",
+    "question": "What was the penalty shootout score in the FIFA World Cup 2022 Final between Argentina and France?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "fad86779-6136-5349-8ee6-f0321b2a9f80",
+        "score": 0.6638,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "fadc86ff-5539-5b22-b6f3-456eb2d97660",
+        "score": 0.5915,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/argentina.md"
+      },
+      {
+        "chunk_id": "d7c2778f-3e8b-5bd8-b6c0-d5d07ee8b30a",
+        "score": 0.5871,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "a2242c27-1cd3-5ffd-b8d5-8e2b7f1bf79b",
+        "score": 0.5687,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-09_netherlands_vs_argentina.md"
+      },
+      {
+        "chunk_id": "53100b15-90df-5ba8-9dfa-224043097beb",
+        "score": 0.5642,
+        "source_path": "wyscout/fifa_world_cup_2018/matches/2018-06-16_france_vs_australia.md"
+      },
+      {
+        "chunk_id": "d43612b7-7fbd-5114-a485-81526c534923",
+        "score": 0.5556,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-22_argentina_vs_saudi_arabia.md"
+      },
+      {
+        "chunk_id": "e93ad3a7-8f7a-51bd-a58d-7071e42d6280",
+        "score": 0.5549,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-13_argentina_vs_croatia.md"
+      },
+      {
+        "chunk_id": "7ccee12a-faa9-5187-89cb-79276900b32d",
+        "score": 0.5546,
+        "source_path": "wyscout/fifa_world_cup_2018/matches/2018-06-30_france_vs_argentina.md"
+      },
+      {
+        "chunk_id": "071bc676-9582-58f7-a0d0-13d9a448fa8d",
+        "score": 0.5504,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-28_portugal_vs_uruguay.md"
+      },
+      {
+        "chunk_id": "acb14219-c47f-522b-99c6-329cb53f3a1b",
+        "score": 0.5485,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-06-29_switzerland_vs_italy.md"
+      }
+    ],
+    "answer": "The penalty shootout score in the FIFA World Cup 2022 Final between Argentina and France was 4-2 in favor of Argentina [1].",
+    "contexts": [
+      "# Match report: Argentina 3-3 France (Argentina won on penalties), shootout 4-2\nCompetition: FIFA World Cup 2022, Final, 2022-12-18. Stadium: Lusail Stadium. Referee: Szymon Marciniak. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 3-3 France (Argentina won on penalties), shootout 4-2 (FIFA World Cup 2022, Final, 2022-12-18). Goals: 22' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 35' Ángel Fabián Di María Hernández (Argentina), assist Alexis Mac Allister, xG 0.30; 79' Kylian Mbappé Lottin (France) (penalty), xG 0.78; 80' Kylian Mbappé Lottin (France), assist Marcus Thuram, xG 0.10; 107' Lionel Andrés Messi Cuccittini (Argentina), xG 0.49; 117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-",
+      "# Team profile: Argentina at FIFA World Cup 2022\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 7 matches of Argentina in the StatsBomb data for FIFA World Cup 2022.\n\n## Results\nArgentina at FIFA World Cup 2022: 4 wins, 2 draws, 1 losses; goals 15 scored, 8 conceded. Matches: Argentina 1-2 Saudi Arabia (Group Stage); Argentina 2-0 Mexico (Group Stage); Poland 0-2 Argentina (Group Stage); Argentina 2-1 Australia (Round of 16); Netherlands 2-2 Argentina (Argentina won on penalties), shootout 3-4 (Quarter-finals); Argentina 3-0 Croatia (Semi-finals); Argentina 3-3 France (Argentina won on penalties), shootout 4-2 (Final).\n\n## Playing style (per match averages)\nArgentina at FIFA World Cup 2022 averaged xG 1.99 for and 0.61 against, 14.4 shots, possession about 59%, 659 passes with 85% completion, 84.3 progressive passes, 10.3 passes into the box, 11.7 crosses per match.\nPressing profile of Argentina at FIFA",
+      "117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-ups and formations\nArgentina started in a 4-3-3 against France (FIFA World Cup 2022, Final, 2022-12-18): Damián Emiliano Martínez, Nahuel Molina Lucero, Cristian Gabriel Romero, Nicolás Hernán Otamendi, Nicolás Alejandro Tagliafico, Enzo Fernandez, Rodrigo Javier De Paul, Alexis Mac Allister, Lionel Andrés Messi Cuccittini, Ángel Fabián Di María Hernández, Julián Álvarez.\nFrance started in a 4-2-3-1 against Argentina (FIFA World Cup 2022, Final, 2022-12-18): Hugo Lloris, Jules Koundé, Raphaël Varane, Dayotchanculle Upamecano, Theo Bernard François Hernández, Aurélien Djani Tchouaméni, Adrien Rabiot, Ousmane Dembélé, Antoine Griezmann, Kylian Mbappé Lottin, Olivier Giroud.\n\n## Team statistics\nArgentina against France (FIFA World Cup 2022, Final, 2022-12-18): xG 2.76 from 20 shots (10 on target, 3 big chances",
+      "# Match report: Netherlands 2-2 Argentina (Argentina won on penalties), shootout 3-4\nCompetition: FIFA World Cup 2022, Quarter-finals, 2022-12-09. Stadium: Lusail Stadium. Referee: Antonio Miguel Mateu Lahoz. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nNetherlands 2-2 Argentina (Argentina won on penalties), shootout 3-4 (FIFA World Cup 2022, Quarter-finals, 2022-12-09). Goals: 34' Nahuel Molina Lucero (Argentina), assist Lionel Andrés Messi Cuccittini, xG 0.43; 72' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 82' Wout Weghorst (Netherlands), assist Steven Berghuis, xG 0.05; 100' Wout Weghorst (Netherlands), assist Teun Koopmeiners, xG 0.22.\n\n## Line-ups and formations\nNetherlands started in a 3-4-1-2 against Argentina (FIFA World Cup 2022, Quarter-finals",
+      "# Match report: France 2-1 Australia\nCompetition: FIFA World Cup 2018, 2018-06-16, Kazan' Arena. Data source: Wyscout public soccer-logs dataset (Pappalardo et al., 2019, Scientific Data, CC BY 4.0, https://figshare.com/collections/Soccer_match_event_dataset/4415000).\n\n## Result and goals\nFrance 2-1 Australia (FIFA World Cup 2018, 2018-06-16, Kazan' Arena). Half-time 0-0. Goals: 57' A. Griezmann (France) (penalty); 61' M. Jedinak (Australia) (penalty); 79' own goal by A. Behich (Australia) for France.\n\n## Line-ups\nFrance starting XI against Australia (FIFA World Cup 2018, 2018-06-16, Kazan' Arena): O. Dembélé, A. Griezmann, C. Tolisso, R. Varane, P. Pogba, K. Mbappé, B. Pavard, S. Umtiti, N. Kanté, L. Hernández, H. Lloris.\nAustralia starting XI"
+    ],
+    "latency_ms": 1017.8
+  },
+  {
+    "id": "q11",
+    "question": "Who scored the most goals at the FIFA World Cup 2022?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "05f94811-9c2a-50b8-9d55-59584d3e1310",
+        "score": 0.635,
+        "source_path": "statsbomb/fifa_world_cup_2022/leaderboards.md"
+      },
+      {
+        "chunk_id": "b5c1a89a-996e-55a0-b51c-1d526964fb45",
+        "score": 0.6333,
+        "source_path": "statsbomb/fifa_world_cup_2022/leaderboards.md"
+      },
+      {
+        "chunk_id": "4fd70837-495d-53db-9a08-2a2a8e1f9dc3",
+        "score": 0.6068,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/germany.md"
+      },
+      {
+        "chunk_id": "4a1f12bb-fbbd-5981-817c-6de02937752f",
+        "score": 0.5951,
+        "source_path": "statsbomb/fifa_world_cup_2022/leaderboards.md"
+      },
+      {
+        "chunk_id": "69f13eba-0b5e-5c96-acb4-e509a98286d3",
+        "score": 0.589,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/uruguay.md"
+      },
+      {
+        "chunk_id": "fad86779-6136-5349-8ee6-f0321b2a9f80",
+        "score": 0.5761,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "071bc676-9582-58f7-a0d0-13d9a448fa8d",
+        "score": 0.5705,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-28_portugal_vs_uruguay.md"
+      },
+      {
+        "chunk_id": "a9b8533b-40a4-5697-9d17-b5d9421c8320",
+        "score": 0.5667,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/tunisia.md"
+      },
+      {
+        "chunk_id": "4f46922b-9bde-56eb-9fb0-2d5c62d7f38b",
+        "score": 0.5653,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-03_argentina_vs_australia.md"
+      },
+      {
+        "chunk_id": "ab585b7f-0bcf-5df7-b4bd-4e6476557cae",
+        "score": 0.565,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/denmark.md"
+      }
+    ],
+    "answer": "The player who scored the most goals at the FIFA World Cup 2022 was Kylian Mbappé Lottin (France) with 8 goals [1].",
+    "contexts": [
+      "# Leaderboards: FIFA World Cup 2022\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Covers 64 matches of FIFA World Cup 2022 available in StatsBomb open data.\n\n## Goals — FIFA World Cup 2022\nTop 10 players by goals at FIFA World Cup 2022: 1. Kylian Mbappé Lottin (France) 8, 2. Lionel Andrés Messi Cuccittini (Argentina) 7, 3. Julián Álvarez (Argentina) 4, 4. Olivier Giroud (France) 4, 5. Enner Remberto Valencia Lastra (Ecuador) 3, 6. Bukayo Saka (England) 3, 7. Marcus Rashford (England) 3, 8. Cody Mathès Gakpo (Netherlands) 3, 9. Álvaro Borja Morata Martín (Spain) 3, 10. Gonçalo Matias Ramos (Portugal) 3.\n\n## Assists — FIFA World Cup 2022\nTop 10 players by assists at FIFA World Cup 2022: 1. Harry Kane (England) 3, 2. Lionel Andrés Messi Cuccittini (Argentina) 3, 3. Antoine Griezmann (France) 3,",
+      "Lionel Andrés Messi Cuccittini (Argentina) 3, 3. Antoine Griezmann (France) 3, 4. Ivan Perišić (Croatia) 3, 5. Bruno Miguel Borges Fernandes (Portugal) 3, 6. Denzel Dumfries (Netherlands) 2, 7. Davy Klaassen (Netherlands) 2, 8. Christian Pulisic (United States) 2, 9. Kylian Mbappé Lottin (France) 2, 10. Ousmane Dembélé (France) 2.\n\n## Expected goals (xG) — FIFA World Cup 2022\nTop 10 players by expected goals (xg) at FIFA World Cup 2022: 1. Lionel Andrés Messi Cuccittini (Argentina) 6.03, 2. Kylian Mbappé Lottin (France) 4.23, 3. Robert Lewandowski (Poland) 3.13, 4. Olivier Giroud (France) 3.04, 5. Breel-Donald Embolo (Switzerland) 2.39, 6. Harry Kane (England) 2.33, 7. Neymar da Silva Santos Junior (Brazil) 2.13, 8. Lautaro Javier Martínez (Argentina) 2.12",
+      "Formations used by Germany at FIFA World Cup 2022: 4-2-3-1 (3 matches).\n\n## Players\nTop scorers for Germany at FIFA World Cup 2022: Kai Havertz 2, Niclas Füllkrug 2, Serge Gnabry 1, İlkay Gündoğan 1.\nMost minutes for Germany at FIFA World Cup 2022: Joshua Kimmich 293, Manuel Neuer 293, Antonio Rüdiger 293, Niklas Süle 286, Jamal Musiala 273, Serge Gnabry 273, David Raum 249, Thomas Müller 200, İlkay Gündoğan 189, Leon Goretzka 171, Leroy Sané 126.",
+      "ymar da Silva Santos Junior (Brazil) 2.13, 8. Lautaro Javier Martínez (Argentina) 2.12, 9. Cristiano Ronaldo dos Santos Aveiro (Portugal) 1.94, 10. Enner Remberto Valencia Lastra (Ecuador) 1.92.\n\n## Expected assists (xA) — FIFA World Cup 2022\nTop 10 players by expected assists (xa) at FIFA World Cup 2022: 1. Antoine Griezmann (France) 2.54, 2. Lionel Andrés Messi Cuccittini (Argentina) 2.45, 3. Leroy Sané (Germany) 1.40, 4. Raphael Dias Belloli (Brazil) 1.40, 5. Harry Kane (England) 1.36, 6. Ousmane Dembélé (France) 1.29, 7. Mateo Kovačić (Croatia) 1.27, 8. Bruno Miguel Borges Fernandes (Portugal) 1.18, 9. Hirving Rodrigo Lozano Bahena (Mexico) 1.15, 10. Mislav Oršić (Croatia) 1.11.\n\n## Key passes — FIFA World Cup 2022\nTop 10 players by key passes at FIFA World Cup 2022",
+      "Formations used by Uruguay at FIFA World Cup 2022: 4-3-3 (1 matches), 3-5-2 (1 matches), 4-4-2 (1 matches).\n\n## Players\nTop scorers for Uruguay at FIFA World Cup 2022: Giorgian Daniel De Arrascaeta Benedetti 2.\nMost minutes for Uruguay at FIFA World Cup 2022: José María Giménez de Vargas 297, Sergio Rochet Álvarez 297, Federico Santiago Valverde Dipetta 297, Mathías Olivera Miramontes 263, Darwin Gabriel Núñez Ribeiro 247, Rodrigo Bentancur Colmán 230, Guillermo Varela Olivera 210, Matías Vecino Falero 205, Sebastián Coates Nión 200, Facundo Pellistri Rebollo 191, Diego Roberto Godín Leal 158."
+    ],
+    "latency_ms": 5738.4
+  },
+  {
+    "id": "q12",
+    "question": "What was the final score of the UEFA Euro 2024 Final between Spain and England?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "a7e64985-157f-5e6e-91a6-de51b591aeb6",
+        "score": 0.6522,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-07-14_spain_vs_england.md"
+      },
+      {
+        "chunk_id": "f729317c-52c5-592e-9f50-88f396d02510",
+        "score": 0.6033,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-06-20_spain_vs_italy.md"
+      },
+      {
+        "chunk_id": "b8345ef1-e145-5c6c-a906-3179c8164bd2",
+        "score": 0.5986,
+        "source_path": "statsbomb/uefa_euro_2024/teams/spain.md"
+      },
+      {
+        "chunk_id": "dae1bbe5-555a-50b7-8a8c-d2497e9b13df",
+        "score": 0.5975,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-07-09_spain_vs_france.md"
+      },
+      {
+        "chunk_id": "7f08227c-52d3-5947-9841-e7202750a522",
+        "score": 0.5974,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-06-30_spain_vs_georgia.md"
+      },
+      {
+        "chunk_id": "0ac7770e-d65b-55d3-a960-041c926b39fd",
+        "score": 0.5921,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-07-05_spain_vs_germany.md"
+      },
+      {
+        "chunk_id": "f87a8b1c-679d-59e5-a3f3-d86dbf88dbe4",
+        "score": 0.5804,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-27_spain_vs_germany.md"
+      },
+      {
+        "chunk_id": "dda97fe5-d83a-52c2-a083-f99022bdc840",
+        "score": 0.5699,
+        "source_path": "statsbomb/uefa_euro_2024/matches/2024-06-15_spain_vs_croatia.md"
+      },
+      {
+        "chunk_id": "54d424b6-33ca-5adf-8f6e-f43d7a230f40",
+        "score": 0.557,
+        "source_path": "statsbomb/uefa_euro_2024/teams/spain.md"
+      },
+      {
+        "chunk_id": "40e52e38-12b4-544c-ba81-17361abb62b8",
+        "score": 0.5488,
+        "source_path": "wyscout/uefa_euro_2016/teams/spain.md"
+      }
+    ],
+    "answer": "The final score of the UEFA Euro 2024 Final between Spain and England was Spain 2-1 England [1].",
+    "contexts": [
+      "# Match report: Spain 2-1 England\nCompetition: UEFA Euro 2024, Final, 2024-07-14. Stadium: Olympiastadion Berlin. Referee: François Letexier. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nSpain 2-1 England (UEFA Euro 2024, Final, 2024-07-14). Goals: 46' Nicholas Williams Arthuer (Spain), assist Lamine Yamal Nasraoui Ebana, xG 0.11; 72' Cole Palmer (England), assist Jude Bellingham, xG 0.04; 85' Mikel Oyarzabal Ugarte (Spain), assist Marc Cucurella Saseta, xG 0.28.\n\n## Line-ups and formations\nSpain started in a 4-2-3-1 against England (UEFA Euro 2024, Final, 2024-07-14): Unai Simón Mendibil, Daniel Carvajal Ramos, Robin Aime Robert Le Normand, Aymeric Laporte, Marc Cucurella Saseta, Rodrigo Hernández Cascante, Fabián Ruiz Peña, Lamine Yamal",
+      "# Match report: Spain 1-0 Italy\nCompetition: UEFA Euro 2024, Group Stage, 2024-06-20. Stadium: VELTINS-Arena. Referee: Slavko Vinčić. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nSpain 1-0 Italy (UEFA Euro 2024, Group Stage, 2024-06-20). Goals: 54' own goal by Riccardo Calafiori (Italy) for Spain.\n\n## Line-ups and formations\nSpain started in a 4-2-3-1 against Italy (UEFA Euro 2024, Group Stage, 2024-06-20): Unai Simón Mendibil, Daniel Carvajal Ramos, Robin Aime Robert Le Normand, Aymeric Laporte, Marc Cucurella Saseta, Rodrigo Hernández Cascante, Fabián Ruiz Peña, Lamine Yamal Nasraoui Ebana, Pedro González López, Nicholas Williams Arthuer, Álvaro Borja Morata Martín.\nItaly started in a 4-3-3 against Spain (UEFA Euro 2024, Group Stage, 2024-06-20): Gia",
+      "# Team profile: Spain at UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 7 matches of Spain in the StatsBomb data for UEFA Euro 2024.\n\n## Results\nSpain at UEFA Euro 2024: 7 wins, 0 draws, 0 losses; goals 15 scored, 4 conceded. Matches: Spain 3-0 Croatia (Group Stage); Spain 1-0 Italy (Group Stage); Albania 0-1 Spain (Group Stage); Spain 4-1 Georgia (Round of 16); Spain 2-1 Germany (Quarter-finals); Spain 2-1 France (Semi-finals); Spain 2-1 England (Final).\n\n## Playing style (per match averages)\nSpain at UEFA Euro 2024 averaged xG 1.51 for and 0.92 against, 17.6 shots, possession about 59%, 619 passes with 88% completion, 92.0 progressive passes, 12.3 passes into the box, 12.7 crosses per match.\nPressing profile of Spain at UEFA Euro 2024: 161 pressures per match (56 in the attacking third), 31 counterpresses per match, PPDA 14.",
+      "# Match report: Spain 2-1 France\nCompetition: UEFA Euro 2024, Semi-finals, 2024-07-09. Stadium: Allianz Arena. Referee: Slavko Vinčić. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nSpain 2-1 France (UEFA Euro 2024, Semi-finals, 2024-07-09). Goals: 8' Randal Kolo Muani (France), assist Kylian Mbappé Lottin, xG 0.27; 20' Lamine Yamal Nasraoui Ebana (Spain), xG 0.03; 24' Daniel Olmo Carvajal (Spain), xG 0.07.\n\n## Line-ups and formations\nSpain started in a 4-2-3-1 against France (UEFA Euro 2024, Semi-finals, 2024-07-09): Unai Simón Mendibil, Jesús Navas González, José Ignacio Fernández Iglesias, Aymeric Laporte, Marc Cucurella Saseta, Rodrigo Hernández Cascante, Fabián Ruiz Peña, Lamine Yamal Nasraoui Ebana,",
+      "# Match report: Spain 4-1 Georgia\nCompetition: UEFA Euro 2024, Round of 16, 2024-06-30. Stadium: RheinEnergieStadion. Referee: François Letexier. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nSpain 4-1 Georgia (UEFA Euro 2024, Round of 16, 2024-06-30). Goals: 17' own goal by Robin Aime Robert Le Normand (Spain) for Georgia; 38' Rodrigo Hernández Cascante (Spain), assist Nicholas Williams Arthuer, xG 0.07; 50' Fabián Ruiz Peña (Spain), assist Lamine Yamal Nasraoui Ebana, xG 0.30; 74' Nicholas Williams Arthuer (Spain), assist Fabián Ruiz Peña, xG 0.21; 82' Daniel Olmo Carvajal (Spain), assist Mikel Oyarzabal Ugarte, xG 0.13.\n\n## Line-ups and formations\nSpain started in a 4-3-3 against Georgia (UEFA Euro 2024, Round of 16, 2024-06-30):"
+    ],
+    "latency_ms": 1738.0
+  },
+  {
+    "id": "q13",
+    "question": "What was the final score of the African Cup of Nations 2023 final between Nigeria and Côte d'Ivoire?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "36da307f-d2dd-57a2-9fa9-e7ca5f639e6f",
+        "score": 0.7692,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-18_côte_d_ivoire_vs_nigeria.md"
+      },
+      {
+        "chunk_id": "47e8f934-52ae-542d-a499-1715137e9f61",
+        "score": 0.7307,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-02-11_nigeria_vs_côte_d_ivoire.md"
+      },
+      {
+        "chunk_id": "b4d464d5-ac8a-5e46-ab81-7a0fe12d60f7",
+        "score": 0.7191,
+        "source_path": "statsbomb/african_cup_of_nations_2023/teams/côte_d_ivoire.md"
+      },
+      {
+        "chunk_id": "8574fcea-6c95-5705-a838-963f4c867598",
+        "score": 0.7098,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-18_côte_d_ivoire_vs_nigeria.md"
+      },
+      {
+        "chunk_id": "27f02c44-fd21-53bd-ac37-9514a2b961dd",
+        "score": 0.7093,
+        "source_path": "statsbomb/african_cup_of_nations_2023/teams/côte_d_ivoire.md"
+      },
+      {
+        "chunk_id": "00bf7106-ab2b-56aa-9a54-bfb063de9e7b",
+        "score": 0.7056,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-14_nigeria_vs_equatorial_guinea.md"
+      },
+      {
+        "chunk_id": "9b685d57-ac2f-5dcc-977c-d7dc89614f3c",
+        "score": 0.7054,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-13_côte_d_ivoire_vs_guinea_bissau.md"
+      },
+      {
+        "chunk_id": "6f5bd3f3-f4cb-5d16-8506-cb3fd8bf1be1",
+        "score": 0.6976,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-02-11_nigeria_vs_côte_d_ivoire.md"
+      },
+      {
+        "chunk_id": "2586a837-3442-5c6e-97f9-cad3ce5b9ca8",
+        "score": 0.6968,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-01-27_nigeria_vs_cameroon.md"
+      },
+      {
+        "chunk_id": "225f3f98-a70a-5c53-9723-253a7ea6c412",
+        "score": 0.6954,
+        "source_path": "statsbomb/african_cup_of_nations_2023/matches/2024-02-07_côte_d_ivoire_vs_congo_dr.md"
+      }
+    ],
+    "answer": "The final score of the African Cup of Nations 2023 final between Nigeria and Côte d'Ivoire was Nigeria 1-2 Côte d'Ivoire [2].",
+    "contexts": [
+      "# Match report: Côte d'Ivoire 0-1 Nigeria\nCompetition: African Cup of Nations 2023, Group Stage, 2024-01-18. Stadium: Stade Olympique Alassane Ouattara. Referee: Mustapha Ghorbal. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nCôte d'Ivoire 0-1 Nigeria (African Cup of Nations 2023, Group Stage, 2024-01-18). Goals: 54' William Troost-Ekong (Nigeria) (penalty), xG 0.78.\n\n## Line-ups and formations\nCôte d'Ivoire started in a 4-3-3 against Nigeria (African Cup of Nations 2023, Group Stage, 2024-01-18): Yahia Fofana, Serge Aurier, Ousmane Diomande, Obite Evan Ndicka, Ghislain Konan, Ibrahim Sangaré, Seko Fofana, Franck Yannick Kessié, Christian Kouamé, Jeremie Boga, Jean-Philippe Krasso.\nNigeria started in a 3-4-3",
+      "# Match report: Nigeria 1-2 Côte d'Ivoire\nCompetition: African Cup of Nations 2023, Final, 2024-02-11. Stadium: Stade Olympique Alassane Ouattara. Referee: Dahane Beida. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nNigeria 1-2 Côte d'Ivoire (African Cup of Nations 2023, Final, 2024-02-11). Goals: 37' William Troost-Ekong (Nigeria), xG 0.07; 61' Franck Yannick Kessié (Côte d'Ivoire), assist Simon Adingra, xG 0.04; 80' Sébastien Haller (Côte d'Ivoire), assist Simon Adingra, xG 0.23.\n\n## Line-ups and formations\nNigeria started in a 3-4-3 against Côte d'Ivoire (African Cup of Nations 2023, Final, 2024-02-11): Stanley Bobo Nwabali, Oluwasemilogo Adesewo Ibidapo Ajayi, William Troost-Ekong",
+      "# Team profile: Côte d'Ivoire at African Cup of Nations 2023\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 7 matches of Côte d'Ivoire in the StatsBomb data for African Cup of Nations 2023.\n\n## Results\nCôte d'Ivoire at African Cup of Nations 2023: 4 wins, 1 draws, 2 losses; goals 8 scored, 8 conceded. Matches: Côte d'Ivoire 2-0 Guinea-Bissau (Group Stage); Côte d'Ivoire 0-1 Nigeria (Group Stage); Equatorial Guinea 4-0 Côte d'Ivoire (Group Stage); Senegal 1-1 Côte d'Ivoire (Côte d'Ivoire won on penalties), shootout 4-5 (Round of 16); Mali 1-2 Côte d'Ivoire (Quarter-finals); Côte d'Ivoire 1-0 Congo DR (Semi-finals); Nigeria 1-2 Côte d'Ivoire (Final).\n\n## Playing style (per match averages)\nCôte d'Ivoire at African Cup of Nations 2023 averaged xG 1.09 for and 0.99 against,",
+      "uamé, Jeremie Boga, Jean-Philippe Krasso.\nNigeria started in a 3-4-3 against Côte d'Ivoire (African Cup of Nations 2023, Group Stage, 2024-01-18): Stanley Bobo Nwabali, Oluwasemilogo Adesewo Ibidapo Ajayi, William Troost-Ekong, Calvin Bassey Ughelumba, Temitayo Olufisayo Olaoluwa Aina, Zaidu Sanusi, Frank Onyeka, Alex Iwobi, Samuel Chimerenka Chukwueze, Ademola Lookman, Victor James Osimhen.\n\n## Team statistics\nCôte d'Ivoire against Nigeria (African Cup of Nations 2023, Group Stage, 2024-01-18): xG 0.61 from 14 shots (3 on target, 0 big chances with xG >= 0.3). Possession about 65%. Passes 460, completion 82%, 41 passes under pressure, 79 progressive passes, 10 completed passes into the box, 12 crosses, 1 through balls, 11 key passes. Pressing: 88 pressures (31 in the attacking third), 15 counterpresses, PPDA",
+      "Ivoire at African Cup of Nations 2023: Obite Evan Ndicka 726, Yahia Fofana 726, Ghislain Konan 672, Franck Yannick Kessié 655, Seko Fofana 638, Ibrahim Sangaré 400, Wilfried Stephane Singo 382, Jean Michaël Seri 358, Serge Aurier 349, Max-Alain Gradel 308, Sébastien Haller 306."
+    ],
+    "latency_ms": 2248.5
+  },
+  {
+    "id": "q14",
+    "question": "How many points did Manchester City earn in the Premier League 2017/2018 season?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "c8ce1efd-0001-5ac4-bd18-50569ad928a0",
+        "score": 0.714,
+        "source_path": "wyscout/premier_league_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "18404072-b9b8-5bdb-b6fa-fff8c61aca41",
+        "score": 0.6732,
+        "source_path": "wyscout/premier_league_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "cf82a1d6-d79d-5ffe-9da5-cb5500efea2e",
+        "score": 0.5738,
+        "source_path": "wyscout/premier_league_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "e55114ba-bfa5-5f87-9b78-cb3ab128359b",
+        "score": 0.5337,
+        "source_path": "wyscout/la_liga_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "cb442261-1042-503f-a97d-1091235fff1d",
+        "score": 0.5075,
+        "source_path": "wyscout/premier_league_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "dab43ca3-9fde-5149-814f-d3b70a6ff044",
+        "score": 0.5045,
+        "source_path": "wyscout/serie_a_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "a71764c8-cdcc-54ec-a8d3-2c810b20b9d5",
+        "score": 0.5005,
+        "source_path": "wyscout/la_liga_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "45c91eae-538d-5fce-a0dd-a061a5c41887",
+        "score": 0.4964,
+        "source_path": "wyscout/ligue_1_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "24265a51-bb16-5cf5-beca-fda43cd46b6e",
+        "score": 0.4729,
+        "source_path": "wyscout/ligue_1_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "1ab8982c-610e-5c8b-8cf0-45a40e572ef7",
+        "score": 0.4585,
+        "source_path": "skillcorner/a_league_2024_2025/players/stefan_mauk_adelaide_united_football_club.md"
+      }
+    ],
+    "answer": "Manchester City earned 100 points in the Premier League 2017/2018 season [1].",
+    "contexts": [
+      "# Final league table: Premier League 2017/2018\nData source: Wyscout public soccer-logs dataset (Pappalardo et al., 2019, Scientific Data, CC BY 4.0, https://figshare.com/collections/Soccer_match_event_dataset/4415000). Computed from 380 match results.\n\n## Premier League 2017/2018 — table\n1. Manchester City: 38 played, 32 won, 4 drawn, 2 lost, goals 106-27, 100 points.\n2. Manchester United: 38 played, 25 won, 6 drawn, 7 lost, goals 68-28, 81 points.\n3. Tottenham Hotspur: 38 played, 23 won, 8 drawn, 7 lost, goals 74-36, 77 points.\n4. Liverpool: 38 played, 21 won, 12 drawn, 5 lost, goals 84-38, 75 points.\n5. Chelsea: 38 played, 21 won, 7 drawn, 10 lost, goals 62-38, 70 points.\n6. Arsenal: 38 played, 19 won, 6 drawn, 13 lost, goals 74-51, 63 points.\n7. Burnley: 38 played, 14 won, 12 drawn, 12 lost, goals 36-39, 54 points.\n8",
+      "played, 9 won, 10 drawn, 19 lost, goals 28-58, 37 points.\n17. Southampton: 38 played, 7 won, 15 drawn, 16 lost, goals 37-56, 36 points.\n18. Swansea City: 38 played, 8 won, 9 drawn, 21 lost, goals 28-56, 33 points.\n19. Stoke City: 38 played, 7 won, 12 drawn, 19 lost, goals 35-68, 33 points.\n20. West Bromwich Albion: 38 played, 6 won, 13 drawn, 19 lost, goals 31-56, 31 points.\n\n## Premier League 2017/2018 — top scorers\nTop scorers in Premier League 2017/2018: Mohamed Salah (Liverpool) 32, H. Kane (Tottenham Hotspur) 29, S. Agüero (Manchester City) 21, J. Vardy (Leicester City) 20, R. Sterling (Manchester City) 18, R. Lukaku (Manchester United) 16, Roberto Firmino (Liverpool) 15, A. Lacazette (Arsenal) 14, Gabriel Jesus (Manchester City) 13, R. Mahrez (Leicester City) 12, G. Murray (Brighton & Hove Albion) 12, E. Hazard (Chelsea) 12, Son He",
+      "7. Burnley: 38 played, 14 won, 12 drawn, 12 lost, goals 36-39, 54 points.\n8. Everton: 38 played, 13 won, 10 drawn, 15 lost, goals 44-58, 49 points.\n9. Leicester City: 38 played, 12 won, 11 drawn, 15 lost, goals 56-60, 47 points.\n10. Newcastle United: 38 played, 12 won, 8 drawn, 18 lost, goals 39-47, 44 points.\n11. Crystal Palace: 38 played, 11 won, 11 drawn, 16 lost, goals 45-55, 44 points.\n12. AFC Bournemouth: 38 played, 11 won, 11 drawn, 16 lost, goals 45-61, 44 points.\n13. West Ham United: 38 played, 10 won, 12 drawn, 16 lost, goals 48-68, 42 points.\n14. Watford: 38 played, 11 won, 8 drawn, 19 lost, goals 44-64, 41 points.\n15. Brighton & Hove Albion: 38 played, 9 won, 13 drawn, 16 lost, goals 34-54, 40 points.\n16. Huddersfield Town: 38 played, 9 won, 10 drawn, 19 lost, goals 28-58, 37 points.\n17. Southampton: 38 played",
+      "58, 46 points.\n16. Athletic Club: 38 played, 10 won, 13 drawn, 15 lost, goals 41-49, 43 points.\n17. Leganés: 38 played, 12 won, 7 drawn, 19 lost, goals 34-51, 43 points.\n18. Deportivo La Coruña: 38 played, 6 won, 11 drawn, 21 lost, goals 38-76, 29 points.\n19. Las Palmas: 38 played, 5 won, 7 drawn, 26 lost, goals 24-74, 22 points.\n20. Málaga: 38 played, 5 won, 5 drawn, 28 lost, goals 24-61, 20 points.\n\n## La Liga 2017/2018 — top scorers\nTop scorers in La Liga 2017/2018: L. Messi (Barcelona) 34, Cristiano Ronaldo (Real Madrid) 26, L. Suárez (Barcelona) 25, Iago Aspas (Celta de Vigo) 22, C. Stuani (Girona) 21, A. Griezmann (Atlético Madrid) 19, Maxi Gómez (Celta de Vigo) 17, G. Bale (Real Madrid) 16, Gerard Moreno (Espanyol) 16, Rodrigo (Valencia) 16, Willian",
+      "City) 12, G. Murray (Brighton & Hove Albion) 12, E. Hazard (Chelsea) 12, Son Heung-Min (Tottenham Hotspur) 12, M. Arnautović (West Ham United) 11, C. Eriksen (Tottenham Hotspur) 11."
+    ],
+    "latency_ms": 2600.4
+  },
+  {
+    "id": "q15",
+    "question": "How many matches did Bayer Leverkusen lose in the 1. Bundesliga 2023/2024 season?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "99580e90-081b-55f0-837c-74249191e425",
+        "score": 0.7612,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/teams/bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "9a388012-831e-5c64-82c8-ca27f37e99c4",
+        "score": 0.7008,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-09-15_bayern_munich_vs_bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "2703ef6d-fe34-50f2-8dae-8d94fc01cb3b",
+        "score": 0.6876,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-11-25_werder_bremen_vs_bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "436bac4e-8d5d-538f-bcf4-d215f9505648",
+        "score": 0.6818,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-08-26_borussia_mönchengladbach_vs_bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "57379818-fb97-5b8f-9eb3-85158e7e9996",
+        "score": 0.6761,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/teams/bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "6fe22577-012e-5b4b-b984-992ea5e73e81",
+        "score": 0.6726,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2024-01-27_bayer_leverkusen_vs_borussia_mönchengladbach.md"
+      },
+      {
+        "chunk_id": "9badd0b7-b686-5e12-a563-2f579b6759e7",
+        "score": 0.6675,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-11-12_bayer_leverkusen_vs_union_berlin.md"
+      },
+      {
+        "chunk_id": "c04d3418-d8b3-54fa-99fd-1638459d269f",
+        "score": 0.6624,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-12-03_bayer_leverkusen_vs_borussia_dortmund.md"
+      },
+      {
+        "chunk_id": "e2280530-d872-57e0-a8c4-7a1815ec5880",
+        "score": 0.6585,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/matches/2023-09-15_bayern_munich_vs_bayer_leverkusen.md"
+      },
+      {
+        "chunk_id": "74973963-9f07-5f8f-aecf-366a5aab89ba",
+        "score": 0.6578,
+        "source_path": "statsbomb/1_bundesliga_2023_2024/teams/bayer_leverkusen.md"
+      }
+    ],
+    "answer": "Bayer Leverkusen did not lose any matches in the 1. Bundesliga 2023/2024 season (0 losses, with 28 wins and 6 draws) [1].",
+    "contexts": [
+      "# Team profile: Bayer Leverkusen at 1. Bundesliga 2023/2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 34 matches of Bayer Leverkusen in the StatsBomb data for 1. Bundesliga 2023/2024.\n\n## Results\nBayer Leverkusen at 1. Bundesliga 2023/2024: 28 wins, 6 draws, 0 losses; goals 89 scored, 24 conceded. Matches: Bayer Leverkusen 3-2 RB Leipzig (Regular Season); Borussia Mönchengladbach 0-3 Bayer Leverkusen (Regular Season); Bayer Leverkusen 5-1 Darmstadt 98 (Regular Season); Bayern Munich 2-2 Bayer Leverkusen (Regular Season); Bayer Leverkusen 4-1 FC Heidenheim (Regular Season); FSV Mainz 05 0-3 Bayer Leverkusen (Regular Season); Bayer Leverkusen 3-0 FC Köln (Regular Season); Wolfsburg 1-2 Bayer Leverkusen (Regular Season); Bayer Leverkusen 2-1 Freiburg (Regular Season); Hoffenheim 2-3 Bayer Leverkusen (Regular Season);",
+      ", 2023-09-15): Sven Ulreich, Konrad Laimer, Dayotchanculle Upamecano, Min Jae Kim, Alphonso Davies, Joshua Kimmich, Leon Goretzka, Leroy Sané, Thomas Müller, Serge Gnabry, Harry Kane.\nBayer Leverkusen started in a 3-4-3 against Bayern Munich (1. Bundesliga 2023/2024, Regular Season, 2023-09-15): Lukáš Hrádecký, Odilon Kossonou, Jonathan Tah, Edmond Fayçal Tapsoba, Jeremie Frimpong, Alejandro Grimaldo García, Robert Andrich, Granit Xhaka, Jonas Hofmann, Florian Wirtz, Victor Okoh Boniface.\n\n## Team statistics\nBayern Munich against Bayer Leverkusen (1. Bundesliga 2023/2024, Regular Season, 2023-09-15): xG 2.21 from 16 shots (9 on target, 2 big chances with xG >= 0.3). Possession about 54%. Passes 637, completion 86%, 88 passes under pressure, 94 progressive passes, 17 completed passes into the box, 13 crosses, 8 through balls, 9 key passes. Pressing",
+      "3-11-25): Michael Zetterer, Milos Veljkovic, Marco Friedl, Anthony Jung, Mitchell Weiser, Olivier Deman, Jens Stage, Leonardo Bittencourt, Romano Schmid, Rafael Santos Borré Amaury, Marvin Ducksch.\nBayer Leverkusen started in a 3-4-2-1 against Werder Bremen (1. Bundesliga 2023/2024, Regular Season, 2023-11-25): Lukáš Hrádecký, Odilon Kossonou, Robert Andrich, Piero Martín Hincapié Reyna, Jeremie Frimpong, Alejandro Grimaldo García, Granit Xhaka, Exequiel Alejandro Palacios, Jonas Hofmann, Florian Wirtz, Victor Okoh Boniface.\n\n## Team statistics\nWerder Bremen against Bayer Leverkusen (1. Bundesliga 2023/2024, Regular Season, 2023-11-25): xG 0.19 from 2 shots (1 on target, 0 big chances with xG >= 0.3). Possession about 43%. Passes 537, completion 80%, 104 passes under pressure, 58 progressive passes, 13 completed passes into the box, 9 crosses, 10 through",
+      "Bundesliga 2023/2024, Regular Season, 2023-08-26): Jonas Omlin, Marvin Friedrich, Ko Itakura, Maximilian Wöber, Franck Honorat, Joseph Scally, Julian Weigl, Florian Neuhaus, Nathan Ngoumou Minpole, Alassane Pléa, Tomáš Čvančara.\nBayer Leverkusen started in a 3-4-3 against Borussia Mönchengladbach (1. Bundesliga 2023/2024, Regular Season, 2023-08-26): Lukáš Hrádecký, Odilon Kossonou, Jonathan Tah, Edmond Fayçal Tapsoba, Jeremie Frimpong, Alejandro Grimaldo García, Exequiel Alejandro Palacios, Granit Xhaka, Jonas Hofmann, Florian Wirtz, Victor Okoh Boniface.\n\n## Team statistics\nBorussia Mönchengladbach against Bayer Leverkusen (1. Bundesliga 2023/2024, Regular Season, 2023-08-26): xG 0.80 from 12 shots (2 on target, 0 big chances with xG >= 0.3). Possession about 37%. Passes 502, completion 82%, 14 passes under",
+      "Leverkusen at 1. Bundesliga 2023/2024: 141 pressures per match (48 in the attacking third), 32 counterpresses per match, PPDA 17.4, 19.7 high regains per match.\nFormations used by Bayer Leverkusen at 1. Bundesliga 2023/2024: 3-4-2-1 (25 matches), 3-4-3 (8 matches), 3-4-1-2 (1 matches).\n\n## Players\nTop scorers for Bayer Leverkusen at 1. Bundesliga 2023/2024: Victor Okoh Boniface 14, Florian Wirtz 11, Alejandro Grimaldo García 10, Jeremie Frimpong 9, Patrik Schick 7, Nathan Tella 5, Jonas Hofmann 4, Exequiel Alejandro Palacios 4, Jonathan Tah 4, Robert Andrich 4, Amine Adli 4, Granit Xhaka 3, Josip Stanišić 3, Adam Hložek 2, Odilon Kossonou 1, Piero Martín Hincapié Reyna 1.\nMost minutes for Bayer Leverkusen at 1. Bundesliga 2023/2024: Lukáš Hrádecký 3110, Granit X"
+    ],
+    "latency_ms": 3526.7
+  },
+  {
+    "id": "q16",
+    "question": "How many goals did Lionel Messi score for Argentina at the FIFA World Cup 2022?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "fad86779-6136-5349-8ee6-f0321b2a9f80",
+        "score": 0.6324,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "f4eccd0c-3ccb-5658-a4c7-b053ae7a7b8c",
+        "score": 0.6244,
+        "source_path": "statsbomb/fifa_world_cup_2022/players/lionel_andrés_messi_cuccittini_argentina.md"
+      },
+      {
+        "chunk_id": "f5c46e2f-7fa4-567a-af2a-426e56526ceb",
+        "score": 0.618,
+        "source_path": "statsbomb/copa_america_2024/players/lionel_andrés_messi_cuccittini_argentina.md"
+      },
+      {
+        "chunk_id": "24b377ec-5db8-565f-87cc-dfb35beae85f",
+        "score": 0.6037,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-26_argentina_vs_mexico.md"
+      },
+      {
+        "chunk_id": "e93ad3a7-8f7a-51bd-a58d-7071e42d6280",
+        "score": 0.5996,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-13_argentina_vs_croatia.md"
+      },
+      {
+        "chunk_id": "fadc86ff-5539-5b22-b6f3-456eb2d97660",
+        "score": 0.5835,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/argentina.md"
+      },
+      {
+        "chunk_id": "4f46922b-9bde-56eb-9fb0-2d5c62d7f38b",
+        "score": 0.5794,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-03_argentina_vs_australia.md"
+      },
+      {
+        "chunk_id": "3450e73c-d1c9-53b7-83bd-8b8f10dbb048",
+        "score": 0.5757,
+        "source_path": "statsbomb/copa_america_2024/matches/2024-07-10_argentina_vs_canada.md"
+      },
+      {
+        "chunk_id": "fa6fc0d8-8ad4-5adf-a2d8-1bbef6fcd7eb",
+        "score": 0.57,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/argentina.md"
+      },
+      {
+        "chunk_id": "b5c1a89a-996e-55a0-b51c-1d526964fb45",
+        "score": 0.5647,
+        "source_path": "statsbomb/fifa_world_cup_2022/leaderboards.md"
+      }
+    ],
+    "answer": "Lionel Messi scored 7 goals for Argentina at the FIFA World Cup 2022 [2].",
+    "contexts": [
+      "# Match report: Argentina 3-3 France (Argentina won on penalties), shootout 4-2\nCompetition: FIFA World Cup 2022, Final, 2022-12-18. Stadium: Lusail Stadium. Referee: Szymon Marciniak. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 3-3 France (Argentina won on penalties), shootout 4-2 (FIFA World Cup 2022, Final, 2022-12-18). Goals: 22' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 35' Ángel Fabián Di María Hernández (Argentina), assist Alexis Mac Allister, xG 0.30; 79' Kylian Mbappé Lottin (France) (penalty), xG 0.78; 80' Kylian Mbappé Lottin (France), assist Marcus Thuram, xG 0.10; 107' Lionel Andrés Messi Cuccittini (Argentina), xG 0.49; 117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-",
+      "# Player profile: Lionel Andrés Messi Cuccittini (Argentina) at FIFA World Cup 2022\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nLionel Andrés Messi Cuccittini played for Argentina at FIFA World Cup 2022, mostly as Right Center Forward: 7 matches (7 starts), about 732 minutes.\nAttack: 7 goals (5 penalty shots taken), 3 assists, 32 shots, xG 6.03, xA 2.45, 19 key passes, 26 completed dribbles.\nPassing: 371 passes, completion 82%, 84 progressive passes (10.3 per 90).\nDefending and pressing: 89 pressures (10.9 per 90), 19 counterpresses, 30 ball recoveries, 0 interceptions, 4 tackles won.",
+      "# Player profile: Lionel Andrés Messi Cuccittini (Argentina) at Copa America 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nLionel Andrés Messi Cuccittini played for Argentina at Copa America 2024, mostly as Right Center Forward: 5 matches (5 starts), about 445 minutes.\nAttack: 1 goals (0 penalty shots taken), 1 assists, 13 shots, xG 2.05, xA 2.14, 14 key passes, 12 completed dribbles.\nPassing: 182 passes, completion 82%, 40 progressive passes (8.1 per 90).\nDefending and pressing: 38 pressures (7.7 per 90), 12 counterpresses, 8 ball recoveries, 0 interceptions, 0 tackles won.",
+      "# Match report: Argentina 2-0 Mexico\nCompetition: FIFA World Cup 2022, Group Stage, 2022-11-26. Stadium: Lusail Stadium. Referee: Daniele Orsato. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 2-0 Mexico (FIFA World Cup 2022, Group Stage, 2022-11-26). Goals: 63' Lionel Andrés Messi Cuccittini (Argentina), assist Ángel Fabián Di María Hernández, xG 0.03; 86' Enzo Fernandez (Argentina), assist Lionel Andrés Messi Cuccittini, xG 0.04.\n\n## Line-ups and formations\nArgentina started in a 4-4-2 against Mexico (FIFA World Cup 2022, Group Stage, 2022-11-26): Damián Emiliano Martínez, Gonzalo Ariel Montiel, Nicolás Hernán Otamendi, Lisandro Martínez, Marcos Javier Acuña, Rodrigo Javier De Paul, Guido Rodríguez, Ángel Fabián Di María Hernández, Alexis Mac Allister, Lionel Andrés Messi Cuccittini, Lautaro Javier Martínez.\nMexico started in a 3-5",
+      "# Match report: Argentina 3-0 Croatia\nCompetition: FIFA World Cup 2022, Semi-finals, 2022-12-13. Stadium: Lusail Stadium. Referee: Daniele Orsato. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 3-0 Croatia (FIFA World Cup 2022, Semi-finals, 2022-12-13). Goals: 33' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 38' Julián Álvarez (Argentina), xG 0.36; 68' Julián Álvarez (Argentina), assist Lionel Andrés Messi Cuccittini, xG 0.33.\n\n## Line-ups and formations\nArgentina started in a 4-4-2 against Croatia (FIFA World Cup 2022, Semi-finals, 2022-12-13): Damián Emiliano Martínez, Nahuel Molina Lucero, Cristian Gabriel Romero, Nicolás Hernán Otamendi, Nicolás Alejandro Tagliafico, Leandro Daniel Paredes, Enzo Fernandez, Rodrigo Javier De Paul, Alexis Mac Allister, Lionel Andrés Messi Cucci"
+    ],
+    "latency_ms": 1029.5
+  },
+  {
+    "id": "q17",
+    "question": "Who was the fastest Melbourne Victory player in the A-League 2024/2025 season?",
+    "type": "simple",
+    "retrieved": [
+      {
+        "chunk_id": "10fca3f3-e47c-5847-9d58-9df0f80dbab6",
+        "score": 0.6835,
+        "source_path": "skillcorner/a_league_2024_2025/teams/melbourne_victory_football_club.md"
+      },
+      {
+        "chunk_id": "63459e2a-dcb8-5281-90fc-bda4111bba52",
+        "score": 0.6664,
+        "source_path": "skillcorner/a_league_2024_2025/teams/melbourne_city_fc.md"
+      },
+      {
+        "chunk_id": "74185ff9-4d18-5f70-aab1-c0cb3bbb726b",
+        "score": 0.6561,
+        "source_path": "skillcorner/a_league_2024_2025/players/mathew_leckie_melbourne_city_fc.md"
+      },
+      {
+        "chunk_id": "01d095b0-e736-5af4-a88c-80555e5e362c",
+        "score": 0.6508,
+        "source_path": "skillcorner/a_league_2024_2025/teams/melbourne_victory_football_club.md"
+      },
+      {
+        "chunk_id": "6c115609-b9a3-5706-9073-b42e4cc9c4d2",
+        "score": 0.6486,
+        "source_path": "skillcorner/a_league_2024_2025/teams/sydney_football_club.md"
+      },
+      {
+        "chunk_id": "a74578cd-df5c-52a6-ad3b-fdc282ccc3df",
+        "score": 0.6383,
+        "source_path": "skillcorner/a_league_2024_2025/teams/melbourne_city_fc.md"
+      },
+      {
+        "chunk_id": "d42ce28a-6b93-5559-b70b-1dea9101d3c8",
+        "score": 0.6345,
+        "source_path": "skillcorner/a_league_2024_2025/teams/sydney_football_club.md"
+      },
+      {
+        "chunk_id": "1f6d778a-b644-555b-b456-b1158ead5eb5",
+        "score": 0.6215,
+        "source_path": "skillcorner/a_league_2024_2025/players/lachlan_jackson_melbourne_victory_football_club.md"
+      },
+      {
+        "chunk_id": "d19d2355-08a2-5944-a358-7db196daed6b",
+        "score": 0.6201,
+        "source_path": "skillcorner/a_league_2024_2025/players/andreas_kuen_melbourne_city_fc.md"
+      },
+      {
+        "chunk_id": "847ba6b8-0265-5557-bb65-caa665c2920e",
+        "score": 0.6154,
+        "source_path": "skillcorner/a_league_2024_2025/players/andrew_nabbout_melbourne_city_fc.md"
+      }
+    ],
+    "answer": "The fastest Melbourne Victory player in the A-League 2024/2025 season by top speed (PSV-99) was Clarismario Santos Rodrigues at 31.8 km/h [1].",
+    "contexts": [
+      "# Team physical profile: Melbourne Victory Football Club — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. 20 players with performances above 60 minutes.\n\nFastest players of Melbourne Victory Football Club in A-League 2024/2025 by top speed (PSV-99): Clarismario Santos Rodrigues 31.8 km/h, Jason Geria 30.5 km/h, Adama Traoré 30.1 km/h, Joshua Inserra 29.7 km/h, Jing Lual Reec 29.6 km/h.\nMost distance per match for Melbourne Victory Football Club: Jordi Valadon 11544.6 m, Kasey Bos 11393.0 m, Ryan Graham Pun Teague 11089.0 m, Jason Geria 10688.0 m, Joshua Inserra 10402.2 m.\nMost sprints per match for Melbourne Victory Football Club: Clarismario Santos Rodrigues 16.2, Joshua Inserra 15.8, Jason Geria 14.2, Nishan Velupillay 13.8,",
+      "# Team physical profile: Melbourne City FC — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. 22 players with performances above 60 minutes.\n\nFastest players of Melbourne City FC in A-League 2024/2025 by top speed (PSV-99): Harry Politidis 29.8 km/h, Andrew Nabbout 29.6 km/h, Benjamin Mazzeo 29.6 km/h, Aziz Eraltay Behich 29.5 km/h, Marco Tilio 29.4 km/h.\nMost distance per match for Melbourne City FC: Steven Ugarković 12387.8 m, Kai Trewin 11084.1 m, Alessandro Lopane 11072.7 m, Nathaniel Atkinson 11024.4 m, Andrew Nabbout 10841.0 m.\nMost sprints per match for Melbourne City FC: Harry Politidis 17.0, Andrew Nabbout 15.5, Nathaniel Atkinson 12.7, Benjamin Mazzeo 12.0, Arion Sulemani 12.0.\nMost high-speed running per match for Melbourne",
+      "# Player profile: Mathew Leckie (Melbourne City FC) — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. Season averages per match, only performances above 60 minutes.\n\nMathew Leckie (Midfield, Melbourne City FC, born 1991-02-04) in A-League 2024/2025: 6 matches in the physical data.\nPhysical output of Mathew Leckie per match: total distance 10474 m (117 m per minute), high-speed running 506 m, sprint distance 174 m in 9.5 sprints, 5.2 high accelerations, 17.0 high decelerations. Top speed (PSV-99) 28.8 km/h.\nOff-ball runs of Mathew Leckie per 30 minutes of team possession: 28.3 runs — runs in behind 2.6, runs ahead of the ball 10.3, coming short 3.6, cross receiver 2.6, overlaps 0.0, underlaps 0.5, support 5.0. Dangerous runs 8.6, runs into the penalty area 3.1, runs that",
+      "Inserra 15.8, Jason Geria 14.2, Nishan Velupillay 13.8, Daniel Arzani 13.2.\nMost high-speed running per match for Melbourne Victory Football Club: Kasey Bos 709.6 m, Joshua Inserra 679.8 m, Nishan Velupillay 664.0 m, Clarismario Santos Rodrigues 637.6 m, Daniel Arzani 636.8 m.",
+      "# Team physical profile: Sydney Football Club — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. 20 players with performances above 60 minutes.\n\nFastest players of Sydney Football Club in A-League 2024/2025 by top speed (PSV-99): Jaiden Kucharski 31.4 km/h, Patryk Klimala 30.8 km/h, Zachary de Jesus 29.6 km/h, Hayden Matthews 29.5 km/h, Rhyan Grant 29.1 km/h.\nMost distance per match for Sydney Football Club: Anthony Cáceres 12226.0 m, Corey Hollman 12071.8 m, Jaiden Kucharski 11763.0 m, Max Burgess 11758.0 m, Jordan Courtney-Perkins 11745.2 m.\nMost sprints per match for Sydney Football Club: Jaiden Kucharski 20.0, Jordan Courtney-Perkins 14.4, Rhyan Grant 13.8, Adrian Segecic 13.7, Patryk Klimala 12.6.\nMost high-"
+    ],
+    "latency_ms": 1006.0
+  },
+  {
+    "id": "q18",
+    "question": "How many goals did Argentina score in total at the FIFA World Cup 2022, and how many in the final against France?",
+    "type": "multi_hop",
+    "retrieved": [
+      {
+        "chunk_id": "fadc86ff-5539-5b22-b6f3-456eb2d97660",
+        "score": 0.7112,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/argentina.md"
+      },
+      {
+        "chunk_id": "fad86779-6136-5349-8ee6-f0321b2a9f80",
+        "score": 0.6577,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "d7c2778f-3e8b-5bd8-b6c0-d5d07ee8b30a",
+        "score": 0.6335,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "24b377ec-5db8-565f-87cc-dfb35beae85f",
+        "score": 0.6222,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-26_argentina_vs_mexico.md"
+      },
+      {
+        "chunk_id": "4f46922b-9bde-56eb-9fb0-2d5c62d7f38b",
+        "score": 0.6145,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-03_argentina_vs_australia.md"
+      },
+      {
+        "chunk_id": "f22465d1-f56a-5a06-bee5-83b4180f44f2",
+        "score": 0.6115,
+        "source_path": "wyscout/fifa_world_cup_2018/teams/argentina.md"
+      },
+      {
+        "chunk_id": "e93ad3a7-8f7a-51bd-a58d-7071e42d6280",
+        "score": 0.5956,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-13_argentina_vs_croatia.md"
+      },
+      {
+        "chunk_id": "fa6fc0d8-8ad4-5adf-a2d8-1bbef6fcd7eb",
+        "score": 0.5922,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/argentina.md"
+      },
+      {
+        "chunk_id": "22fa9e4d-1dad-593f-8038-a817c07c7ebc",
+        "score": 0.5894,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/france.md"
+      },
+      {
+        "chunk_id": "4034b5b7-bf8e-5e4e-98a4-b2955055c968",
+        "score": 0.5883,
+        "source_path": "statsbomb/copa_america_2024/teams/argentina.md"
+      }
+    ],
+    "answer": "Based on the provided context, Argentina scored a total of 15 goals at the FIFA World Cup 2022 [1]. In the final against France, they scored 3 goals [2].",
+    "contexts": [
+      "# Team profile: Argentina at FIFA World Cup 2022\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 7 matches of Argentina in the StatsBomb data for FIFA World Cup 2022.\n\n## Results\nArgentina at FIFA World Cup 2022: 4 wins, 2 draws, 1 losses; goals 15 scored, 8 conceded. Matches: Argentina 1-2 Saudi Arabia (Group Stage); Argentina 2-0 Mexico (Group Stage); Poland 0-2 Argentina (Group Stage); Argentina 2-1 Australia (Round of 16); Netherlands 2-2 Argentina (Argentina won on penalties), shootout 3-4 (Quarter-finals); Argentina 3-0 Croatia (Semi-finals); Argentina 3-3 France (Argentina won on penalties), shootout 4-2 (Final).\n\n## Playing style (per match averages)\nArgentina at FIFA World Cup 2022 averaged xG 1.99 for and 0.61 against, 14.4 shots, possession about 59%, 659 passes with 85% completion, 84.3 progressive passes, 10.3 passes into the box, 11.7 crosses per match.\nPressing profile of Argentina at FIFA",
+      "# Match report: Argentina 3-3 France (Argentina won on penalties), shootout 4-2\nCompetition: FIFA World Cup 2022, Final, 2022-12-18. Stadium: Lusail Stadium. Referee: Szymon Marciniak. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 3-3 France (Argentina won on penalties), shootout 4-2 (FIFA World Cup 2022, Final, 2022-12-18). Goals: 22' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 35' Ángel Fabián Di María Hernández (Argentina), assist Alexis Mac Allister, xG 0.30; 79' Kylian Mbappé Lottin (France) (penalty), xG 0.78; 80' Kylian Mbappé Lottin (France), assist Marcus Thuram, xG 0.10; 107' Lionel Andrés Messi Cuccittini (Argentina), xG 0.49; 117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-",
+      "117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-ups and formations\nArgentina started in a 4-3-3 against France (FIFA World Cup 2022, Final, 2022-12-18): Damián Emiliano Martínez, Nahuel Molina Lucero, Cristian Gabriel Romero, Nicolás Hernán Otamendi, Nicolás Alejandro Tagliafico, Enzo Fernandez, Rodrigo Javier De Paul, Alexis Mac Allister, Lionel Andrés Messi Cuccittini, Ángel Fabián Di María Hernández, Julián Álvarez.\nFrance started in a 4-2-3-1 against Argentina (FIFA World Cup 2022, Final, 2022-12-18): Hugo Lloris, Jules Koundé, Raphaël Varane, Dayotchanculle Upamecano, Theo Bernard François Hernández, Aurélien Djani Tchouaméni, Adrien Rabiot, Ousmane Dembélé, Antoine Griezmann, Kylian Mbappé Lottin, Olivier Giroud.\n\n## Team statistics\nArgentina against France (FIFA World Cup 2022, Final, 2022-12-18): xG 2.76 from 20 shots (10 on target, 3 big chances",
+      "# Match report: Argentina 2-0 Mexico\nCompetition: FIFA World Cup 2022, Group Stage, 2022-11-26. Stadium: Lusail Stadium. Referee: Daniele Orsato. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 2-0 Mexico (FIFA World Cup 2022, Group Stage, 2022-11-26). Goals: 63' Lionel Andrés Messi Cuccittini (Argentina), assist Ángel Fabián Di María Hernández, xG 0.03; 86' Enzo Fernandez (Argentina), assist Lionel Andrés Messi Cuccittini, xG 0.04.\n\n## Line-ups and formations\nArgentina started in a 4-4-2 against Mexico (FIFA World Cup 2022, Group Stage, 2022-11-26): Damián Emiliano Martínez, Gonzalo Ariel Montiel, Nicolás Hernán Otamendi, Lisandro Martínez, Marcos Javier Acuña, Rodrigo Javier De Paul, Guido Rodríguez, Ángel Fabián Di María Hernández, Alexis Mac Allister, Lionel Andrés Messi Cuccittini, Lautaro Javier Martínez.\nMexico started in a 3-5",
+      "# Match report: Argentina 2-1 Australia\nCompetition: FIFA World Cup 2022, Round of 16, 2022-12-03. Stadium: Ahmad bin Ali Stadium. Referee: Szymon Marciniak. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 2-1 Australia (FIFA World Cup 2022, Round of 16, 2022-12-03). Goals: 34' Lionel Andrés Messi Cuccittini (Argentina), assist Nicolás Hernán Otamendi, xG 0.07; 56' Julián Álvarez (Argentina), xG 0.28; 76' own goal by Enzo Fernandez (Argentina) for Australia.\n\n## Line-ups and formations\nArgentina started in a 4-3-3 against Australia (FIFA World Cup 2022, Round of 16, 2022-12-03): Damián Emiliano Martínez, Nahuel Molina Lucero, Cristian Gabriel Romero, Nicolás Hernán Otamendi, Marcos Javier Acuña, Enzo Fernandez, Rodrigo Javier De Paul, Alexis Mac Allister, Julián Álvarez, Alejandro Darío Gómez, Lionel Andrés Messi Cuccittini.\nAustralia started in"
+    ],
+    "latency_ms": 2006.1
+  },
+  {
+    "id": "q19",
+    "question": "How many more goals did Messi score at the 2022 World Cup than at Copa America 2024?",
+    "type": "multi_hop",
+    "retrieved": [
+      {
+        "chunk_id": "f5c46e2f-7fa4-567a-af2a-426e56526ceb",
+        "score": 0.61,
+        "source_path": "statsbomb/copa_america_2024/players/lionel_andrés_messi_cuccittini_argentina.md"
+      },
+      {
+        "chunk_id": "4034b5b7-bf8e-5e4e-98a4-b2955055c968",
+        "score": 0.5716,
+        "source_path": "statsbomb/copa_america_2024/teams/argentina.md"
+      },
+      {
+        "chunk_id": "fad86779-6136-5349-8ee6-f0321b2a9f80",
+        "score": 0.5713,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "55e5ac66-2d59-5abc-8281-f8e866fb44f5",
+        "score": 0.5574,
+        "source_path": "statsbomb/copa_america_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "f4eccd0c-3ccb-5658-a4c7-b053ae7a7b8c",
+        "score": 0.5551,
+        "source_path": "statsbomb/fifa_world_cup_2022/players/lionel_andrés_messi_cuccittini_argentina.md"
+      },
+      {
+        "chunk_id": "6d8e4365-97eb-5000-9793-c9b064f1703d",
+        "score": 0.5543,
+        "source_path": "statsbomb/copa_america_2024/teams/colombia.md"
+      },
+      {
+        "chunk_id": "fadc86ff-5539-5b22-b6f3-456eb2d97660",
+        "score": 0.5509,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/argentina.md"
+      },
+      {
+        "chunk_id": "ff9753bc-79fb-5644-93cf-e8fa11600489",
+        "score": 0.5488,
+        "source_path": "statsbomb/copa_america_2024/teams/chile.md"
+      },
+      {
+        "chunk_id": "a235fac1-245b-5b4e-9e7d-89562301373d",
+        "score": 0.5476,
+        "source_path": "statsbomb/copa_america_2024/teams/uruguay.md"
+      },
+      {
+        "chunk_id": "a5007cc5-e5ed-517a-9d55-dbab00206106",
+        "score": 0.5472,
+        "source_path": "statsbomb/copa_america_2024/players/claudio_andrés_bravo_muñoz_chile.md"
+      }
+    ],
+    "answer": "Lionel Messi scored 7 goals at the 2022 World Cup [5] and 1 goal at Copa America 2024 [1]. Therefore, he scored 6 more goals at the 2022 World Cup than at Copa America 2024.",
+    "contexts": [
+      "# Player profile: Lionel Andrés Messi Cuccittini (Argentina) at Copa America 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nLionel Andrés Messi Cuccittini played for Argentina at Copa America 2024, mostly as Right Center Forward: 5 matches (5 starts), about 445 minutes.\nAttack: 1 goals (0 penalty shots taken), 1 assists, 13 shots, xG 2.05, xA 2.14, 14 key passes, 12 completed dribbles.\nPassing: 182 passes, completion 82%, 40 progressive passes (8.1 per 90).\nDefending and pressing: 38 pressures (7.7 per 90), 12 counterpresses, 8 ball recoveries, 0 interceptions, 0 tackles won.",
+      "# Team profile: Argentina at Copa America 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 6 matches of Argentina in the StatsBomb data for Copa America 2024.\n\n## Results\nArgentina at Copa America 2024: 5 wins, 1 draws, 0 losses; goals 9 scored, 1 conceded. Matches: Argentina 2-0 Canada (Group Stage); Chile 0-1 Argentina (Group Stage); Argentina 2-0 Peru (Group Stage); Argentina 1-1 Ecuador (Argentina won on penalties), shootout 4-2 (Quarter-finals); Argentina 2-0 Canada (Semi-finals); Argentina 1-0 Colombia (Final).\n\n## Playing style (per match averages)\nArgentina at Copa America 2024 averaged xG 2.02 for and 0.73 against, 13.8 shots, possession about 57%, 560 passes with 86% completion, 70.5 progressive passes, 9.7 passes into the box, 5.8 crosses per match.\nPressing profile of Argentina at Copa America 2024: 134 pressures per match (31 in the attacking third), 29 counterpresses per match, PPDA 15.3",
+      "# Match report: Argentina 3-3 France (Argentina won on penalties), shootout 4-2\nCompetition: FIFA World Cup 2022, Final, 2022-12-18. Stadium: Lusail Stadium. Referee: Szymon Marciniak. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 3-3 France (Argentina won on penalties), shootout 4-2 (FIFA World Cup 2022, Final, 2022-12-18). Goals: 22' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 35' Ángel Fabián Di María Hernández (Argentina), assist Alexis Mac Allister, xG 0.30; 79' Kylian Mbappé Lottin (France) (penalty), xG 0.78; 80' Kylian Mbappé Lottin (France), assist Marcus Thuram, xG 0.10; 107' Lionel Andrés Messi Cuccittini (Argentina), xG 0.49; 117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-",
+      "2, 3. Diego Nicolás De La Cruz Arcosa (Uruguay) 2, 4. Jon Mikel Aramburu Mejías (Venezuela) 2, 5. Rodrigo Javier De Paul (Argentina) 1, 6. Lionel Andrés Messi Cuccittini (Argentina) 1, 7. Ángel Fabián Di María Hernández (Argentina) 1, 8. Jacob Shaffelburg (Canada) 1, 9. Giovani Lo Celso (Argentina) 1, 10. José Salomón Rondón Giménez (Venezuela) 1.\n\n## Expected goals (xG) — Copa America 2024\nTop 10 players by expected goals (xg) at Copa America 2024: 1. Lautaro Javier Martínez (Argentina) 2.89, 2. José Salomón Rondón Giménez (Venezuela) 2.32, 3. Lucas Tolentino Coelho de Lima (Brazil) 2.21, 4. Ricardo Daniel Pepi (United States) 2.16, 5. Lionel Andrés Messi Cuccittini (Argentina) 2.05, 6. Darwin Gabriel Núñez Ribeiro (Uruguay) 1.86, 7. Tanitoluwa Oluwaseyi (Canada) 1.78, 8. Ray Kendry",
+      "# Player profile: Lionel Andrés Messi Cuccittini (Argentina) at FIFA World Cup 2022\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nLionel Andrés Messi Cuccittini played for Argentina at FIFA World Cup 2022, mostly as Right Center Forward: 7 matches (7 starts), about 732 minutes.\nAttack: 7 goals (5 penalty shots taken), 3 assists, 32 shots, xG 6.03, xA 2.45, 19 key passes, 26 completed dribbles.\nPassing: 371 passes, completion 82%, 84 progressive passes (10.3 per 90).\nDefending and pressing: 89 pressures (10.9 per 90), 19 counterpresses, 30 ball recoveries, 0 interceptions, 4 tackles won."
+    ],
+    "latency_ms": 1547.8
+  },
+  {
+    "id": "q20",
+    "question": "Which World Cup final had an own goal: France vs Croatia 2018 or Argentina vs France 2022?",
+    "type": "comparison",
+    "retrieved": [
+      {
+        "chunk_id": "6d94a755-a584-5551-8aa3-30b09e99b1f5",
+        "score": 0.6392,
+        "source_path": "wyscout/fifa_world_cup_2018/matches/2018-07-15_france_vs_croatia.md"
+      },
+      {
+        "chunk_id": "53100b15-90df-5ba8-9dfa-224043097beb",
+        "score": 0.6281,
+        "source_path": "wyscout/fifa_world_cup_2018/matches/2018-06-16_france_vs_australia.md"
+      },
+      {
+        "chunk_id": "fad86779-6136-5349-8ee6-f0321b2a9f80",
+        "score": 0.5925,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-18_argentina_vs_france.md"
+      },
+      {
+        "chunk_id": "22fa9e4d-1dad-593f-8038-a817c07c7ebc",
+        "score": 0.574,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/france.md"
+      },
+      {
+        "chunk_id": "74d855cf-96c9-516a-b9c8-d8b6dd818871",
+        "score": 0.5719,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-22_france_vs_australia.md"
+      },
+      {
+        "chunk_id": "c1cc70c3-ebe1-52ec-82b7-c7e2667a56be",
+        "score": 0.5712,
+        "source_path": "wyscout/fifa_world_cup_2018/matches/2018-06-21_argentina_vs_croatia.md"
+      },
+      {
+        "chunk_id": "e9f9e233-e7d2-523f-b398-a8b0c68e634e",
+        "score": 0.5689,
+        "source_path": "wyscout/fifa_world_cup_2018/teams/france.md"
+      },
+      {
+        "chunk_id": "e93ad3a7-8f7a-51bd-a58d-7071e42d6280",
+        "score": 0.5662,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-13_argentina_vs_croatia.md"
+      },
+      {
+        "chunk_id": "7ccee12a-faa9-5187-89cb-79276900b32d",
+        "score": 0.5614,
+        "source_path": "wyscout/fifa_world_cup_2018/matches/2018-06-30_france_vs_argentina.md"
+      },
+      {
+        "chunk_id": "f97b9282-f67d-51bc-8594-ce3b5aeeea4b",
+        "score": 0.5588,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-09_croatia_vs_brazil.md"
+      }
+    ],
+    "answer": "The World Cup final that featured an own goal was France vs Croatia in 2018 (scored by M. Mandžukić for France) [1].",
+    "contexts": [
+      "# Match report: France 4-2 Croatia\nCompetition: FIFA World Cup 2018, 2018-07-15, Olimpiyskiy stadion Luzhniki. Data source: Wyscout public soccer-logs dataset (Pappalardo et al., 2019, Scientific Data, CC BY 4.0, https://figshare.com/collections/Soccer_match_event_dataset/4415000).\n\n## Result and goals\nFrance 4-2 Croatia (FIFA World Cup 2018, 2018-07-15, Olimpiyskiy stadion Luzhniki). Half-time 2-1. Goals: 17' own goal by M. Mandžukić (Croatia) for France; 27' I. Perišić (Croatia); 37' A. Griezmann (France) (penalty); 58' P. Pogba (France); 64' K. Mbappé (France); 68' M. Mandžukić (Croatia).\n\n## Line-ups\nFrance starting XI against Croatia (FIFA World Cup 2018, 2018-07-15, Olimpiyskiy stadion Luzhniki): N. Kanté, B. Matuidi,",
+      "# Match report: France 2-1 Australia\nCompetition: FIFA World Cup 2018, 2018-06-16, Kazan' Arena. Data source: Wyscout public soccer-logs dataset (Pappalardo et al., 2019, Scientific Data, CC BY 4.0, https://figshare.com/collections/Soccer_match_event_dataset/4415000).\n\n## Result and goals\nFrance 2-1 Australia (FIFA World Cup 2018, 2018-06-16, Kazan' Arena). Half-time 0-0. Goals: 57' A. Griezmann (France) (penalty); 61' M. Jedinak (Australia) (penalty); 79' own goal by A. Behich (Australia) for France.\n\n## Line-ups\nFrance starting XI against Australia (FIFA World Cup 2018, 2018-06-16, Kazan' Arena): O. Dembélé, A. Griezmann, C. Tolisso, R. Varane, P. Pogba, K. Mbappé, B. Pavard, S. Umtiti, N. Kanté, L. Hernández, H. Lloris.\nAustralia starting XI",
+      "# Match report: Argentina 3-3 France (Argentina won on penalties), shootout 4-2\nCompetition: FIFA World Cup 2022, Final, 2022-12-18. Stadium: Lusail Stadium. Referee: Szymon Marciniak. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nArgentina 3-3 France (Argentina won on penalties), shootout 4-2 (FIFA World Cup 2022, Final, 2022-12-18). Goals: 22' Lionel Andrés Messi Cuccittini (Argentina) (penalty), xG 0.78; 35' Ángel Fabián Di María Hernández (Argentina), assist Alexis Mac Allister, xG 0.30; 79' Kylian Mbappé Lottin (France) (penalty), xG 0.78; 80' Kylian Mbappé Lottin (France), assist Marcus Thuram, xG 0.10; 107' Lionel Andrés Messi Cuccittini (Argentina), xG 0.49; 117' Kylian Mbappé Lottin (France) (penalty), xG 0.78.\n\n## Line-",
+      "# Team profile: France at FIFA World Cup 2022\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Based on 7 matches of France in the StatsBomb data for FIFA World Cup 2022.\n\n## Results\nFrance at FIFA World Cup 2022: 5 wins, 1 draws, 1 losses; goals 16 scored, 8 conceded. Matches: France 4-1 Australia (Group Stage); France 2-1 Denmark (Group Stage); Tunisia 1-0 France (Group Stage); France 3-1 Poland (Round of 16); England 1-2 France (Quarter-finals); France 2-0 Morocco (Semi-finals); Argentina 3-3 France (Argentina won on penalties), shootout 4-2 (Final).\n\n## Playing style (per match averages)\nFrance at FIFA World Cup 2022 averaged xG 1.69 for and 1.35 against, 14.6 shots, possession about 51%, 561 passes with 84% completion, 79.3 progressive passes, 10.9 passes into the box, 13.4 crosses per match.\nPressing profile of France at FIFA World Cup 2022: 129 pressures per match (26 in",
+      "# Match report: France 4-1 Australia\nCompetition: FIFA World Cup 2022, Group Stage, 2022-11-22. Stadium: Al Janoub Stadium . Referee: Victor Miguel de Freitas Gomes. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nFrance 4-1 Australia (FIFA World Cup 2022, Group Stage, 2022-11-22). Goals: 8' Craig Goodwin (Australia), assist Mathew Leckie, xG 0.19; 26' Adrien Rabiot (France), assist Theo Bernard François Hernández, xG 0.17; 31' Olivier Giroud (France), assist Adrien Rabiot, xG 0.78; 67' Kylian Mbappé Lottin (France), assist Ousmane Dembélé, xG 0.14; 70' Olivier Giroud (France), assist Kylian Mbappé Lottin, xG 0.17.\n\n## Line-ups and formations\nFrance started in a 4-2-3-1 against Australia (FIFA World Cup 2022, Group Stage, 2022-11-22):"
+    ],
+    "latency_ms": 3125.7
+  },
+  {
+    "id": "q21",
+    "question": "Which player is in the top‑10 goal scorers for both UEFA Euro 2024 and FIFA World Cup 2022?",
+    "type": "comparison",
+    "retrieved": [
+      {
+        "chunk_id": "644d888d-aae4-5d21-868d-0c49bb89b959",
+        "score": 0.7605,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "641b437f-63b8-5a26-ae02-7acbb57363ad",
+        "score": 0.7337,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "d5f7b3fc-ee37-5109-9ccd-27fa7021ec61",
+        "score": 0.7032,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "b8d2faaa-95cf-56d0-b34c-27102b5dd66d",
+        "score": 0.6935,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "becc00a7-cbcc-5c25-b8aa-0a022c1de49f",
+        "score": 0.6846,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "f56c289b-f411-5a4a-b5f8-f2705216879a",
+        "score": 0.6815,
+        "source_path": "wyscout/uefa_euro_2016/leaderboards.md"
+      },
+      {
+        "chunk_id": "05f94811-9c2a-50b8-9d55-59584d3e1310",
+        "score": 0.6775,
+        "source_path": "statsbomb/fifa_world_cup_2022/leaderboards.md"
+      },
+      {
+        "chunk_id": "d7b1ec78-7eab-5708-8568-c6358db14f72",
+        "score": 0.6714,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "b1e38bc6-3af2-5d0a-9bb5-fac737147df2",
+        "score": 0.6672,
+        "source_path": "statsbomb/uefa_euro_2024/leaderboards.md"
+      },
+      {
+        "chunk_id": "16d057e9-a3fa-5408-9cb7-b9df2195f36a",
+        "score": 0.6616,
+        "source_path": "statsbomb/uefa_euro_2024/teams/serbia.md"
+      }
+    ],
+    "answer": "I don't know.",
+    "contexts": [
+      "# Leaderboards: UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data). Covers 51 matches of UEFA Euro 2024 available in StatsBomb open data.\n\n## Goals — UEFA Euro 2024\nTop 10 players by goals at UEFA Euro 2024: 1. Jamal Musiala (Germany) 3, 2. Daniel Olmo Carvajal (Spain) 3, 3. Harry Kane (England) 3, 4. Cody Mathès Gakpo (Netherlands) 3, 5. Ivan Schranz (Slovakia) 3, 6. Georges Mikautadze (Georgia) 3, 7. Kai Havertz (Germany) 2, 8. Florian Wirtz (Germany) 2, 9. Niclas Füllkrug (Germany) 2, 10. Breel-Donald Embolo (Switzerland) 2.\n\n## Assists — UEFA Euro 2024\nTop 10 players by assists at UEFA Euro 2024: 1. Lamine Yamal Nasraoui Ebana (Spain) 4, 2. Xavi Simons (Netherlands) 3, 3. Joshua Kimmich (Germany) 2, 4. Michel Aebischer (Switzerland) 2,",
+      ") 3, 3. Joshua Kimmich (Germany) 2, 4. Michel Aebischer (Switzerland) 2, 5. Remo Freuler (Switzerland) 2, 6. Fabián Ruiz Peña (Spain) 2, 7. Daniel Olmo Carvajal (Spain) 2, 8. Dennis Man (Romania) 2, 9. Arda Güler (Turkey) 2, 10. Kai Havertz (Germany) 1.\n\n## Expected goals (xG) — UEFA Euro 2024\nTop 10 players by expected goals (xg) at UEFA Euro 2024: 1. Kai Havertz (Germany) 3.78, 2. Harry Kane (England) 3.05, 3. Cristiano Ronaldo dos Santos Aveiro (Portugal) 2.97, 4. Kylian Mbappé Lottin (France) 2.51, 5. Georges Mikautadze (Georgia) 2.03, 6. Memphis Depay (Netherlands) 1.95, 7. Romelu Lukaku Menama (Belgium) 1.75, 8. Lamine Yamal Nasraoui Ebana (Spain) 1.59, 9. Marko Arnautović (Austria) 1.57, 10. Breel-",
+      "zda Čerin (Slovenia) 123, 4. N'Golo Kanté (France) 119, 5. Lamine Yamal Nasraoui Ebana (Spain) 112, 6. Phil Foden (England) 112, 7. Christoph Baumgartner (Austria) 109, 8. Remo Freuler (Switzerland) 108, 9. Nicholas Williams Arthuer (Spain) 106, 10. Nicolas Seiwald (Austria) 98.\n\n## Counterpresses — UEFA Euro 2024\nTop 10 players by counterpresses at UEFA Euro 2024: 1. Remo Freuler (Switzerland) 30, 2. Álvaro Borja Morata Martín (Spain) 29, 3. Phil Foden (England) 28, 4. Jude Bellingham (England) 25, 5. N'Golo Kanté (France) 25, 6. Marc Cucurella Saseta (Spain) 24, 7. Christoph Baumgartner (Austria) 24, 8. Bruno Miguel Borges Fernandes (Portugal) 24, 9. Michel Aebischer (Switzerland) 22, 10. Florian Wirtz (Germany) 20.\n\n## Ball recoveries — UEFA Euro 2024\nTop 10 players by ball recover",
+      "Florian Wirtz (Germany) 20.\n\n## Ball recoveries — UEFA Euro 2024\nTop 10 players by ball recoveries at UEFA Euro 2024: 1. Fabián Ruiz Peña (Spain) 37, 2. Declan Rice (England) 34, 3. Jude Bellingham (England) 31, 4. Vitor Machado Ferreira (Portugal) 31, 5. Jerdy Schouten (Netherlands) 28, 6. Bukayo Saka (England) 27, 7. N'Golo Kanté (France) 27, 8. Rodrigo Hernández Cascante (Spain) 26, 9. Nicholas Williams Arthuer (Spain) 25, 10. Unai Simón Mendibil (Spain) 25.\n\n## Interceptions — UEFA Euro 2024\nTop 10 players by interceptions at UEFA Euro 2024: 1. Josip Šutalo (Croatia) 12, 2. Marc Cucurella Saseta (Spain) 11, 3. Nathan Aké (Netherlands) 11, 4. Radu Drăgușin (Romania) 9, 5. Nicolas Seiwald (Austria) 9, 6. Fabian Lukas Schär (Switzerland) 8, 7. Declan Rice (England) 8, 8. Stefan de Vrij (Netherlands) 8",
+      "(Spain) 1.59, 9. Marko Arnautović (Austria) 1.57, 10. Breel-Donald Embolo (Switzerland) 1.57.\n\n## Expected assists (xA) — UEFA Euro 2024\nTop 10 players by expected assists (xa) at UEFA Euro 2024: 1. Lamine Yamal Nasraoui Ebana (Spain) 2.15, 2. Cody Mathès Gakpo (Netherlands) 1.76, 3. Francisco Fernandes Conceição (Portugal) 1.37, 4. Cristiano Ronaldo dos Santos Aveiro (Portugal) 1.29, 5. Daniel Olmo Carvajal (Spain) 1.24, 6. Nicholas Williams Arthuer (Spain) 1.23, 7. Arda Güler (Turkey) 1.21, 8. Joshua Kimmich (Germany) 1.17, 9. Fabián Ruiz Peña (Spain) 1.17, 10. N'Golo Kanté (France) 1.01.\n\n## Key passes — UEFA Euro 2024\nTop 10 players by key passes at UEFA Euro 2024: 1. Lamine Yamal Nasraoui Ebana (Spain) 18, 2. Christian Dan"
+    ],
+    "latency_ms": 2096.0
+  },
+  {
+    "id": "q22",
+    "question": "Which team had the faster top-speed player in the A-League 2024/2025: Brisbane Roar FC or Auckland FC?",
+    "type": "comparison",
+    "retrieved": [
+      {
+        "chunk_id": "05fef607-5654-5e76-bf1a-6b77c08c0e3f",
+        "score": 0.7077,
+        "source_path": "skillcorner/a_league_2024_2025/teams/brisbane_roar_fc.md"
+      },
+      {
+        "chunk_id": "e9e32708-43cc-50e3-ae33-7a98414ead1f",
+        "score": 0.6947,
+        "source_path": "skillcorner/a_league_2024_2025/teams/auckland_fc.md"
+      },
+      {
+        "chunk_id": "86417b4c-2435-567b-bac4-9b74459d2eb9",
+        "score": 0.6426,
+        "source_path": "skillcorner/a_league_2024_2025/teams/brisbane_roar_fc.md"
+      },
+      {
+        "chunk_id": "2ab42ea5-a612-51aa-8dc6-f3b6764d21c8",
+        "score": 0.6173,
+        "source_path": "skillcorner/a_league_2024_2025/teams/auckland_fc.md"
+      },
+      {
+        "chunk_id": "42c24906-be3b-5772-ac18-e8905aeade3b",
+        "score": 0.5778,
+        "source_path": "skillcorner/a_league_2024_2025/teams/wellington_phoenix_fc.md"
+      },
+      {
+        "chunk_id": "4e6f7ff1-c59a-5181-b4d2-192e657fe622",
+        "score": 0.5769,
+        "source_path": "skillcorner/a_league_2024_2025/players/jacob_brazete_brisbane_roar_fc.md"
+      },
+      {
+        "chunk_id": "fb2f3e3f-49ad-5304-b0a1-9e90417faa38",
+        "score": 0.5762,
+        "source_path": "skillcorner/a_league_2024_2025/players/louis_zabala_brisbane_roar_fc.md"
+      },
+      {
+        "chunk_id": "7e7175de-7c8b-5fd5-9cc6-dd5b7086986e",
+        "score": 0.566,
+        "source_path": "skillcorner/a_league_2024_2025/teams/western_sydney_wanderers_fc.md"
+      },
+      {
+        "chunk_id": "c94379bf-9700-5384-a5dd-0b150db6f6b2",
+        "score": 0.5642,
+        "source_path": "skillcorner/a_league_2024_2025/players/lucas_herrington_brisbane_roar_fc.md"
+      },
+      {
+        "chunk_id": "6c115609-b9a3-5706-9073-b42e4cc9c4d2",
+        "score": 0.5636,
+        "source_path": "skillcorner/a_league_2024_2025/teams/sydney_football_club.md"
+      }
+    ],
+    "answer": "Brisbane Roar FC had the faster top-speed player in the A-League 2024/2025. Their fastest player, Rafael Struick, reached a top speed of 31.5 km/h [1], whereas Auckland FC's fastest player, Daniel Hall, reached 30.9 km/h [2].",
+    "contexts": [
+      "# Team physical profile: Brisbane Roar FC — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. 25 players with performances above 60 minutes.\n\nFastest players of Brisbane Roar FC in A-League 2024/2025 by top speed (PSV-99): Rafael Struick 31.5 km/h, Nathan Amanatidis 31.2 km/h, Antonee Alan Burke-Gilroy 30.2 km/h, Neicer Aldhair Acosta Mendez 30.1 km/h, Asumah Abubakar-Ankra 30.0 km/h.\nMost distance per match for Brisbane Roar FC: Samuel Klein 12456.5 m, Jay O'Shea 11934.0 m, Keegan Jelacic 11266.6 m, Thomas Waddingham 11204.0 m, Ben Warland 10928.4 m.\nMost sprints per match for Brisbane Roar FC: Nathan Amanatidis 16.0, Ben Halloran 12.0, Antonee Alan Burke-Gilroy 11.5, Keegan Jelacic 11.5, Jack",
+      "# Team physical profile: Auckland FC — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. 17 players with performances above 60 minutes.\n\nFastest players of Auckland FC in A-League 2024/2025 by top speed (PSV-99): Daniel Hall 30.9 km/h, Liam Gillion 29.9 km/h, Francis De Vries 29.2 km/h, Jesse Randall 28.9 km/h, Logan Rogerson 28.9 km/h.\nMost distance per match for Auckland FC: Louis Verstraete 11724.9 m, Luis Felipe Gallegos Leiva 11140.3 m, Liam Gillion 10924.2 m, Francis De Vries 10484.8 m, Guillermo Luis May Bartesaghi 10463.8 m.\nMost sprints per match for Auckland FC: Liam Gillion 14.6, Logan Rogerson 13.8, Jesse Randall 12.2, Francis De Vries 12.0, Neyder Stiven Moreno Betancur 11.7.\nMost high-speed running per match for Auckland FC:",
+      "12.0, Antonee Alan Burke-Gilroy 11.5, Keegan Jelacic 11.5, Jack Hingert 9.4.\nMost high-speed running per match for Brisbane Roar FC: Corey Brown 699.7 m, Keegan Jelacic 677.4 m, Nathan Amanatidis 643.0 m, Samuel Klein 619.3 m, Henry Hore 616.2 m.",
+      "Neyder Stiven Moreno Betancur 11.7.\nMost high-speed running per match for Auckland FC: Luis Felipe Gallegos Leiva 815.9 m, Logan Rogerson 798.4 m, Liam Gillion 761.5 m, Guillermo Luis May Bartesaghi 746.7 m, Cameron Drew Howieson 697.0 m.",
+      "# Team physical profile: Wellington Phoenix FC — A-League 2024/2025\nData source: SkillCorner Open Data (https://github.com/SkillCorner/opendata), broadcast tracking data. 18 players with performances above 60 minutes.\n\nFastest players of Wellington Phoenix FC in A-League 2024/2025 by top speed (PSV-99): Tim Payne 30.2 km/h, Nathan Walker 30.0 km/h, Kosta Barbarouses 29.8 km/h, Luke Brooke-Smith 29.6 km/h, Sam Sutton 29.2 km/h.\nMost distance per match for Wellington Phoenix FC: Lukas Kelly-Heald 10891.2 m, Alex Rufer 10812.5 m, Kosta Barbarouses 10511.0 m, Paulo Retre 10477.1 m, Hideki Ishige 10276.1 m.\nMost sprints per match for Wellington Phoenix FC: Kosta Barbarouses 17.1, Nathan Walker 16.0, Tim Payne 15.2, Corban Piper 14.2, Luke Brooke-Smith 12.3.\nMost high-speed running per match for Wellington Phoenix FC"
+    ],
+    "latency_ms": 2956.3
+  },
+  {
+    "id": "q23",
+    "question": "Who won the Uzbekistan Super League 2024?",
+    "type": "unanswerable",
+    "retrieved": [
+      {
+        "chunk_id": "ff9753bc-79fb-5644-93cf-e8fa11600489",
+        "score": 0.4779,
+        "source_path": "statsbomb/copa_america_2024/teams/chile.md"
+      },
+      {
+        "chunk_id": "cb8557d7-cd36-5cab-bb34-99ecb9fa971e",
+        "score": 0.4717,
+        "source_path": "statsbomb/copa_america_2024/teams/mexico.md"
+      },
+      {
+        "chunk_id": "6d1a77ad-ec17-55ca-ace5-88dc6b682d8c",
+        "score": 0.4606,
+        "source_path": "statsbomb/copa_america_2024/matches/2024-06-22_ecuador_vs_venezuela.md"
+      },
+      {
+        "chunk_id": "5612baba-28a9-58da-bb9f-046f7d60efb9",
+        "score": 0.4487,
+        "source_path": "statsbomb/copa_america_2024/players/eduard_alexander_bello_gil_venezuela.md"
+      },
+      {
+        "chunk_id": "e12869cb-f645-54e0-a10e-bd073d77a5b1",
+        "score": 0.4426,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-29_iran_vs_united_states.md"
+      },
+      {
+        "chunk_id": "6a15774b-5f86-5f2d-804c-02253b055d79",
+        "score": 0.4398,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-24_uruguay_vs_south_korea.md"
+      },
+      {
+        "chunk_id": "61aba44c-2ac4-576e-8f67-18fc5cb5c0a0",
+        "score": 0.4379,
+        "source_path": "statsbomb/copa_america_2024/players/igor_lichnovsky_osorio_chile.md"
+      },
+      {
+        "chunk_id": "d53151a6-2365-5348-90cb-0ad1186c9d15",
+        "score": 0.4354,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-21_england_vs_iran.md"
+      },
+      {
+        "chunk_id": "f90b696c-bebc-5577-981c-9d487b8406c7",
+        "score": 0.4346,
+        "source_path": "statsbomb/uefa_euro_2024/teams/albania.md"
+      },
+      {
+        "chunk_id": "844f14ba-f750-5856-8bfc-6494154e49a8",
+        "score": 0.4317,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-22_mexico_vs_poland.md"
+      }
+    ],
+    "answer": "I don't know.",
+    "contexts": [
+      "America 2024: 4-2-3-1 (3 matches).\n\n## Players\nTop scorers for Chile at Copa America 2024: none.\nMost minutes for Chile at Copa America 2024: Igor Lichnovsky Osorio 287, Mauricio Aníbal Isla Isla 278, Alexis Alejandro Sánchez Sánchez 256, Víctor Alejandro Dávila Zavala 234, Erick Antonio Pulgar Farfán 222, Gabriel Alonso Suazo Urbina 215, Eduardo Jesús Vargas Rojas 195, Claudio Andrés Bravo Muñoz 190, Paulo César Díaz Huincales 190, Rodrigo Eduardo Echeverría Sáez 187, Darío Esteban Osorio Osorio 174.",
+      "America 2024: 4-1-4-1 (2 matches), 4-3-3 (1 matches).\n\n## Players\nTop scorers for Mexico at Copa America 2024: Gerardo Daniel Arteaga Zamora 1.\nMost minutes for Mexico at Copa America 2024: Jorge Eduardo Sánchez Ramos 289, Johan Felipe Vásquez Ibarra 289, Julio José González Vela-Alvizu 289, Gerardo Daniel Arteaga Zamora 280, Luis Gerardo Chávez Magallón 272, Julián Andrés Quiñones Quiñones 254, Luis Francisco Romo Barrón 246, César Jasib Montes Castro 237, Santiago Tomás Giménez 225, Carlos Uriel Antuna Romero 180, Orbelín Pineda Alvarado 154.",
+      "# Match report: Ecuador 1-2 Venezuela\nCompetition: Copa America 2024, Group Stage, 2024-06-22. Stadium: Levi''s Stadium. Referee: Wilmar Alexander Roldán Pérez. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nEcuador 1-2 Venezuela (Copa America 2024, Group Stage, 2024-06-22). Goals: 39' Jeremy Leonel Sarmiento Morante (Ecuador), xG 0.09; 63' Jhonder Leonel Cádiz Fernández (Venezuela), assist José Salomón Rondón Giménez, xG 0.05; 73' Eduard Alexander Bello Gil (Venezuela), xG 0.22.\n\n## Line-ups and formations\nEcuador started in a 4-2-3-1 against Venezuela (Copa America 2024, Group Stage, 2024-06-22): Alexander Domínguez Carabalí, Angelo Smit Preciado Quiñónez, Felix Eduardo Torres Caicedo, Willian Joel Pacho Tenorio, Piero Martín Hincapié Reyna, Moisés Isaac Caicedo Corozo,",
+      "# Player profile: Eduard Alexander Bello Gil (Venezuela) at Copa America 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nEduard Alexander Bello Gil played for Venezuela at Copa America 2024, mostly as Right Midfield: 4 matches (3 starts), about 295 minutes.\nAttack: 2 goals (0 penalty shots taken), 0 assists, 4 shots, xG 0.53, xA 0.13, 3 key passes, 2 completed dribbles.\nPassing: 87 passes, completion 64%, 4 progressive passes (1.2 per 90).\nDefending and pressing: 40 pressures (12.2 per 90), 15 counterpresses, 12 ball recoveries, 1 interceptions, 3 tackles won.",
+      "# Match report: Iran 0-1 United States\nCompetition: FIFA World Cup 2022, Group Stage, 2022-11-29. Stadium: Al Thumama Stadium. Referee: Antonio Miguel Mateu Lahoz. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nIran 0-1 United States (FIFA World Cup 2022, Group Stage, 2022-11-29). Goals: 37' Christian Pulisic (United States), assist Sergino Dest, xG 0.53.\n\n## Line-ups and formations\nIran started in a 4-4-1-1 against United States (FIFA World Cup 2022, Group Stage, 2022-11-29): Alireza Safar Beiranvand, Ramin Rezaeian, Seyed Majid Hosseini, Morteza Pouraliganji, Milad Mohammadi, Ahmad Nourollahi, Saeid Ezatolahi Afagh, Ali Gholizadeh, Ehsan Hajsafi, Mehdi Taremi, Sardar Azmoun.\nUnited States started in a 4-3-3 against"
+    ],
+    "latency_ms": 1832.9
+  },
+  {
+    "id": "q24",
+    "question": "Who won the 2026 FIFA World Cup?",
+    "type": "unanswerable",
+    "retrieved": [
+      {
+        "chunk_id": "6a15774b-5f86-5f2d-804c-02253b055d79",
+        "score": 0.5037,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-24_uruguay_vs_south_korea.md"
+      },
+      {
+        "chunk_id": "c1c95539-cef5-5e80-8dd3-ef333240ad0e",
+        "score": 0.472,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-23_morocco_vs_croatia.md"
+      },
+      {
+        "chunk_id": "3476d3b4-473c-5492-817f-2768283a3b3d",
+        "score": 0.4666,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-23_germany_vs_japan.md"
+      },
+      {
+        "chunk_id": "8ae5fb80-dda2-51bf-b247-e17ebdb3b56d",
+        "score": 0.4652,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-04_england_vs_senegal.md"
+      },
+      {
+        "chunk_id": "65e3d9c3-6134-5ee3-b8b5-6e9baf12b8ea",
+        "score": 0.4652,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-28_brazil_vs_switzerland.md"
+      },
+      {
+        "chunk_id": "a41a34c5-4931-592a-b6c9-aa87d14810cc",
+        "score": 0.4633,
+        "source_path": "statsbomb/fifa_world_cup_2022/teams/brazil.md"
+      },
+      {
+        "chunk_id": "075ab6d6-edfb-5e25-9f28-9de0400aac53",
+        "score": 0.4601,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-05_brazil_vs_south_korea.md"
+      },
+      {
+        "chunk_id": "716b6964-bcd4-5f12-9afa-9ba82547e862",
+        "score": 0.4584,
+        "source_path": "statsbomb/copa_america_2024/matches/2024-07-07_uruguay_vs_brazil.md"
+      },
+      {
+        "chunk_id": "2ad08c19-f36b-5eee-87a1-231175221a29",
+        "score": 0.4534,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-11-22_denmark_vs_tunisia.md"
+      },
+      {
+        "chunk_id": "ac4a23b1-689a-5db2-8b32-0a30f1d39f56",
+        "score": 0.449,
+        "source_path": "statsbomb/fifa_world_cup_2022/matches/2022-12-06_portugal_vs_switzerland.md"
+      }
+    ],
+    "answer": "I don't know.",
+    "contexts": [
+      "Uruguay, 16), Diego Roberto Godín Leal (Uruguay, 12).\nIn Uruguay vs South Korea (FIFA World Cup 2022, Group Stage, 2022-11-24), most ball recoveries: In-Beom Hwang (South Korea, 8), Federico Santiago Valverde Dipetta (Uruguay, 7), Sang-Ho Na (South Korea, 6).\nCards in Uruguay vs South Korea: José Martín Cáceres Silva (Uruguay, Yellow Card, 55'); Gue-Sung Cho (South Korea, Yellow Card, 87').",
+      "World Cup 2022, Group Stage, 2022-11-23), most ball recoveries: Luka Modrić (Croatia, 8), Yahia Attiyat allah (Morocco, 8), Sofyan Amrabat (Morocco, 7).\nCards in Morocco vs Croatia: Sofyan Amrabat (Morocco, Yellow Card, 77').",
+      ", 17), İlkay Gündoğan (Germany, 16).\nIn Germany vs Japan (FIFA World Cup 2022, Group Stage, 2022-11-23), most ball recoveries: Nico Schlotterbeck (Germany, 8), İlkay Gündoğan (Germany, 8), Joshua Kimmich (Germany, 6).",
+      "England, 9).\nIn England vs Senegal (FIFA World Cup 2022, Round of 16, 2022-12-04), most ball recoveries: Youssouf Sabaly (Senegal, 8), Jude Bellingham (England, 6), Jordan Pickford (England, 6).\nCards in England vs Senegal: Kalidou Koulibaly (Senegal, Yellow Card, 75').",
+      "# Match report: Brazil 1-0 Switzerland\nCompetition: FIFA World Cup 2022, Group Stage, 2022-11-28. Stadium: Stadium 974. Referee: Ivan Arcides Barton Cisneros. Data source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\n## Result and goals\nBrazil 1-0 Switzerland (FIFA World Cup 2022, Group Stage, 2022-11-28). Goals: 82' Carlos Henrique Casimiro (Brazil), assist Rodrygo Silva de Goes, xG 0.07.\n\n## Line-ups and formations\nBrazil started in a 4-3-3 against Switzerland (FIFA World Cup 2022, Group Stage, 2022-11-28): Alisson Ramsés Becker, Éder Gabriel Militão, Marcos Aoás Corrêa, Thiago Emiliano da Silva, Alex Sandro Lobo Silva, Carlos Henrique Casimiro, Frederico Rodrigues Santos, Lucas Tolentino Coelho de Lima, Raphael Dias Belloli, Vinícius José Paixão de Oliveira Júnior, Richarlison de Andrade.\nSwitzerland started in a 4-2-3-1 against Brazil"
+    ],
+    "latency_ms": 1490.8
+  },
+  {
+    "id": "q25",
+    "question": "What transfer fee did Real Madrid pay for Kylian Mbappé?",
+    "type": "unanswerable",
+    "retrieved": [
+      {
+        "chunk_id": "c14bf272-22ce-5875-9dc2-85df13eb45df",
+        "score": 0.4512,
+        "source_path": "statsbomb/uefa_euro_2024/players/kylian_mbappé_lottin_france.md"
+      },
+      {
+        "chunk_id": "9418a2ab-a866-5186-bdfd-2e541ec7e8b3",
+        "score": 0.4155,
+        "source_path": "wyscout/la_liga_2017_2018/league_table.md"
+      },
+      {
+        "chunk_id": "a83438da-ae72-5a7f-953d-f1e516ab5009",
+        "score": 0.3912,
+        "source_path": "statsbomb/uefa_euro_2024/players/kléper_laveran_lima_ferreira_portugal.md"
+      },
+      {
+        "chunk_id": "a0e9ac16-4e5f-58f1-b5ce-37a07f46f2c2",
+        "score": 0.3899,
+        "source_path": "statsbomb/uefa_euro_2024/players/nuno_mendes_portugal.md"
+      },
+      {
+        "chunk_id": "46da58f3-39b3-5fb0-860a-d66b341b3d55",
+        "score": 0.3885,
+        "source_path": "statsbomb/uefa_euro_2024/players/mario_mitaj_albania.md"
+      },
+      {
+        "chunk_id": "31ece03a-d313-519a-ade9-b64dce9ee412",
+        "score": 0.3792,
+        "source_path": "statsbomb/uefa_euro_2024/players/pedro_gonzález_lópez_spain.md"
+      },
+      {
+        "chunk_id": "0eee5adc-73e7-5986-907f-8eba07d360e7",
+        "score": 0.3747,
+        "source_path": "statsbomb/uefa_euro_2024/players/rafael_alexandre_conceição_leão_portugal.md"
+      },
+      {
+        "chunk_id": "6da41391-b861-5a72-becd-870e7d60f56b",
+        "score": 0.3697,
+        "source_path": "statsbomb/fifa_world_cup_2022/players/kylian_mbappé_lottin_france.md"
+      },
+      {
+        "chunk_id": "b2f76b38-3bb3-53fc-909d-db1f32ec563d",
+        "score": 0.3603,
+        "source_path": "statsbomb/uefa_euro_2024/players/ladislav_krejčí_czech_republic.md"
+      },
+      {
+        "chunk_id": "bc0607ca-628b-5299-a02e-47620b39d5ec",
+        "score": 0.3556,
+        "source_path": "statsbomb/uefa_euro_2024/players/mikel_merino_zazón_spain.md"
+      }
+    ],
+    "answer": "I don't know.",
+    "contexts": [
+      "# Player profile: Kylian Mbappé Lottin (France) at UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nKylian Mbappé Lottin played for France at UEFA Euro 2024, mostly as Left Wing: 5 matches (5 starts), about 477 minutes.\nAttack: 1 goals (1 penalty shots taken), 1 assists, 24 shots, xG 2.51, xA 0.47, 3 key passes, 17 completed dribbles.\nPassing: 184 passes, completion 87%, 26 progressive passes (4.9 per 90).\nDefending and pressing: 40 pressures (7.5 per 90), 4 counterpresses, 14 ball recoveries, 1 interceptions, 1 tackles won.",
+      "e (Real Madrid) 16, Gerard Moreno (Espanyol) 16, Rodrigo (Valencia) 16, Willian José (Real Sociedad) 15, C. Bacca (Villarreal) 15, S. Zaza (Valencia) 13, Ángel (Getafe) 13, Mikel Oyarzabal (Real Sociedad) 12.",
+      "# Player profile: Kléper Laveran Lima Ferreira (Portugal) at UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nKléper Laveran Lima Ferreira played for Portugal at UEFA Euro 2024, mostly as Left Center Back: 4 matches (4 starts), about 413 minutes.\nAttack: 0 goals (0 penalty shots taken), 0 assists, 1 shots, xG 0.05, xA 0.03, 1 key passes, 1 completed dribbles.\nPassing: 403 passes, completion 94%, 51 progressive passes (11.1 per 90).\nDefending and pressing: 37 pressures (8.1 per 90), 7 counterpresses, 22 ball recoveries, 7 interceptions, 6 tackles won.",
+      "# Player profile: Nuno Mendes (Portugal) at UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nNuno Mendes played for Portugal at UEFA Euro 2024, mostly as Left Back: 4 matches (4 starts), about 424 minutes.\nAttack: 0 goals (0 penalty shots taken), 0 assists, 3 shots, xG 0.18, xA 0.03, 3 key passes, 8 completed dribbles.\nPassing: 365 passes, completion 89%, 76 progressive passes (16.1 per 90).\nDefending and pressing: 51 pressures (10.8 per 90), 11 counterpresses, 16 ball recoveries, 8 interceptions, 2 tackles won.",
+      "# Player profile: Mario Mitaj (Albania) at UEFA Euro 2024\nData source: StatsBomb Open Data (https://github.com/statsbomb/open-data).\n\nMario Mitaj played for Albania at UEFA Euro 2024, mostly as Left Back: 3 matches (3 starts), about 287 minutes.\nAttack: 0 goals (0 penalty shots taken), 0 assists, 1 shots, xG 0.03, xA 0.00, 0 key passes, 1 completed dribbles.\nPassing: 148 passes, completion 89%, 17 progressive passes (5.3 per 90).\nDefending and pressing: 46 pressures (14.4 per 90), 8 counterpresses, 10 ball recoveries, 7 interceptions, 3 tackles won."
+    ],
+    "latency_ms": 881.7
+  }
+]

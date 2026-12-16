@@ -1,0 +1,431 @@
+[
+  {
+    "id": "q01",
+    "question": "What formations do teams typically use in a low block?",
+    "question_uz": "Low block'da jamoalar odatda qaysi sxemalardan foydalanadi?",
+    "reference_answer": "The typical low‑block formations mentioned are 4-4-2, 4-5-1 and 5-4-1.",
+    "reference_answer_uz": "Low block'da odatda 4-4-2, 4-5-1 va 5-4-1 sxemalari ishlatiladi.",
+    "relevant_chunk_ids": [
+      "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "low_block.txt"
+      ]
+    }
+  },
+  {
+    "id": "q02",
+    "question": "In build-up play, which structure features two centre-backs split wide with one central midfielder in front?",
+    "question_uz": "Build-up'da ikki markaziy himoyachi kengga tarqalib, oldiga bitta markaziy yarim himoyachi tushadigan tuzilma qanday ataladi?",
+    "reference_answer": "The structure is called \"Back two with a single pivot\".",
+    "reference_answer_uz": "Bu tuzilma \"Back two with a single pivot\" deb ataladi.",
+    "relevant_chunk_ids": [
+      "cba0bf02-cbd8-5951-9739-2f6059394c79"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "build_up_play.md"
+      ]
+    }
+  },
+  {
+    "id": "q03",
+    "question": "In build-up play, what risk does losing possession close to the own goal create?",
+    "question_uz": "Build-up paytida o'z darvozasi yaqinida to'pni yo'qotish qanday xavf tug'diradi?",
+    "reference_answer": "Losing possession close to the own goal can lead directly to a scoring chance for the opponent.",
+    "reference_answer_uz": "O'z darvozasi yaqinida to'pni yo'qotish raqibga to'g'ridan-to'g'ri gol imkoniyatini berishi mumkin.",
+    "relevant_chunk_ids": [
+      "49f2c6da-b381-5cb1-ada2-f2d0a08ba0ce"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "build_up_play.md"
+      ]
+    }
+  },
+  {
+    "id": "q04",
+    "question": "Where does a high-pressing team try to win the ball back?",
+    "question_uz": "High pressing qiladigan jamoa to'pni qayerda qaytarib olishga harakat qiladi?",
+    "reference_answer": "High pressing aims to win the ball back in the opponent's half, often close to the opponent's goal.",
+    "reference_answer_uz": "High pressing to'pni raqibning yarim maydonida, ko'pincha raqib darvozasiga yaqin joyda qaytarib olishni maqsad qiladi.",
+    "relevant_chunk_ids": [
+      "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "high_pressing.docx"
+      ]
+    }
+  },
+  {
+    "id": "q05",
+    "question": "What alternative term is used for counterpressing?",
+    "question_uz": "Counterpressing'ning boshqa nomi nima?",
+    "reference_answer": "Counterpressing is also called gegenpressing.",
+    "reference_answer_uz": "Counterpressing gegenpressing deb ham ataladi.",
+    "relevant_chunk_ids": [
+      "74fe61e7-e059-5c45-a7d3-93a1bd88d507"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "counterpressing.pdf"
+      ]
+    }
+  },
+  {
+    "id": "q06",
+    "question": "What is the downside of using a tactical foul to stop a counter-attack?",
+    "question_uz": "Kontrhujumni to'xtatish uchun taktik foul qilishning salbiy tomoni nima?",
+    "reference_answer": "A tactical foul carries a disciplinary risk and is not a substitute for good rest‑defence organisation.",
+    "reference_answer_uz": "Taktik foul intizomiy xavf (kartochka) tug'diradi va yaxshi rest defence tashkilotining o'rnini bosa olmaydi.",
+    "relevant_chunk_ids": [
+      "b0a14850-9c49-5e87-a115-12522d38bbaf"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "defensive_transitions.md"
+      ]
+    }
+  },
+  {
+    "id": "q07",
+    "question": "What are the two main reactions in a defensive transition, and which one is also called counterpressing?",
+    "question_uz": "Defensive transition'da jamoaning ikki asosiy reaksiyasi qanday va ulardan qaysi biri counterpressing deb ataladi?",
+    "reference_answer": "The two reactions are immediate pressure on the ball and recovery and delay; the immediate pressure is also called counterpressing.",
+    "reference_answer_uz": "Ikki reaksiya: to'pga darhol bosim o'tkazish va orqaga qaytib raqibni kechiktirish (recovery and delay). Darhol bosim counterpressing deb ataladi.",
+    "relevant_chunk_ids": [
+      "74fe61e7-e059-5c45-a7d3-93a1bd88d507",
+      "20217dca-e845-58c6-bf92-728735386968"
+    ],
+    "metadata": {
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "sources": [
+        "counterpressing.pdf",
+        "defensive_transitions.md"
+      ]
+    }
+  },
+  {
+    "id": "q08",
+    "question": "When the opponent uses high pressing, how should a team choose its build-up structure?",
+    "question_uz": "Raqib high pressing qo'llasa, jamoa build-up tuzilmasini qanday tanlashi kerak?",
+    "reference_answer": "In high pressing the opponent's forwards and midfielders press the defenders and goalkeeper during the build-up. The build-up structure should depend on how many players the opponent commits to its first pressing line, ideally with one more player in the first build-up line than the opponent has in that pressing line.",
+    "reference_answer_uz": "High pressing'da raqibning hujumchi va yarim himoyachilari build-up paytida himoyachilar va darvozabonga bosim o'tkazadi. Build-up tuzilmasi raqib birinchi pressing chizig'iga nechta o'yinchi qo'yganiga qarab tanlanadi: build-up'ning birinchi chizig'ida raqibnikidan bitta ko'p o'yinchi bo'lishi kerak.",
+    "relevant_chunk_ids": [
+      "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6",
+      "c75f5f79-523e-558b-99a1-7b95cb872603"
+    ],
+    "metadata": {
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "sources": [
+        "high_pressing.docx",
+        "build_up_play.md"
+      ]
+    }
+  },
+  {
+    "id": "q09",
+    "question": "How does a low block differ from high pressing in where the team defends?",
+    "question_uz": "Low block va high pressing jamoa qayerda himoyalanishi bo'yicha qanday farq qiladi?",
+    "reference_answer": "A low block defends close to its own goal, with the last line near the edge of its own penalty area, while high pressing tries to win the ball back in the opponent's half, often close to the opponent's goal.",
+    "reference_answer_uz": "Low block o'z darvozasi yaqinida, oxirgi chiziq o'z jarima maydoni chetida himoyalanadi; high pressing esa to'pni raqib yarmida, ko'pincha raqib darvozasi yaqinida qaytarib olishga harakat qiladi.",
+    "relevant_chunk_ids": [
+      "4d1caa11-6ead-5ccd-8a93-b12a6f7a344a",
+      "9016dcc9-183b-54e4-8e1c-1d93e4a05ba6"
+    ],
+    "metadata": {
+      "type": "comparison",
+      "difficulty": "medium",
+      "sources": [
+        "low_block.txt",
+        "high_pressing.docx"
+      ]
+    }
+  },
+  {
+    "id": "q10",
+    "question": "What was the penalty shootout score in the FIFA World Cup 2022 Final between Argentina and France?",
+    "question_uz": "FIFA World Cup 2022 finalida Argentina – Fransiya o'yinidagi penaltilar seriyasi qanday hisobda tugagan?",
+    "reference_answer": "Argentina won the shootout 4‑2.",
+    "reference_answer_uz": "Penaltilar seriyasida Argentina 4-2 hisobida g'alaba qozondi.",
+    "relevant_chunk_ids": [
+      "fad86779-6136-5349-8ee6-f0321b2a9f80"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "2022-12-18_argentina_vs_france.md"
+      ]
+    }
+  },
+  {
+    "id": "q11",
+    "question": "Who scored the most goals at the FIFA World Cup 2022?",
+    "question_uz": "FIFA World Cup 2022da eng ko'p gol urgan futbolchi kim?",
+    "reference_answer": "Kylian Mbappé Lottin of France scored 8 goals.",
+    "reference_answer_uz": "Frantsiyadan Kylian Mbappé Lottin 8 gol urdi.",
+    "relevant_chunk_ids": [
+      "05f94811-9c2a-50b8-9d55-59584d3e1310"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "leaderboards.md"
+      ]
+    }
+  },
+  {
+    "id": "q12",
+    "question": "What was the final score of the UEFA Euro 2024 Final between Spain and England?",
+    "question_uz": "UEFA Euro 2024 finalida Ispaniya va Angliya o'rtasidagi yakuniy hisob nima edi?",
+    "reference_answer": "Spain defeated England 2–1 in the UEFA Euro 2024 Final.",
+    "reference_answer_uz": "Ispaniya UEFA Euro 2024 finalida Angliyani 2-1 hisobida yengdi.",
+    "relevant_chunk_ids": [
+      "a7e64985-157f-5e6e-91a6-de51b591aeb6"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "2024-07-14_spain_vs_england.md"
+      ]
+    }
+  },
+  {
+    "id": "q13",
+    "question": "What was the final score of the African Cup of Nations 2023 final between Nigeria and Côte d'Ivoire?",
+    "question_uz": "African Cup of Nations 2023 finalida Nigeriya – Kot-d'Ivuar o'yini qanday hisobda tugagan?",
+    "reference_answer": "Côte d'Ivoire beat Nigeria 2-1 (Nigeria 1-2 Côte d'Ivoire).",
+    "reference_answer_uz": "Kot-d'Ivuar Nigeriyani 2-1 hisobida yengdi.",
+    "relevant_chunk_ids": [
+      "47e8f934-52ae-542d-a499-1715137e9f61"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "2024-02-11_nigeria_vs_côte_d_ivoire.md"
+      ]
+    }
+  },
+  {
+    "id": "q14",
+    "question": "How many points did Manchester City earn in the Premier League 2017/2018 season?",
+    "question_uz": "Manchester City 2017/2018 Premier League mavsumida necha ochko to'pladi?",
+    "reference_answer": "Manchester City earned 100 points in the Premier League 2017/2018 season.",
+    "reference_answer_uz": "Manchester City 2017/2018 Premier League mavsumida 100 ochko to'pladi.",
+    "relevant_chunk_ids": [
+      "c8ce1efd-0001-5ac4-bd18-50569ad928a0"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "league_table.md"
+      ]
+    }
+  },
+  {
+    "id": "q15",
+    "question": "How many matches did Bayer Leverkusen lose in the 1. Bundesliga 2023/2024 season?",
+    "question_uz": "Bayer Leverkusen 1. Bundesliga 2023/2024 mavsumida necha o‘yin yutqazdi?",
+    "reference_answer": "Bayer Leverkusen lost 0 matches in the 1. Bundesliga 2023/2024 season.",
+    "reference_answer_uz": "Bayer Leverkusen 1. Bundesliga 2023/2024 mavsumida 0 o‘yin yutqazdi.",
+    "relevant_chunk_ids": [
+      "99580e90-081b-55f0-837c-74249191e425"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "bayer_leverkusen.md"
+      ]
+    }
+  },
+  {
+    "id": "q16",
+    "question": "How many goals did Lionel Messi score for Argentina at the FIFA World Cup 2022?",
+    "question_uz": "Lionel Messi 2022 FIFA World Cupda Argentina uchun necha gol urdi?",
+    "reference_answer": "Lionel Messi scored 7 goals for Argentina at the FIFA World Cup 2022.",
+    "reference_answer_uz": "Lionel Messi Argentina jamoasida FIFA World Cup 2022da 7 gol urdi.",
+    "relevant_chunk_ids": [
+      "f4eccd0c-3ccb-5658-a4c7-b053ae7a7b8c"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "lionel_andrés_messi_cuccittini_argentina.md"
+      ]
+    }
+  },
+  {
+    "id": "q17",
+    "question": "Who was the fastest Melbourne Victory player in the A-League 2024/2025 season?",
+    "question_uz": "2024/2025 A-League mavsumida Melbourne Victory jamoasining eng tez futbolchisi kim edi?",
+    "reference_answer": "Clarismario Santos Rodrigues was the fastest, reaching a top speed of 31.8 km/h.",
+    "reference_answer_uz": "Eng tez futbolchi Clarismario Santos Rodrigues bo‘lib, u 31.8 km/h maksimal tezlikka erishgan.",
+    "relevant_chunk_ids": [
+      "10fca3f3-e47c-5847-9d58-9df0f80dbab6"
+    ],
+    "metadata": {
+      "type": "simple",
+      "difficulty": "easy",
+      "sources": [
+        "melbourne_victory_football_club.md"
+      ]
+    }
+  },
+  {
+    "id": "q18",
+    "question": "How many goals did Argentina score in total at the FIFA World Cup 2022, and how many in the final against France?",
+    "question_uz": "Argentina FIFA World Cup 2022'da jami nechta gol urdi va finalda Fransiyaga qarshi nechta gol urdi?",
+    "reference_answer": "Argentina scored 15 goals in the tournament and 3 goals in the final.",
+    "reference_answer_uz": "Argentina turnirda jami 15 gol urdi, finalda esa 3 gol urdi.",
+    "relevant_chunk_ids": [
+      "fad86779-6136-5349-8ee6-f0321b2a9f80",
+      "fadc86ff-5539-5b22-b6f3-456eb2d97660"
+    ],
+    "metadata": {
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "sources": [
+        "2022-12-18_argentina_vs_france.md",
+        "argentina.md"
+      ]
+    }
+  },
+  {
+    "id": "q19",
+    "question": "How many more goals did Messi score at the 2022 World Cup than at Copa America 2024?",
+    "question_uz": "Messi 2022 FIFA World Cupda Copa America 2024 ga nisbatan necha gol ko‘proq urdi?",
+    "reference_answer": "Messi scored 7 goals at the FIFA World Cup 2022 and 1 goal at Copa America 2024, so he had 6 more goals at the World Cup.",
+    "reference_answer_uz": "Messi 2022 FIFA World Cupda 7 gol, Copa America 2024da 1 gol urdi, shuning uchun 6 gol ko‘proq.",
+    "relevant_chunk_ids": [
+      "f4eccd0c-3ccb-5658-a4c7-b053ae7a7b8c",
+      "f5c46e2f-7fa4-567a-af2a-426e56526ceb"
+    ],
+    "metadata": {
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "sources": [
+        "lionel_andrés_messi_cuccittini_argentina.md",
+        "lionel_andrés_messi_cuccittini_argentina.md"
+      ]
+    }
+  },
+  {
+    "id": "q20",
+    "question": "Which World Cup final had an own goal: France vs Croatia 2018 or Argentina vs France 2022?",
+    "question_uz": "Qaysi Jahon chempionati finalida avtogol bo'lgan: 2018-yilgi Fransiya – Xorvatiya yoki 2022-yilgi Argentina – Fransiya?",
+    "reference_answer": "The France vs Croatia 2018 World Cup match included an own goal (Mandžukić).",
+    "reference_answer_uz": "2018-yilgi Fransiya – Xorvatiya finalida avtogol bo'lgan (Mandžukić).",
+    "relevant_chunk_ids": [
+      "6d94a755-a584-5551-8aa3-30b09e99b1f5",
+      "fad86779-6136-5349-8ee6-f0321b2a9f80"
+    ],
+    "metadata": {
+      "type": "comparison",
+      "difficulty": "medium",
+      "sources": [
+        "2018-07-15_france_vs_croatia.md",
+        "2022-12-18_argentina_vs_france.md"
+      ]
+    }
+  },
+  {
+    "id": "q21",
+    "question": "Which player is in the top‑10 goal scorers for both UEFA Euro 2024 and FIFA World Cup 2022?",
+    "question_uz": "Qaysi futbolchi UEFA Euro 2024 va FIFA World Cup 2022da ham top‑10 gol uruvchilar ro‘yxatida?",
+    "reference_answer": "Cody Gakpo (Netherlands) is in the top‑10 goal scorers for both UEFA Euro 2024 and FIFA World Cup 2022.",
+    "reference_answer_uz": "Cody Gakpo (Netherlands) UEFA Euro 2024 va FIFA World Cup 2022da ham top‑10 gol uruvchilar ro‘yxatida.",
+    "relevant_chunk_ids": [
+      "644d888d-aae4-5d21-868d-0c49bb89b959",
+      "05f94811-9c2a-50b8-9d55-59584d3e1310"
+    ],
+    "metadata": {
+      "type": "comparison",
+      "difficulty": "medium",
+      "sources": [
+        "leaderboards.md",
+        "leaderboards.md"
+      ]
+    }
+  },
+  {
+    "id": "q22",
+    "question": "Which team had the faster top-speed player in the A-League 2024/2025: Brisbane Roar FC or Auckland FC?",
+    "question_uz": "2024/2025 A-League'da qaysi jamoaning eng tez futbolchisi tezroq bo'lgan: Brisbane Roar FC yoki Auckland FC?",
+    "reference_answer": "Brisbane Roar FC’s fastest player was Rafael Struick at 31.5 km/h, while Auckland FC’s fastest was Daniel Hall at 30.9 km/h, so Brisbane Roar FC had the higher top speed.",
+    "reference_answer_uz": "Brisbane Roar FC: Rafael Struick 31.5 km/h, Auckland FC: Daniel Hall 30.9 km/h. Demak Brisbane Roar FC'ning futbolchisi tezroq.",
+    "relevant_chunk_ids": [
+      "05fef607-5654-5e76-bf1a-6b77c08c0e3f",
+      "e9e32708-43cc-50e3-ae33-7a98414ead1f"
+    ],
+    "metadata": {
+      "type": "comparison",
+      "difficulty": "medium",
+      "sources": [
+        "brisbane_roar_fc.md",
+        "auckland_fc.md"
+      ]
+    }
+  },
+  {
+    "id": "q23",
+    "question": "Who won the Uzbekistan Super League 2024?",
+    "question_uz": "2024-yilgi O'zbekiston Superligasida kim chempion bo'ldi?",
+    "reference_answer": "The documents do not contain this information.",
+    "reference_answer_uz": "Hujjatlarda bu ma'lumot yo'q.",
+    "relevant_chunk_ids": [],
+    "metadata": {
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "sources": []
+    }
+  },
+  {
+    "id": "q24",
+    "question": "Who won the 2026 FIFA World Cup?",
+    "question_uz": "2026-yilgi Jahon chempionatida kim g'olib bo'ldi?",
+    "reference_answer": "The documents do not contain this information.",
+    "reference_answer_uz": "Hujjatlarda bu ma'lumot yo'q.",
+    "relevant_chunk_ids": [],
+    "metadata": {
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "sources": []
+    }
+  },
+  {
+    "id": "q25",
+    "question": "What transfer fee did Real Madrid pay for Kylian Mbappé?",
+    "question_uz": "Real Madrid Kilian Mbappe uchun qancha transfer summasi to'lagan?",
+    "reference_answer": "The documents do not contain this information.",
+    "reference_answer_uz": "Hujjatlarda bu ma'lumot yo'q.",
+    "relevant_chunk_ids": [],
+    "metadata": {
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "sources": []
+    }
+  }
+]

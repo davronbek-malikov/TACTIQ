@@ -1,0 +1,30 @@
+﻿id,type,question,answer,refused,faithfulness,answer_relevancy,answer_correctness
+q01,simple,What formations do teams typically use in a low block?,"Common low-block shapes are 4-4-2, 4-5-1, and 5-4-1 [1].",0,1.0,0.655,0.938
+q02,simple,"In build-up play, which structure features two centre-backs split wide with one central midfielder in front?","In build-up play, the structure that features two centre-backs splitting wide with one central midfielder dropping in front of them (forming a triangle) is the **Back two with a single pivot** [2].",0,1.0,0.901,0.67
+q03,simple,"In build-up play, what risk does losing possession close to the own goal create?","In build-up play, losing possession close to the own goal can lead directly to a scoring chance for the opponent [2].",0,1.0,0.907,0.977
+q04,simple,Where does a high-pressing team try to win the ball back?,"A high-pressing team tries to win the ball back in the opponent's half, often close to the opponent's goal [1].",0,1.0,0.725,0.965
+q05,simple,What alternative term is used for counterpressing?,The alternative term used for counterpressing is **gegenpressing** [1].,0,1.0,0.997,0.983
+q06,simple,What is the downside of using a tactical foul to stop a counter-attack?,The downside of using a tactical foul to stop a counter-attack is that it carries a disciplinary risk [2].,0,1.0,0.993,0.671
+q07,multi_hop,"What are the two main reactions in a defensive transition, and which one is also called counterpressing?","The two main reactions in a defensive transition are:
+1. Immediate pressure on the ball (counterpressing) [1].
+2. Recovery and delay [1].
+
+The reaction that is also called counterpressing is **immediate pressure on the ball** (or counterpressing) [1], [2].",0,1.0,0.991,0.805
+q08,multi_hop,"When the opponent uses high pressing, how should a team choose its build-up structure?",A common principle when choosing a build-up structure is to have one more player in the first line of build-up than the opponent commits to its first pressing line [3].,0,1.0,0.633,0.543
+q09,comparison,How does a low block differ from high pressing in where the team defends?,"A low block is a defensive organisation where a team defends close to its own goal, usually with its last line near the edge of its own penalty area and giving up territory [1]. In contrast, high pressing is a defensive approach where a team tries to win the ball back in the opponent's half, often close to the opponent's goal, instead of retreating [2].",0,1.0,0.899,0.829
+q10,simple,What was the penalty shootout score in the FIFA World Cup 2022 Final between Argentina and France?,The penalty shootout score in the FIFA World Cup 2022 Final between Argentina and France was 4-2 in favor of Argentina [1].,0,1.0,0.998,0.68
+q11,simple,Who scored the most goals at the FIFA World Cup 2022?,The player who scored the most goals at the FIFA World Cup 2022 was Kylian Mbappé Lottin (France) with 8 goals [1].,0,1.0,1.0,0.927
+q12,simple,What was the final score of the UEFA Euro 2024 Final between Spain and England?,The final score of the UEFA Euro 2024 Final between Spain and England was Spain 2-1 England [1].,0,1.0,1.0,0.966
+q13,simple,What was the final score of the African Cup of Nations 2023 final between Nigeria and Côte d'Ivoire?,The final score of the African Cup of Nations 2023 final between Nigeria and Côte d'Ivoire was Nigeria 1-2 Côte d'Ivoire [2].,0,1.0,1.0,0.943
+q14,simple,How many points did Manchester City earn in the Premier League 2017/2018 season?,Manchester City earned 100 points in the Premier League 2017/2018 season [1].,0,1.0,0.999,0.998
+q15,simple,How many matches did Bayer Leverkusen lose in the 1. Bundesliga 2023/2024 season?,"Bayer Leverkusen did not lose any matches in the 1. Bundesliga 2023/2024 season (0 losses, with 28 wins and 6 draws) [1].",0,1.0,1.0,0.729
+q16,simple,How many goals did Lionel Messi score for Argentina at the FIFA World Cup 2022?,Lionel Messi scored 7 goals for Argentina at the FIFA World Cup 2022 [2].,0,1.0,1.0,0.998
+q17,simple,Who was the fastest Melbourne Victory player in the A-League 2024/2025 season?,The fastest Melbourne Victory player in the A-League 2024/2025 season by top speed (PSV-99) was Clarismario Santos Rodrigues at 31.8 km/h [1].,0,1.0,0.986,0.936
+q18,multi_hop,"How many goals did Argentina score in total at the FIFA World Cup 2022, and how many in the final against France?","Based on the provided context, Argentina scored a total of 15 goals at the FIFA World Cup 2022 [1]. In the final against France, they scored 3 goals [2].",0,1.0,0.971,0.968
+q19,multi_hop,How many more goals did Messi score at the 2022 World Cup than at Copa America 2024?,"Lionel Messi scored 7 goals at the 2022 World Cup [5] and 1 goal at Copa America 2024 [1]. Therefore, he scored 6 more goals at the 2022 World Cup than at Copa America 2024.",0,1.0,0.972,0.984
+q20,comparison,Which World Cup final had an own goal: France vs Croatia 2018 or Argentina vs France 2022?,The World Cup final that featured an own goal was France vs Croatia in 2018 (scored by M. Mandžukić for France) [1].,0,1.0,0.735,0.958
+q21,comparison,Which player is in the top‑10 goal scorers for both UEFA Euro 2024 and FIFA World Cup 2022?,I don't know.,1,1.0,0.0,0.005
+q22,comparison,Which team had the faster top-speed player in the A-League 2024/2025: Brisbane Roar FC or Auckland FC?,"Brisbane Roar FC had the faster top-speed player in the A-League 2024/2025. Their fastest player, Rafael Struick, reached a top speed of 31.5 km/h [1], whereas Auckland FC's fastest player, Daniel Hall, reached 30.9 km/h [2].",0,1.0,0.859,0.912
+q23,unanswerable,Who won the Uzbekistan Super League 2024?,I don't know.,1,,,
+q24,unanswerable,Who won the 2026 FIFA World Cup?,I don't know.,1,,,
+q25,unanswerable,What transfer fee did Real Madrid pay for Kylian Mbappé?,I don't know.,1,,,

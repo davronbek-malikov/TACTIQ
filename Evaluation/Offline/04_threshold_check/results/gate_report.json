@@ -1,0 +1,62 @@
+{
+  "time": "2026-12-16T16:05:08",
+  "passed": true,
+  "checks": [
+    {
+      "block": "retrieval",
+      "metric": "hit_rate@5",
+      "value": 1.0,
+      "threshold": 0.9,
+      "passed": true
+    },
+    {
+      "block": "retrieval",
+      "metric": "recall@5",
+      "value": 0.955,
+      "threshold": 0.85,
+      "passed": true
+    },
+    {
+      "block": "retrieval",
+      "metric": "mrr",
+      "value": 0.909,
+      "threshold": 0.8,
+      "passed": true
+    },
+    {
+      "block": "retrieval",
+      "metric": "ndcg@5",
+      "value": 0.889,
+      "threshold": 0.8,
+      "passed": true
+    },
+    {
+      "block": "generation",
+      "metric": "faithfulness",
+      "value": 1.0,
+      "threshold": 0.9,
+      "passed": true
+    },
+    {
+      "block": "generation",
+      "metric": "answer_relevancy",
+      "value": 0.874,
+      "threshold": 0.75,
+      "passed": true
+    },
+    {
+      "block": "generation",
+      "metric": "answer_correctness",
+      "value": 0.836,
+      "threshold": 0.75,
+      "passed": true
+    },
+    {
+      "block": "generation",
+      "metric": "refusal_accuracy",
+      "value": 1.0,
+      "threshold": 0.66,
+      "passed": true
+    }
+  ]
+}

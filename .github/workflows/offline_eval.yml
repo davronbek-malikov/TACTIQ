@@ -1,0 +1,34 @@
+# Offline evaluation: CI/CD va regression testing (GitHub Actions)
+# Nima qiladi: RAG yoki Evaluation kodi o'zgarganda deploy_or_stop.py ni ishga tushiradi:
+#   quality gate (chegaralar) + regression test (oxirgi release bilan solishtirish)
+#   PASS (exit 0) -> "deploy" job ishlaydi
+#   FAIL (exit 1) -> "deploy" job ishlamaydi, PR/commit qizil belgi oladi
+# Eslatma: to'liq baholash (RAG + RAGAS) API kalit, Qdrant va ~20 daqiqa talab qiladi, shuning uchun
+# u lokal ishga tushiriladi va results/*_summary.json commit qilinadi. CI shu natijalarni tekshiradi.
+
+name: Offline evaluation
+
+on:
+  push:
+    branches: [main]
+    paths: ["Evaluation/**", "Retrieval_Generation/**", "Indexing/**"]
+  pull_request:
+    paths: ["Evaluation/**", "Retrieval_Generation/**", "Indexing/**"]
+
+jobs:
+  evaluation-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml==6.0.1
+      - name: Quality gate + regression test
+        run: python Evaluation/Offline/05_deploy_or_stop/deploy_or_stop.py
+
+  deploy:
+    needs: evaluation-gate       # evaluation-gate FAIL bo'lsa, bu job umuman boshlanmaydi
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Quality gate PASS. Bu yerda haqiqiy deploy bo'ladi (Docker, Railway, Vercel...)."

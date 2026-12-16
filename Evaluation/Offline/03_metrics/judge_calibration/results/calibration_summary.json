@@ -1,0 +1,8 @@
+{
+  "questions": 22,
+  "pass_score": 0.7,
+  "agreement": 0.864,
+  "cohen_kappa": 0.507,
+  "judge_too_strict": 3,
+  "judge_too_lenient": 0
+}
