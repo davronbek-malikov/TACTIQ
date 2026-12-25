@@ -7,6 +7,7 @@ Brauzer Qdrant'ga to'g'ridan-to'g'ri ulanmaydi: hammasi shu API orqali.
 """
 
 import os                # os.getenv — port, CORS manzillari, API kalitlar bormi
+import sys               # sys.path — Phoenix tracing moduli (Evaluation/Online) uchun
 import urllib.request    # Ollama ishlayaptimi — oddiy HTTP so'rov
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile  # web API (pip install fastapi)
@@ -20,6 +21,12 @@ import indexing_jobs
 import investigate
 from llm_generation import LLM_PROVIDERS, get_model_name
 from schemas import IndexRequest, InvestigateRequest, InvestigateResponse, MetadataUpdate
+
+# Online monitoring: har bir savol Phoenix'ga trace bo'lib boradi (Evaluation/Online/02_integration).
+# .env'da PHOENIX_COLLECTOR_ENDPOINT bo'lmasa, tracing o'chiq qoladi va backend odatdagidek ishlaydi.
+sys.path.insert(0, str(core.PROJECT_ROOT / "Evaluation" / "Online" / "02_integration"))
+from phoenix_tracing import setup_tracing  # noqa: E402
+setup_tracing()
 
 app = FastAPI(title="TACTIQ API", version=core.APP_VERSION)
 app.add_middleware(

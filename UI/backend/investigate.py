@@ -5,6 +5,7 @@ Bosqich funksiyalari Retrieval_Generation papkasidan olinadi (qayta yozilmagan).
 UI'dagi progress faqat HAQIQATDA bajarilgan bosqichlarni ko'rsatadi.
 """
 
+import sys   # sys.path — Phoenix span'lari moduli (Evaluation/Online/03_tracing) uchun
 import time  # time.perf_counter() — har bir bosqich vaqti (ms)
 
 from qdrant_client.models import FieldCondition, Filter, MatchAny  # UI filter: "topic IN [...]"
@@ -20,6 +21,11 @@ from rag_pipeline import NO_ANSWER                          # 07 (mos chunk yo'q
 import core
 import documents
 from schemas import Evidence, InvestigateRequest, InvestigateResponse, Step
+
+# Online monitoring, 3-bosqich: har bir RAG qadami Phoenix'da alohida span (Evaluation/Online/03_tracing).
+# Tracing o'chiq bo'lsa, span'lar hech narsa qilmaydi.
+sys.path.insert(0, str(core.PROJECT_ROOT / "Evaluation" / "Online" / "03_tracing"))
+import rag_spans  # noqa: E402
 
 PROVIDER_URLS = {  # document_type prefiksi -> asl data manbasi
     "statsbomb": "https://github.com/statsbomb/open-data",
@@ -94,13 +100,21 @@ def build_filter(request: InvestigateRequest):
 
 
 def run(request: InvestigateRequest) -> InvestigateResponse:
-    if request.mode == "llm_only":
-        return run_llm_only(request)
+    """Bitta savol = bitta trace: barcha qadamlar (va LLM chaqiruvlari) shu root span ichida."""
+    with rag_spans.investigation(request) as root:
+        response = run_llm_only(request) if request.mode == "llm_only" else run_rag(request)
+        rag_spans.finish(root, response)
+        return response
+
+
+def run_rag(request: InvestigateRequest) -> InvestigateResponse:
     steps: list[Step] = []
 
     def timed(step_id: str, func, detail=lambda result: ""):
         start = time.perf_counter()
-        result = func()
+        with rag_spans.step(step_id) as span:  # Phoenix: qadam span'i (vaqt + natija)
+            result = func()
+            rag_spans.describe(span, step_id, result, embedding_model=core.settings.embedding_model_name)
         steps.append(Step(id=step_id, name=STEP_NAMES[step_id], status="done",
                           duration_ms=round((time.perf_counter() - start) * 1000, 1), detail=detail(result)))
         return result

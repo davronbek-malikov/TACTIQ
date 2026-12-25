@@ -21,7 +21,10 @@ Evaluation/
 │   ├── 04_threshold_check/       metrikalar chegaradan yuqorimi?
 │   ├── 05_deploy_or_stop/        o'tdi -> deploy, o'tmadi -> to'xtatish (CI/CD)
 │   └── 06_improvement_reranker/  yaxshilash va qayta o'lchash: oldin / keyin
-├── Online/
+├── Online/                       Arize Phoenix: real savollarni kuzatish (8 bosqich)
+│   ├── 01_setup_phoenix/         Phoenix serveri (Docker) + kutubxonalar + .env
+│   ├── 02_integration/           TACTIQ -> Phoenix: register(), LLM chaqiruvlari avtomatik trace
+│   └── 03_tracing/               har bir RAG qadami span: retrieval chunk'lari + score, LLM
 └── reports/
 ```
 

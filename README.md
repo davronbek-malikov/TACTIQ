@@ -495,7 +495,8 @@ sample documents.
 | FastAPI backend (local, no auth), documents, indexing jobs, investigate                                            | ✅ Implemented                   |
 | Authentication                                                                                                       | Not implemented                  |
 | Next.js frontend, Overview, Investigate, Knowledge, Reports, Settings (Matches, Players, video: planned UI)        | ✅ Implemented                   |
-| Evaluation                                                                                                           | Not implemented                  |
+| Offline evaluation (golden dataset, retrieval + RAGAS metrics, judge calibration, quality gate, CI/CD)               | ✅ Implemented                   |
+| Online evaluation / monitoring (Arize Phoenix): setup, integration, full RAG tracing (retrieval + generation)         | 🟡 In progress (steps 1–3 of 8)  |
 | Video Intelligence (V2)                                                                                              | Not implemented                  |
 
 ## 15. Roadmap
