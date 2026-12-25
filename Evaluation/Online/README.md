@@ -28,7 +28,7 @@ Offline'dan asosiy farqi: online'da **to'g'ri javob (ground truth) yo'q**, shuni
 | 3 | [`03_tracing/`](03_tracing/README.md) | Retrieval span qo'shish: qaysi chunk'lar topildi, score'lar, provider | ✅ |
 | 4 | [`04_operational_metrics/`](04_operational_metrics/README.md) | latency, token, narx, xatolar (LLM judge kerak emas) | ✅ |
 | 5 | [`05_online_evals/`](05_online_evals/README.md) | LLM-as-judge (sampling): retrieval relevance, faithfulness, answer relevance | ✅ |
-| 6 | `06_user_feedback/` | UI'da 👍/👎, Phoenix'ga annotation bo'lib boradi | ⏳ |
+| 6 | [`06_user_feedback/`](06_user_feedback/README.md) | UI'da 👍/👎, Phoenix'ga annotation bo'lib boradi | ✅ |
 | 7 | `07_monitoring_alerts/` | vaqt bo'yicha kuzatish, chegara buzilsa ogohlantirish | ⏳ |
 | 8 | `08_feedback_loop/` | yomon trace'lar -> dataset -> golden dataset -> offline eval qayta | ⏳ |
 

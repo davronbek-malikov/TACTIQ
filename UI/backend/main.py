@@ -20,7 +20,7 @@ from config.settings import is_offline
 import indexing_jobs
 import investigate
 from llm_generation import LLM_PROVIDERS, get_model_name
-from schemas import IndexRequest, InvestigateRequest, InvestigateResponse, MetadataUpdate
+from schemas import FeedbackRequest, IndexRequest, InvestigateRequest, InvestigateResponse, MetadataUpdate
 
 # Online monitoring: har bir savol Phoenix'ga trace bo'lib boradi (Evaluation/Online/02_integration).
 # .env'da PHOENIX_COLLECTOR_ENDPOINT bo'lmasa, tracing o'chiq qoladi va backend odatdagidek ishlaydi.
@@ -201,6 +201,18 @@ def run_investigation(body: InvestigateRequest):
         raise HTTPException(503, str(error))
     except Exception as error:
         raise http_error(error)
+
+
+@app.post("/api/feedback")
+def feedback(body: FeedbackRequest):
+    """👍/👎: baho o'sha savolning Phoenix trace'iga yoziladi."""
+    try:
+        investigate.user_feedback.save_feedback(body.trace_id, body.rating, body.reason, body.comment)
+    except LookupError as error:
+        raise HTTPException(404, str(error))
+    except OSError as error:  # Phoenix o'chiq yoki xato qaytardi
+        raise HTTPException(503, f"Phoenix ishlamayapti: {error}")
+    return {"saved": True}
 
 
 @app.on_event("shutdown")

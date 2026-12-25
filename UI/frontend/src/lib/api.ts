@@ -6,6 +6,7 @@ import type {
   DocumentDetail,
   DocumentMetadata,
   DocumentRow,
+  FeedbackRequest,
   IndexingJob,
   InvestigateRequest,
   InvestigateResponse,
@@ -83,4 +84,5 @@ export const api = {
   indexingHistory: () => request<IndexingJob[]>("/api/indexing/history"),
 
   investigate: (body: InvestigateRequest) => request<InvestigateResponse>("/api/investigate", json("POST", body)),
+  feedback: (body: FeedbackRequest) => request<{ saved: boolean }>("/api/feedback", json("POST", body)),
 };

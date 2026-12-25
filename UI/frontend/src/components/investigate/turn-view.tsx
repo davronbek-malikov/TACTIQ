@@ -1,5 +1,6 @@
 import { Save } from "lucide-react";
 import { AnswerText } from "@/components/investigate/answer-text";
+import { FeedbackBar } from "@/components/investigate/feedback-bar";
 import { ProgressSteps } from "@/components/investigate/progress-steps";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -65,6 +66,7 @@ export function TurnView({ turn, busy, compact = false, onAskWithRag, onCite, on
             {response.error && (
               <ErrorState message={`Evidence was retrieved, but the LLM could not answer: ${response.error}`} />
             )}
+            {response.answer && response.trace_id && <FeedbackBar traceId={response.trace_id} />}
             <div className="border-t border-line pt-3">
               <ProgressSteps steps={response.steps} />
             </div>

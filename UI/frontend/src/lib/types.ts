@@ -159,4 +159,15 @@ export interface InvestigateResponse {
   evidence: Evidence[];
   steps: InvestigationStep[];
   error: string | null;
+  trace_id?: string | null; // Phoenix trace'i: 👍/👎 uchun; tracing o'chiq bo'lsa null
+}
+
+export type FeedbackRating = "up" | "down";
+export type FeedbackReason = "incorrect" | "incomplete" | "not_relevant";
+
+export interface FeedbackRequest {
+  trace_id: string;
+  rating: FeedbackRating;
+  reason?: FeedbackReason | null;
+  comment?: string;
 }

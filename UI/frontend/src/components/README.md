@@ -25,6 +25,7 @@
 | `composer.tsx` | savol yozish, LLM tanlash, RAG / LLM only | 01, 06 |
 | `knowledge-panel.tsx` | chap panel: collection, hujjat, topic, til filter'lari | 03 (filter) |
 | `turn-view.tsx` | bitta savol + javob kartasi | 07 |
+| `feedback-bar.tsx` | javob ostidagi 👍/👎, sabab va izoh | Phoenix'ga |
 | `answer-text.tsx` | javobdagi `[1]` → bosiladigan tugma | 07 (manba) |
 | `progress-steps.tsx` | 7 bosqich: done / skipped / failed + vaqt (ms) | 01–07 |
 | `evidence-panel.tsx` | o'ng panel: topilgan chunk'lar | 04 |

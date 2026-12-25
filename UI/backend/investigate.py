@@ -26,6 +26,9 @@ from schemas import Evidence, InvestigateRequest, InvestigateResponse, Step
 # Tracing o'chiq bo'lsa, span'lar hech narsa qilmaydi.
 sys.path.insert(0, str(core.PROJECT_ROOT / "Evaluation" / "Online" / "03_tracing"))
 import rag_spans  # noqa: E402
+# 6-bosqich: 👍/👎 bahosi shu trace'ga yoziladi (Evaluation/Online/06_user_feedback).
+sys.path.insert(0, str(core.PROJECT_ROOT / "Evaluation" / "Online" / "06_user_feedback"))
+import user_feedback  # noqa: E402
 
 PROVIDER_URLS = {  # document_type prefiksi -> asl data manbasi
     "statsbomb": "https://github.com/statsbomb/open-data",
@@ -112,6 +115,7 @@ def run(request: InvestigateRequest) -> InvestigateResponse:
                 raise QdrantUnavailable(f"Qdrant ulanmagan: {qdrant['error']}")
         response = run_llm_only(request) if request.mode == "llm_only" else run_rag(request)
         rag_spans.finish(root, response)
+        response.trace_id = user_feedback.current_trace_id(root)
         return response
 
 

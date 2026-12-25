@@ -78,3 +78,13 @@ class InvestigateResponse(BaseModel):
     evidence: list[Evidence]
     steps: list[Step]
     error: Optional[str] = None
+    trace_id: Optional[str] = None  # Phoenix trace'i: 👍/👎 shu ID bilan qaytadi; tracing o'chiq bo'lsa None
+
+
+class FeedbackRequest(BaseModel):
+    """👍/👎 (Online monitoring, 6-bosqich)."""
+
+    trace_id: str = Field(pattern=r"^[0-9a-f]{32}$")
+    rating: Literal["up", "down"]
+    reason: Optional[Literal["incorrect", "incomplete", "not_relevant"]] = None  # faqat 👎 uchun
+    comment: str = Field(default="", max_length=500)

@@ -180,6 +180,29 @@ def test_fallback_llm_is_shown(client, monkeypatch):
     assert "zaxira: groq" in result["steps"][5]["detail"]
 
 
+def test_feedback(client, monkeypatch):
+    """👍/👎 Phoenix'ga to'g'ri shaklda boradi; tracing o'chiq bo'lsa trace_id yo'q (UI tugmani ko'rsatmaydi)."""
+    monkeypatch.setattr(investigate, "generate_answer_with_fallback", lambda messages, llm: ("Answer [1].", llm))
+    answer = client.post("/api/investigate", json={"question": "What is counterpressing?", "llm": "groq"}).json()
+    assert answer["trace_id"] is None
+
+    feedback, saved = investigate.user_feedback, []
+    monkeypatch.setattr(feedback, "save_feedback", lambda *args: saved.append(feedback.build_annotation(*args)))
+    body = {"trace_id": "a" * 32, "rating": "down", "reason": "incomplete", "comment": " no example "}
+    assert client.post("/api/feedback", json=body).json() == {"saved": True}
+    assert saved[0]["annotator_kind"] == "HUMAN"
+    assert saved[0]["result"] == {"score": 0, "label": "down", "explanation": "incomplete: no example"}
+
+    for bad in ({"trace_id": "../x"}, {"rating": "maybe"}, {"reason": "other"}, {"comment": "x" * 501}):
+        assert client.post("/api/feedback", json={**body, **bad}).status_code == 422
+
+    def phoenix_down(*args):
+        raise ConnectionRefusedError("Phoenix")
+
+    monkeypatch.setattr(feedback, "save_feedback", phoenix_down)
+    assert client.post("/api/feedback", json=body).status_code == 503
+
+
 def test_delete_document(client):
     assert client.delete("/api/documents/sample_docs/low_block.txt").status_code == 403
     assert client.delete("/api/documents/my_documents/rest_defence.txt").status_code == 200

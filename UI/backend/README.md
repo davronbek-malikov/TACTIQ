@@ -35,6 +35,7 @@ Brauzer  --HTTP JSON-->  main.py (endpoint)  -->  documents / indexing_jobs / in
 | GET / POST / PUT / DELETE | `/api/documents...` | documents.py |
 | POST / GET | `/api/indexing/jobs`, `/api/indexing/history` | indexing_jobs.py |
 | POST | `/api/investigate` | investigate.py |
+| POST | `/api/feedback` | 👍/👎 → Phoenix ([user_feedback.py](../../Evaluation/Online/06_user_feedback/user_feedback.py)) |
 
 Hammasini brauzerda sinash: **http://localhost:8000/docs** (FastAPI avtomatik yaratadi).
 
