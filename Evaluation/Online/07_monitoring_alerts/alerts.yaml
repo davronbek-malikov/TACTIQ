@@ -1,0 +1,39 @@
+# Alert chegaralari. Kodga tegmasdan shu yerda o'zgartiriladi.
+# Chegara juda qattiq bo'lsa, xabar ko'payadi va odam ularni o'qimay qo'yadi (alert fatigue).
+
+check_every_minutes: 5   # --watch rejimida tekshiruv oralig'i
+window_hours: 24         # metrikalar oxirgi necha soat bo'yicha hisoblanadi
+service_failures: 2      # servis ketma-ket necha marta javob bermasa, xabar boradi (bir martalik uzilish emas)
+
+services:                # ishlayaptimi: to'g'ridan-to'g'ri tekshiriladi, Phoenix'ga bog'liq emas
+  backend:
+    url: http://localhost:8001/api/health
+    action: "UI/backend/main.py ishlayaptimi, tekshiring"
+  qdrant:
+    url: http://localhost:6333/healthz
+    action: "Docker Desktop va tactiq-qdrant konteynerini tekshiring"
+  phoenix:
+    url: http://localhost:6006/healthz
+    action: "Docker Desktop va phoenix konteynerini tekshiring"
+
+metrics:                 # max: bundan oshsa alert, min: bundan tushsa alert
+  latency_p95_s:         # 4-bosqich: tezlik
+    max: 10
+    min_count: 10        # kamida nechta savol / baho bo'lsa, foizga ishonsa bo'ladi
+    action: "Phoenix -> Traces -> latency bo'yicha saralang: qaysi qadam sekin?"
+  error_rate_pct:        # 4-bosqich: barqarorlik
+    max: 5
+    min_count: 10
+    action: "Phoenix -> filtr: status_code == 'ERROR'"
+  cost_usd:              # 4-bosqich: narx (window_hours ichida jami)
+    max: 1
+    min_count: 1
+    action: "Phoenix -> Metrics -> Top models by cost"
+  faithfulness:          # 5-bosqich: judge bahosi, o'rtacha
+    min: 0.8
+    min_count: 10
+    action: "Phoenix -> filtr: annotations['faithfulness'].score < 0.7"
+  dislike_pct:           # 6-bosqich: baholar ichida dislike ulushi
+    max: 20
+    min_count: 10
+    action: "Phoenix -> filtr: annotations['user_feedback'].score == 0"

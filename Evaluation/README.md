@@ -27,7 +27,8 @@ Evaluation/
 │   ├── 03_tracing/               har bir RAG qadami span: retrieval chunk'lari + score, LLM
 │   ├── 04_operational_metrics/   tezlik (P50/P95), xatolar, narx, no-answer rate: ko'p trace bo'yicha
 │   ├── 05_online_evals/          javob sifati: judge LLM real javoblarni baholaydi
-│   └── 06_user_feedback/         javob sifati: foydalanuvchining 👍/👎 bahosi
+│   ├── 06_user_feedback/         javob sifati: foydalanuvchining 👍/👎 bahosi
+│   └── 07_monitoring_alerts/     chegara buzilsa Telegram'ga xabar
 └── reports/
 ```
 
