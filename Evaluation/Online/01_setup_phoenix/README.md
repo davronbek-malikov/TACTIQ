@@ -13,7 +13,7 @@ Phoenix serveri va TACTIQ Python muhitini tayyorlash. **Kod yozilmaydi.**
 |---|---|---|---|---|
 | 1 | ☐ | **Docker o'rnatilgan** | `docker --version` | Docker Desktop o'rnating (docker.com) |
 | 2 | ☐ | **Docker ishlayapti** | `docker info` | Docker Desktop'ni oching, *Engine running* bo'lishini kuting |
-| 3 | ☐ | **6006-port bo'sh** | Windows: `netstat -ano \| findstr :6006` · Mac: `lsof -i :6006` | Portni bo'shating (Windows: `taskkill /PID <PID> /F`, Mac: `kill <PID>`) yoki boshqa port bering: `-p 6007:6006` |
+| 3 | ☐ | **6006-port bo'sh** | Windows: `netstat -ano \| findstr :6006` · Mac: `lsof -i :6006` | Portni bo'shating (Windows: `taskkill /PID <PID> /F`, Mac: `kill <PID>`) yoki boshqa port bering: `-p 127.0.0.1:6007:6006` |
 | 4 | ☐ | **Internet (faqat 1-marta)** | `docker pull arizephoenix/phoenix:latest` | Image ~1.5 GB, birinchi marta internet kerak |
 | 5 | ☐ | **Phoenix konteyneri** | `docker ps` → `phoenix` **Up** | pastdagi [5-qadam buyrug'i](#5-qadam-phoenixni-ishga-tushirish) |
 | 6 | ☐ | **Phoenix UI ochiladi** | brauzerda `http://localhost:6006` | `docker logs phoenix` · login so'rasa, `PHOENIX_ENABLE_AUTH=false` tushib qolgan |
@@ -42,24 +42,24 @@ Buyruqni **bitta qatorda** ko'chiring.
 
 **Mac Terminal** (o'zgarishsiz ishlaydi):
 ```bash
-docker run -d --name phoenix -p 6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
+docker run -d --name phoenix -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
 ```
 
 **Windows PowerShell / CMD:**
 ```powershell
-docker run -d --name phoenix -p 6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
+docker run -d --name phoenix -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
 ```
 
 **Windows Git Bash** (oldida `MSYS_NO_PATHCONV=1`, aks holda Git Bash `/mnt/data` yo'lini `C:/Program Files/Git/mnt/data` ga aylantirib yuboradi):
 ```bash
-MSYS_NO_PATHCONV=1 docker run -d --name phoenix -p 6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
+MSYS_NO_PATHCONV=1 docker run -d --name phoenix -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
 ```
 
 | Qism | Ma'nosi |
 |---|---|
 | `-d` | fonda ishlaydi, terminal band bo'lmaydi |
 | `--name phoenix` | konteyner nomi: keyin `docker stop phoenix` kabi boshqarish oson |
-| `-p 6006:6006` | `kompyuter_porti:konteyner_porti`. Faqat **chap** tomonni o'zgartirish mumkin |
+| `-p 127.0.0.1:6006:6006` | `manzil:kompyuter_porti:konteyner_porti`. `127.0.0.1` = Phoenix **faqat shu kompyuterdan** ochiladi (Wi-Fi'dagi boshqalar ko'rmaydi). Portni o'zgartirish uchun faqat o'rtadagi raqam o'zgaradi |
 | `-v phoenix_data:/mnt/data` | trace'lar Docker volume'da **saqlanadi**, konteyner o'chirilsa ham yo'qolmaydi |
 | `-e PHOENIX_WORKING_DIR=/mnt/data` | Phoenix bazasini (`phoenix.db`) volume ichiga yozadi |
 | `-e PHOENIX_ENABLE_AUTH=false` | login o'chiriladi. Phoenix v23+ da login standart holatda **yoqilgan** |
@@ -116,7 +116,7 @@ Loyiha ildizidagi `.env` ga qo'shing:
 PHOENIX_COLLECTOR_ENDPOINT=http://localhost:6006
 PHOENIX_PROJECT_NAME=tactiq
 ```
-Port o'zgartirilgan bo'lsa (masalan `-p 6007:6006`), manzil ham `http://localhost:6007` bo'ladi.
+Port o'zgartirilgan bo'lsa (masalan `-p 127.0.0.1:6007:6006`), manzil ham `http://localhost:6007` bo'ladi.
 
 ## Windows va Mac farqlari
 
@@ -142,7 +142,7 @@ Qolgan qadamlar (1, 2, 4, 6, 9, 11) ikkalasida bir xil.
 
 - **Port:** 6006 faqat Phoenix'ning standart porti. U faqat Phoenix **ishga tushayotganda** bo'sh bo'lishi kerak.
 - **Phoenix doim yoqiq bo'lishi shart emas:** u faqat kuzatuvchi. O'chiq bo'lsa ham TACTIQ ishlayveradi, faqat o'sha vaqtdagi trace'lar yozilmaydi.
-- **Xavfsizlik:** `PHOENIX_ENABLE_AUTH=false` faqat **lokal kompyuter** uchun. Port internetga ochilmaydi. Serverga (production) chiqarilganda login yoqiladi va kod Phoenix'ga **API key** orqali ulanadi, chunki trace'larda foydalanuvchi savollari va javoblari bor.
+- **Xavfsizlik:** `127.0.0.1` tufayli Phoenix **faqat o'z kompyuteringizdan** ochiladi: o'qituvchida o'qituvchining, har bir talabada o'z kompyuterida. `127.0.0.1` siz (`-p 6006:6006`) port **butun tarmoqqa** ochiladi va login o'chiq bo'lgani uchun bir Wi-Fi'dagi istalgan odam `http://<sizning-IP>:6006` orqali trace'larni (savollar, javoblar, promptlar) ko'ra oladi. `PHOENIX_ENABLE_AUTH=false` faqat shu holatda, ya'ni lokal ishlash uchun to'g'ri. Serverga (production) chiqarilganda login yoqiladi va kod Phoenix'ga **API key** orqali ulanadi, chunki trace'larda foydalanuvchi savollari va javoblari bor.
 
 ## Keyingi qadam
 
