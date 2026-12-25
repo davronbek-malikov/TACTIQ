@@ -79,6 +79,9 @@ def collect_cases(spans: list[dict]) -> list[dict]:
         top_k = steps.get((trace_id, "04 Top-k Retrieval"))
         if not (a.get("tactiq.answered") and search and top_k):
             continue
+        # Lokal LLM (qwen) javoblari ataylab kompyuterda qoladi: cloud judge'ga yuborilmaydi
+        if not LLM_PROVIDERS.get(a.get("tactiq.llm_used"), {}).get("key_env"):
+            continue
         # 03 da 10 ta nomzod bor, LLM esa faqat birinchi selected_chunks tasini ko'rgan
         count = top_k["attributes"].get("tactiq.selected_chunks", 0)
         cases.append({

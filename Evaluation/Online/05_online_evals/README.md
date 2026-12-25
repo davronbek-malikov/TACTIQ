@@ -59,6 +59,7 @@ Oldin baholangan savollar o'tkazib yuboriladi: qayta ishga tushirilsa, faqat yan
 | "Hujjatlarda javob topilmadi" | javob yo'q. Bu 4-bosqichdagi **no-answer rate** |
 | Xato bilan tugagan savol | javob yo'q. Bu **error rate** |
 | LLM only rejimi | chunk yo'q, solishtiradigan narsa yo'q |
+| Lokal Qwen (Ollama) javoblari | **maxfiylik**: ular kompyuterda qolishi kerak, judge esa cloud'da |
 
 ## Bilish kerak
 
