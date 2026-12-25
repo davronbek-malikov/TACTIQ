@@ -187,7 +187,7 @@ def test_feedback(client, monkeypatch):
     assert answer["trace_id"] is None
 
     feedback, saved = investigate.user_feedback, []
-    monkeypatch.setattr(feedback, "save_feedback", lambda *args: saved.append(feedback.build_annotation(*args)))
+    monkeypatch.setattr(feedback, "save_feedback", lambda trace_id, *args: saved.append(feedback.build_annotation(*args)))
     body = {"trace_id": "a" * 32, "rating": "down", "reason": "incomplete", "comment": " no example "}
     assert client.post("/api/feedback", json=body).json() == {"saved": True}
     assert saved[0]["annotator_kind"] == "HUMAN"

@@ -86,6 +86,7 @@ def collect_cases(spans: list[dict]) -> list[dict]:
         count = top_k["attributes"].get("tactiq.selected_chunks", 0)
         cases.append({
             "trace_id": trace_id,
+            "root_span_id": root["context"]["span_id"],
             "search_span_id": search["context"]["span_id"],
             "question": a["input.value"],
             "answer": a["output.value"],
@@ -151,7 +152,7 @@ def to_scores(verdict: dict, chunk_count: int) -> dict:
 # ---------- 3. Ballarni Phoenix'ga yozish ----------
 
 def save_scores(case: dict, scores: dict) -> None:
-    """retrieval_relevance qidiruv span'iga, qolgan ikkitasi butun trace'ga yoziladi."""
+    """retrieval_relevance qidiruv span'iga, qolgan ikkitasi asosiy span'ga (izohi ko'rinadi) va trace'ga (o'rtacha ball)."""
     def annotation(name: str, target: dict) -> dict:
         if name in scores:
             score, note = scores[name]
@@ -162,7 +163,8 @@ def save_scores(case: dict, scores: dict) -> None:
                 "metadata": {"judge": JUDGE_MODEL}, "result": result, **target}
 
     get_json(f"{ENDPOINT}/v1/span_annotations?sync=true",
-             {"data": [annotation("retrieval_relevance", {"span_id": case["search_span_id"]})]})
+             {"data": [annotation("retrieval_relevance", {"span_id": case["search_span_id"]})]
+                      + [annotation(name, {"span_id": case["root_span_id"]}) for name in METRICS[1:]]})
     get_json(f"{ENDPOINT}/v1/trace_annotations?sync=true",
              {"data": [annotation(name, {"trace_id": case["trace_id"]}) for name in METRICS[1:]]})
 

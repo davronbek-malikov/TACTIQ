@@ -47,10 +47,11 @@ Oldin baholangan savollar o'tkazib yuboriladi: qayta ishga tushirilsa, faqat yan
 | Qayerda | Nima ko'rinadi |
 |---|---|
 | Metrics -> **Trace annotation scores** | faithfulness va answer_relevance |
-| Metrics -> **Span annotation scores** | retrieval_relevance |
-| Trace'ni ochish -> **Annotations** | ball va **izoh**: qaysi da'vo chunk'larda yo'q |
+| Metrics -> **Span annotation scores** | uchala metrika |
+| Trace'ni ochish -> `TACTIQ investigate` -> **Annotations** -> **Table** | ball va **izoh**: qaysi da'vo chunk'larda yo'q |
+| **Spans** -> filtr: `annotations['faithfulness'].score < 0.7` | to'qilgan javoblar ro'yxati |
 
-`retrieval_relevance` `03 Similarity Search` span'iga yoziladi, chunki u faqat qidiruvni baholaydi. Qolgan ikkitasi butun trace'ga yoziladi.
+`retrieval_relevance` `03 Similarity Search` span'iga yoziladi, chunki u faqat qidiruvni baholaydi. Qolgan ikkitasi ikki joyga yoziladi: `TACTIQ investigate` span'iga (izohi **Annotations** panelida ko'rinadi) va butun trace'ga (tepadagi `μ` ball). Phoenix trace bahosining izohini ko'rsatmaydi, shuning uchun span ham kerak.
 
 ## Nimalar baholanmaydi
 

@@ -12,7 +12,7 @@ Foydasi:
     - 👎 olgan savollar 8-bosqichda (Feedback Loop) golden dataset'ga nomzod bo'ladi
 
 Natija:
-    Phoenix'dagi trace'da `user_feedback` annotation'i (HUMAN): 👍 = 1, 👎 = 0, sabab va izoh
+    Phoenix'da savolning Annotations panelida `user_feedback` (HUMAN): 👍 = 1, 👎 = 0, sabab va izoh
 
 Ishga tushirish:
     Alohida ishga tushirilmaydi. UI'dagi tugma -> POST /api/feedback -> shu fayl:
@@ -22,7 +22,6 @@ Ishga tushirish:
 import json
 import os
 import time
-import urllib.error
 import urllib.request
 
 from opentelemetry import trace
@@ -37,11 +36,10 @@ def current_trace_id(span) -> str | None:
     return trace.format_trace_id(context.trace_id) if context.is_valid else None
 
 
-def build_annotation(trace_id: str, rating: str, reason: str | None = None, comment: str = "") -> dict:
+def build_annotation(rating: str, reason: str | None = None, comment: str = "") -> dict:
     """👍 / 👎 -> Phoenix annotation shakli."""
     comment = comment.strip()
     return {
-        "trace_id": trace_id,
         "name": NAME,
         "annotator_kind": "HUMAN",  # 5-bosqichda "LLM" edi: Phoenix ikkalasini ajratib ko'rsatadi
         "identifier": IDENTIFIER,
@@ -51,6 +49,25 @@ def build_annotation(trace_id: str, rating: str, reason: str | None = None, comm
     }
 
 
+def call_phoenix(path: str, body: dict | None = None) -> dict:
+    endpoint = os.getenv("PHOENIX_COLLECTOR_ENDPOINT", "http://localhost:6006").rstrip("/")
+    request = urllib.request.Request(endpoint + path, data=json.dumps(body).encode() if body else None,
+                                     headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=5) as response:
+        return json.loads(response.read())
+
+
+def find_root_span(trace_id: str) -> str:
+    """Savolning asosiy span'i (`TACTIQ investigate`). Phoenix trace'ni hali yozayotgan bo'lsa, qisqa kutadi."""
+    project = os.getenv("PHOENIX_PROJECT_NAME", "tactiq")
+    for _ in range(5):
+        spans = call_phoenix(f"/v1/projects/{project}/spans?trace_id={trace_id}&parent_id=null&limit=1")["data"]
+        if spans:
+            return spans[0]["context"]["span_id"]
+        time.sleep(0.5)
+    raise LookupError("Bu savolning trace'i Phoenix'da topilmadi")
+
+
 def save_feedback(trace_id: str, rating: str, reason: str | None = None, comment: str = "") -> None:
     """Bahoni Phoenix'ga yozadi. Trace topilmasa LookupError, Phoenix o'chiq bo'lsa OSError."""
     # Trace'lar fonda, to'plab yuboriladi: foydalanuvchi tez bossa, trace hali Phoenix'ga yetmagan bo'lishi mumkin
@@ -58,17 +75,7 @@ def save_feedback(trace_id: str, rating: str, reason: str | None = None, comment
     if hasattr(provider, "force_flush"):
         provider.force_flush(3000)
 
-    endpoint = os.getenv("PHOENIX_COLLECTOR_ENDPOINT", "http://localhost:6006").rstrip("/")
-    body = json.dumps({"data": [build_annotation(trace_id, rating, reason, comment)]}).encode()
-    for attempt in range(5):
-        request = urllib.request.Request(f"{endpoint}/v1/trace_annotations?sync=true", data=body,
-                                         headers={"Content-Type": "application/json"})
-        try:
-            urllib.request.urlopen(request, timeout=5).close()
-            return
-        except urllib.error.HTTPError as error:
-            if error.code != 404:
-                raise
-            if attempt == 4:
-                raise LookupError("Bu savolning trace'i Phoenix'da topilmadi") from error
-            time.sleep(0.5)  # Phoenix trace'ni hali bazaga yozmoqda
+    annotation = build_annotation(rating, reason, comment)
+    # Ikki joyga: span -> "Annotations" paneli (sabab va izoh bilan), trace -> tepadagi o'rtacha ball
+    call_phoenix("/v1/span_annotations?sync=true", {"data": [{**annotation, "span_id": find_root_span(trace_id)}]})
+    call_phoenix("/v1/trace_annotations?sync=true", {"data": [{**annotation, "trace_id": trace_id}]})

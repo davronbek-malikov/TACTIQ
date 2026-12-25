@@ -18,7 +18,7 @@
 1. Savol beriladi         backend javob bilan birga trace_id ni ham qaytaradi
 2. 👍 yoki 👎 bosiladi     POST /api/feedback {trace_id, rating}
 3. 👎 bo'lsa               sabab va izoh so'raladi (ixtiyoriy)
-4. Phoenix                o'sha trace'da `user_feedback` annotation'i (HUMAN)
+4. Phoenix                o'sha savolda `user_feedback` annotation'i (HUMAN)
 ```
 
 | Tugma | score | label | explanation |
@@ -42,7 +42,14 @@ Bitta trace = bitta baho. Foydalanuvchi fikrini o'zgartirsa, eski baho **yangila
 1. Backend'ni qayta ishga tushiring (yangi endpoint shunda yuklanadi)
 2. http://localhost:3000/investigate da savol bering
 3. Javob ostida 👎 ni bosing, *Incomplete* ni tanlab, **Send** ni bosing
-4. Phoenix -> `tactiq` -> o'sha trace -> **Annotations**: `user_feedback` judge ballari yonida turadi
+4. Phoenix -> `tactiq` -> **Traces** -> o'sha savolni oching
+
+| Qayerda | Nima ko'rinadi |
+|---|---|
+| Tepada, Latency yonida | `user_feedback μ 0.00` = 👎, `μ 1.00` = 👍 |
+| `TACTIQ investigate` -> **Annotations** -> **Table** | baho, **sabab va izoh** |
+
+Judge ham baholagan bo'lsa, uning ballari shu yerda yonma-yon turadi. Baho ikki joyga yoziladi (trace va span), chunki Phoenix trace bahosining sababini ko'rsatmaydi.
 
 ## 👎 olgan savollarni topish
 
@@ -50,8 +57,8 @@ Bitta trace = bitta baho. Foydalanuvchi fikrini o'zgartirsa, eski baho **yangila
 
 | Savol | Filtr |
 |---|---|
-| Barcha 👎 | `trace_annotations['user_feedback'].score == 0` |
-| Barcha 👍 | `trace_annotations['user_feedback'].score == 1` |
+| Barcha 👎 | `annotations['user_feedback'].score == 0` |
+| Barcha 👍 | `annotations['user_feedback'].score == 1` |
 
 ## Judge va foydalanuvchini solishtirish
 
