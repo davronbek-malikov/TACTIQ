@@ -42,22 +42,23 @@ Buyruqni **bitta qatorda** ko'chiring.
 
 **Mac Terminal** (o'zgarishsiz ishlaydi):
 ```bash
-docker run -d --name phoenix -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
+docker run -d --name phoenix --restart unless-stopped -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
 ```
 
 **Windows PowerShell / CMD:**
 ```powershell
-docker run -d --name phoenix -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
+docker run -d --name phoenix --restart unless-stopped -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
 ```
 
 **Windows Git Bash** (oldida `MSYS_NO_PATHCONV=1`, aks holda Git Bash `/mnt/data` yo'lini `C:/Program Files/Git/mnt/data` ga aylantirib yuboradi):
 ```bash
-MSYS_NO_PATHCONV=1 docker run -d --name phoenix -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
+MSYS_NO_PATHCONV=1 docker run -d --name phoenix --restart unless-stopped -p 127.0.0.1:6006:6006 -v phoenix_data:/mnt/data -e PHOENIX_WORKING_DIR=/mnt/data -e PHOENIX_ENABLE_AUTH=false arizephoenix/phoenix:latest
 ```
 
 | Qism | Ma'nosi |
 |---|---|
 | `-d` | fonda ishlaydi, terminal band bo'lmaydi |
+| `--restart unless-stopped` | Docker (yoki kompyuter) qayta yoqilganda Phoenix ham **o'zi yoqiladi**. Faqat `docker stop phoenix` qilinsa to'xtab turadi |
 | `--name phoenix` | konteyner nomi: keyin `docker stop phoenix` kabi boshqarish oson |
 | `-p 127.0.0.1:6006:6006` | `manzil:kompyuter_porti:konteyner_porti`. `127.0.0.1` = Phoenix **faqat shu kompyuterdan** ochiladi (Wi-Fi'dagi boshqalar ko'rmaydi). Portni o'zgartirish uchun faqat o'rtadagi raqam o'zgaradi |
 | `-v phoenix_data:/mnt/data` | trace'lar Docker volume'da **saqlanadi**, konteyner o'chirilsa ham yo'qolmaydi |
@@ -141,6 +142,7 @@ Qolgan qadamlar (1, 2, 4, 6, 9, 11) ikkalasida bir xil.
 ## Bilish kerak
 
 - **Port:** 6006 faqat Phoenix'ning standart porti. U faqat Phoenix **ishga tushayotganda** bo'sh bo'lishi kerak.
+- **Docker qayta yoqilganda:** `--restart unless-stopped` tufayli Phoenix o'zi ishga tushadi. Bu qo'shimchasiz yaratilgan konteyner uchun bir marta: `docker update --restart unless-stopped phoenix`.
 - **Phoenix doim yoqiq bo'lishi shart emas:** u faqat kuzatuvchi. O'chiq bo'lsa ham TACTIQ ishlayveradi, faqat o'sha vaqtdagi trace'lar yozilmaydi.
 - **Xavfsizlik:** `127.0.0.1` tufayli Phoenix **faqat o'z kompyuteringizdan** ochiladi: o'qituvchida o'qituvchining, har bir talabada o'z kompyuterida. `127.0.0.1` siz (`-p 6006:6006`) port **butun tarmoqqa** ochiladi va login o'chiq bo'lgani uchun bir Wi-Fi'dagi istalgan odam `http://<sizning-IP>:6006` orqali trace'larni (savollar, javoblar, promptlar) ko'ra oladi. `PHOENIX_ENABLE_AUTH=false` faqat shu holatda, ya'ni lokal ishlash uchun to'g'ri. Serverga (production) chiqarilganda login yoqiladi va kod Phoenix'ga **API key** orqali ulanadi, chunki trace'larda foydalanuvchi savollari va javoblari bor.
 
