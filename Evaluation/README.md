@@ -25,7 +25,8 @@ Evaluation/
 │   ├── 01_setup_phoenix/         Phoenix serveri (Docker) + kutubxonalar + .env
 │   ├── 02_integration/           TACTIQ -> Phoenix: register(), LLM chaqiruvlari avtomatik trace
 │   ├── 03_tracing/               har bir RAG qadami span: retrieval chunk'lari + score, LLM
-│   └── 04_operational_metrics/   tezlik (P50/P95), xatolar, narx, no-answer rate: ko'p trace bo'yicha
+│   ├── 04_operational_metrics/   tezlik (P50/P95), xatolar, narx, no-answer rate: ko'p trace bo'yicha
+│   └── 05_online_evals/          javob sifati: judge LLM real javoblarni baholaydi
 └── reports/
 ```
 
