@@ -45,3 +45,6 @@ UI/backend/runtime/
 
 # RAGAS judge keshi (qayta hisoblamaslik uchun)
 Evaluation/**/.ragas_cache/
+
+# Online evaluation: lokal metrika hisobotlari (har kompyuterda har xil)
+Evaluation/Online/04_operational_metrics/results/

@@ -195,11 +195,10 @@ def indexing_history():
 
 @app.post("/api/investigate", response_model=InvestigateResponse)
 def run_investigation(body: InvestigateRequest):
-    qdrant = core.check_qdrant()
-    if body.mode == "rag" and not qdrant["connected"]:  # LLM only rejimiga Qdrant kerak emas
-        raise HTTPException(503, f"Qdrant ulanmagan: {qdrant['error']}")
     try:
-        return investigate.run(body)
+        return investigate.run(body)  # Qdrant tekshiruvi ichkarida: xato Phoenix trace'ida ham ko'rinadi
+    except investigate.QdrantUnavailable as error:
+        raise HTTPException(503, str(error))
     except Exception as error:
         raise http_error(error)
 

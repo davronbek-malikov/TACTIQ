@@ -138,4 +138,4 @@ http://localhost:6006
 
 ## Keyingi qadam
 
-`04_operational_metrics/`: latency, token, narx va xatolarni **ko'p trace bo'yicha** kuzatish (Phoenix Dashboards).
+[`04_operational_metrics/`](../04_operational_metrics/README.md): latency, token, narx va xatolarni **ko'p trace bo'yicha** kuzatish (Phoenix Dashboards).

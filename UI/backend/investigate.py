@@ -99,9 +99,17 @@ def build_filter(request: InvestigateRequest):
     return Filter(must=conditions) if conditions else None
 
 
+class QdrantUnavailable(Exception):
+    """Qdrant ulanmagan: backend 503 qaytaradi, Phoenix'da trace qizil (ERROR) bo'lib qoladi."""
+
+
 def run(request: InvestigateRequest) -> InvestigateResponse:
     """Bitta savol = bitta trace: barcha qadamlar (va LLM chaqiruvlari) shu root span ichida."""
     with rag_spans.investigation(request) as root:
+        if request.mode == "rag":  # LLM only rejimiga Qdrant kerak emas
+            qdrant = core.check_qdrant()
+            if not qdrant["connected"]:  # span ichida: xato error rate'ga va Metrics grafigiga tushadi
+                raise QdrantUnavailable(f"Qdrant ulanmagan: {qdrant['error']}")
         response = run_llm_only(request) if request.mode == "llm_only" else run_rag(request)
         rag_spans.finish(root, response)
         return response
