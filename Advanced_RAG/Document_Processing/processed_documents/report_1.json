@@ -1,0 +1,504 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "report_1",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 4589139969154686788,
+    "filename": "report_1.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 812.6338000000001,
+            "r": 239.16000000000005,
+            "b": 805.2338000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Kestrel Valley FC Tactical Report - Confidential",
+      "text": "Kestrel Valley FC Tactical Report - Confidential"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 153.5928,
+            "t": 758.8138,
+            "r": 441.68280000000004,
+            "b": 742.1638,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Tactical Report: Kestrel Valley FC",
+      "text": "Tactical Report: Kestrel Valley FC",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 78.0,
+            "t": 725.9418000000001,
+            "r": 179.16400000000002,
+            "b": 712.9918,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "1. Playing style",
+      "text": "1. Playing style",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 78.0,
+            "t": 703.0698,
+            "r": 511.49999999999983,
+            "b": 669.8198,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            278
+          ]
+        }
+      ],
+      "orig": "Kestrel Valley FC build their attacks from a 3-2-5 structure. The left centre-back, Marek Dolny, carries the ball into midfield, while the right wing-back stays high and wide. The team prefers short passes and only plays long when the opponent presses with five or more players.",
+      "text": "Kestrel Valley FC build their attacks from a 3-2-5 structure. The left centre-back, Marek Dolny, carries the ball into midfield, while the right wing-back stays high and wide. The team prefers short passes and only plays long when the opponent presses with five or more players."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 78.0,
+            "t": 653.9418000000001,
+            "r": 208.71800000000002,
+            "b": 640.9918,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "2. Pressing triggers",
+      "text": "2. Pressing triggers",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 78.0,
+            "t": 631.0698,
+            "r": 510.4299999999999,
+            "b": 597.8198,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "The team starts to press on two triggers. The first trigger is a back pass to the goalkeeper. The second trigger is a poor first touch by a full-back near the touchline. The coach, Ines Aranda, asks the front three to press for a maximum of six seconds and then drop into a 5-4-1 block.",
+      "text": "The team starts to press on two triggers. The first trigger is a back pass to the goalkeeper. The second trigger is a poor first touch by a full-back near the touchline. The coach, Ines Aranda, asks the front three to press for a maximum of six seconds and then drop into a 5-4-1 block."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 78.0,
+            "t": 581.9418000000001,
+            "r": 162.82600000000002,
+            "b": 568.9918,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "3. Set pieces",
+      "text": "3. Set pieces",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 78.0,
+            "t": 559.0698,
+            "r": 517.0599999999997,
+            "b": 537.8198,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            189
+          ]
+        }
+      ],
+      "orig": "Kestrel Valley scored eleven goals from corners this season. Nine of them came from the near-post routine, where Tomas Reyl blocks the first defender and Dolny attacks the space behind him.",
+      "text": "Kestrel Valley scored eleven goals from corners this season. Nine of them came from the near-post routine, where Tomas Reyl blocks the first defender and Dolny attacks the space behind him."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 497.9236,
+            "t": 35.74400000000003,
+            "r": 523.2756,
+            "b": 28.34400000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Page 1",
+      "text": "Page 1"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 812.6338000000001,
+            "r": 239.16000000000005,
+            "b": 805.2338000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Kestrel Valley FC Tactical Report - Confidential",
+      "text": "Kestrel Valley FC Tactical Report - Confidential"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 78.0,
+            "t": 759.9418000000001,
+            "r": 177.61,
+            "b": 746.9918,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "4. Weaknesses",
+      "text": "4. Weaknesses",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 78.0,
+            "t": 737.0698,
+            "r": 509.85999999999996,
+            "b": 703.8198,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            217
+          ]
+        }
+      ],
+      "orig": "The biggest weakness is the space behind the right wing-back. Opponents created 14 of their 22 big chances from that zone. The problem grows after the 70th minute, when the wing-back is tired and recovers more slowly.",
+      "text": "The biggest weakness is the space behind the right wing-back. Opponents created 14 of their 22 big chances from that zone. The problem grows after the 70th minute, when the wing-back is tired and recovers more slowly."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 78.0,
+            "t": 687.9418000000001,
+            "r": 316.812,
+            "b": 674.9918,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "5. Recommendations for opponents",
+      "text": "5. Recommendations for opponents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 78.0,
+            "t": 665.0698,
+            "r": 504.3399999999997,
+            "b": 643.8198,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            191
+          ]
+        }
+      ],
+      "orig": "Attack the right side of Kestrel Valley with quick switches of play. Avoid back passes to the goalkeeper, because they trigger the press. At corners, place an extra defender at the near post.",
+      "text": "Attack the right side of Kestrel Valley with quick switches of play. Avoid back passes to the goalkeeper, because they trigger the press. At corners, place an extra defender at the near post."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 497.9236,
+            "t": 35.74400000000003,
+            "r": 523.2756,
+            "b": 28.34400000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Page 2",
+      "text": "Page 2"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.2756,
+        "height": 841.8898
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.2756,
+        "height": 841.8898
+      },
+      "page_no": 2
+    }
+  }
+}

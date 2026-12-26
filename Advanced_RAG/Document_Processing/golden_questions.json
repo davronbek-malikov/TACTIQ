@@ -1,0 +1,142 @@
+[
+  {
+    "id": "d01",
+    "question": "What are the two pressing triggers of Kestrel Valley FC?",
+    "reference_answer": "A back pass to the goalkeeper and a poor first touch by a full-back near the touchline.",
+    "source": "report_1",
+    "page": 1,
+    "metadata": {
+      "type": "text"
+    }
+  },
+  {
+    "id": "d02",
+    "question": "How many goals did Kestrel Valley score from corners, and how many came from the near-post routine?",
+    "reference_answer": "Eleven goals from corners, nine of them from the near-post routine.",
+    "source": "report_1",
+    "page": 1,
+    "metadata": {
+      "type": "text"
+    }
+  },
+  {
+    "id": "d03",
+    "question": "What is the biggest weakness of Kestrel Valley FC?",
+    "reference_answer": "The space behind the right wing-back: 14 of the opponents' 22 big chances came from that zone.",
+    "source": "report_1",
+    "page": 2,
+    "metadata": {
+      "type": "text"
+    }
+  },
+  {
+    "id": "d04",
+    "question": "What injury did Oskar Venn suffer and when is he expected to return?",
+    "reference_answer": "A grade 2 hamstring injury on 14 March; he is expected to return in five weeks.",
+    "source": "report_2",
+    "page": 1,
+    "metadata": {
+      "type": "scanned"
+    }
+  },
+  {
+    "id": "d05",
+    "question": "Which Kestrel Valley player reached the highest top speed in the fitness test, and what was it?",
+    "reference_answer": "Sami Okoro, with 35.4 km/h.",
+    "source": "report_2",
+    "page": 1,
+    "metadata": {
+      "type": "scanned"
+    }
+  },
+  {
+    "id": "d06",
+    "question": "Who must give written approval before a Kestrel Valley player returns to full matches?",
+    "reference_answer": "Dr. Helena Brisk.",
+    "source": "report_2",
+    "page": 1,
+    "metadata": {
+      "type": "scanned"
+    }
+  },
+  {
+    "id": "d07",
+    "question": "By how much may the weekly training load rise at Kestrel Valley?",
+    "reference_answer": "It must not rise by more than 12 percent.",
+    "source": "report_2",
+    "page": 2,
+    "metadata": {
+      "type": "scanned"
+    }
+  },
+  {
+    "id": "d08",
+    "question": "How many goals did Kestrel Valley concede away in the National Cup?",
+    "reference_answer": "5 goals.",
+    "source": "report_3",
+    "page": 1,
+    "metadata": {
+      "type": "table"
+    }
+  },
+  {
+    "id": "d09",
+    "question": "What was Kestrel Valley's average away xG in the Continental Cup?",
+    "reference_answer": "0.84.",
+    "source": "report_3",
+    "page": 1,
+    "metadata": {
+      "type": "table"
+    }
+  },
+  {
+    "id": "d10",
+    "question": "How many tackles per 90 did Luca Prandt make in the league?",
+    "reference_answer": "3.4 tackles per 90.",
+    "source": "report_3",
+    "page": 1,
+    "metadata": {
+      "type": "table"
+    }
+  },
+  {
+    "id": "d11",
+    "question": "What is the maximum transfer fee and priority for a right wing-back?",
+    "reference_answer": "8.5 million euros, with high priority.",
+    "source": "report_3",
+    "page": 2,
+    "metadata": {
+      "type": "table"
+    }
+  },
+  {
+    "id": "d12",
+    "question": "How many recovery sprints per 90 does Nils Fager make and what is the asking price?",
+    "reference_answer": "11.6 recovery sprints per 90, asking price 6.2 million euros.",
+    "source": "report_4",
+    "page": null,
+    "metadata": {
+      "type": "docx"
+    }
+  },
+  {
+    "id": "d13",
+    "question": "What is the main risk of signing Nils Fager?",
+    "reference_answer": "His limited experience in a back three: he has played that system in only four matches.",
+    "source": "report_4",
+    "page": null,
+    "metadata": {
+      "type": "docx"
+    }
+  },
+  {
+    "id": "d14",
+    "question": "How much did Kestrel Valley FC pay to sign Tomas Reyl?",
+    "reference_answer": "The documents do not contain this information.",
+    "source": null,
+    "page": null,
+    "metadata": {
+      "type": "unanswerable"
+    }
+  }
+]

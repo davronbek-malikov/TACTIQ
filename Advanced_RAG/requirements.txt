@@ -1,0 +1,4 @@
+# Advanced RAG muhiti (Python 3.12, CPU). Naive RAG muhitidan alohida.
+docling==2.159.2
+ipykernel==7.4.0
+pymupdf==2.3

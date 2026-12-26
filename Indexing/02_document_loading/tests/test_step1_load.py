@@ -31,6 +31,13 @@ def test_load_txt(tmp_path):
     }
 
 
+def test_load_markdown_with_page_markers(tmp_path):
+    (tmp_path / "r.md").write_text("<!-- page 1 -->\n\nFirst\n\n<!-- page 3 -->\n\nThird", encoding="utf-8")
+    documents = load_file(tmp_path / "r.md", tmp_path)
+
+    assert [(d.metadata["page"], d.text.strip()) for d in documents] == [(1, "First"), (3, "Third")]
+
+
 def test_load_markdown_keeps_non_ascii_names(tmp_path):
     (tmp_path / "press.md").write_text("# High press\nGündoğan and Ødegaard", encoding="utf-8")
     documents = load_file(tmp_path / "press.md", tmp_path)

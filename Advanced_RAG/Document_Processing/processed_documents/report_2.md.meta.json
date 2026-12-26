@@ -1,0 +1,13 @@
+{
+  "document_type": "scanned_pdf",
+  "language": "en",
+  "source_file": "report_2.pdf",
+  "ocr": true,
+  "pages": 2,
+  "tables": [
+    {
+      "file": "table_1.csv",
+      "page": 1
+    }
+  ]
+}
