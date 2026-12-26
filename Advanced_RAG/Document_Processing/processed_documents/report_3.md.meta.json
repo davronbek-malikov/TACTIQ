@@ -1,0 +1,21 @@
+{
+  "document_type": "pdf",
+  "language": "en",
+  "source_file": "report_3.pdf",
+  "ocr": false,
+  "pages": 2,
+  "tables": [
+    {
+      "file": "table_2.csv",
+      "page": 1
+    },
+    {
+      "file": "table_3.csv",
+      "page": 1
+    },
+    {
+      "file": "table_4.csv",
+      "page": 2
+    }
+  ]
+}

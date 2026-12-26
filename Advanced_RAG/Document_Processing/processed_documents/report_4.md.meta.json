@@ -1,0 +1,13 @@
+{
+  "document_type": "docx",
+  "language": "en",
+  "source_file": "report_4.docx",
+  "ocr": false,
+  "pages": null,
+  "tables": [
+    {
+      "file": "table_5.csv",
+      "page": null
+    }
+  ]
+}

@@ -6,6 +6,7 @@ Output: LoadResult (o'qilgan Document'lar + xato bergan fayllar)
 Keyingi qadam: 2.2 Metadata
 """
 
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -14,6 +15,7 @@ from docx import Document as DocxFile   # DOCX o'qish ("as" — bizning Document
 
 from document_loading.step0_document import Document
 
+PAGE_MARKER = re.compile(r"<!-- page (\d+) -->")  # Advanced RAG (Docling) Markdown'idagi sahifa belgisi
 SUPPORTED_EXTENSIONS = {".pdf", ".docx", ".txt", ".md"}
 
 
@@ -48,9 +50,13 @@ def _base_metadata(path: Path, data_dir: Path) -> dict:
 
 
 def load_text_file(path: Path, data_dir: Path) -> list[Document]:
-    """TXT va MD: butun fayl — bitta Document."""
+    """TXT va MD: butun fayl — bitta Document. `<!-- page N -->` belgisi bo'lsa, har sahifa alohida Document."""
     text = path.read_text(encoding="utf-8")  # utf-8 — "Gündoğan" kabi harflar uchun
-    return [Document(text=text, metadata=_base_metadata(path, data_dir))]
+    parts = PAGE_MARKER.split(text)          # belgisiz: [matn]; belgili: ["", "1", matn, "2", matn, ...]
+    if len(parts) == 1:
+        return [Document(text=text, metadata=_base_metadata(path, data_dir))]
+    return [Document(text=page_text, metadata={**_base_metadata(path, data_dir), "page": int(number)})
+            for number, page_text in zip(parts[1::2], parts[2::2])]
 
 
 def load_pdf_file(path: Path, data_dir: Path) -> list[Document]:

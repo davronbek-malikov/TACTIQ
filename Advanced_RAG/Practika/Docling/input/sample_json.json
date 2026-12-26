@@ -1,0 +1,60 @@
+{
+  "document_id": "DOC-2026-0001",
+  "title": "Sample Research Paper Metadata",
+  "date": "2026-12-26",
+  "authors": [
+    {
+      "name": "Alex Kim",
+      "affiliation": "Seoul AI Lab"
+    },
+    {
+      "name": "Mina Park",
+      "affiliation": "Open Docs Research"
+    }
+  ],
+  "abstract": "Compact single-object JSON sample containing nested metadata, evaluation metrics, and table-like records for testing Docling or ingestion pipelines.",
+  "metrics": {
+    "pages": 1,
+    "accuracy_pct": 96.4,
+    "table_f1_pct": 93.6,
+    "latency_sec": 1.9
+  },
+  "items": [
+    {
+      "id": 1,
+      "format": "docx",
+      "supported": true,
+      "notes": "Headings, bullets, table"
+    },
+    {
+      "id": 2,
+      "format": "pdf",
+      "supported": true,
+      "notes": "Structured invoice"
+    },
+    {
+      "id": 3,
+      "format": "png",
+      "supported": true,
+      "notes": "200 DPI OCR image"
+    },
+    {
+      "id": 4,
+      "format": "xlsx",
+      "supported": true,
+      "notes": "Single sheet with formulas"
+    },
+    {
+      "id": 5,
+      "format": "json",
+      "supported": true,
+      "notes": "Structured payload"
+    }
+  ],
+  "tags": [
+    "docling",
+    "sample",
+    "rag",
+    "benchmark"
+  ]
+}
